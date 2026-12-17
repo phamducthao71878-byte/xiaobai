@@ -1,405 +1,405 @@
 {
-  "generated_at": "2026-12-16T10:29:54.510191+00:00",
+  "generated_at": "2026-12-17T03:47:51.105623+00:00",
   "items": [
     {
-      "title": "Airbus's all-hands bug alarms go off 65 times due to AI flaw finding",
-      "link": "https://www.theregister.com/cyber-crime/2026/12/16/airbuss-all-hands-bug-alarms-go-off-65-times-as-ai-flaw-finding-goes-into-overdrive/5316379",
-      "summary": "Article URL: https://www.theregister.com/cyber-crime/2026/12/16/airbuss-all-hands-bug-alarms-go-off-65-times-as-ai-flaw-finding-goes-into-overdrive/5316379\nComments URL: https://news.ycombinator.com/i...",
+      "title": "Nvidia Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
+      "link": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+      "summary": "Article URL: https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/\nComments URL: https://news.ycombinator.com/item?id=50930301\nPoints: 1\n# Comment...",
       "source": "Hacker News AI",
-      "published_at": "2026-12-16T10:15:46+00:00",
-      "category": "9. AI 政策与法规"
-    },
-    {
-      "title": "As AI data centers grow, Ohio is among places where projected electricity demand is highest - The Statehouse News Bureau",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWkY2VklKYkc2WWh2a0xibzE3LVJZN0JQNUU2YzVDNWRaS2wwWHl1dEczX01HSVdYc2ZpSG9RN3BWa09xY3JZakNJWHBodjUxQXRPRzZqZmZOdUtLV1pLZEpiTTZkbVdfblVmU1hDTktKRXFxTWpqaW9QRC1Lc3FFRUNZUWpObUZpWnNtYm5NZmRmck5YTTk3LVFVdFF6M2J5aEpZb01mTjJaSURmbU5Cc3NMQjVIR3RGMGItd1M5UFNEdGItZmRRQ2U0VnZjS3dmNzRBTzhkXy04Y0ZTVGVZOU9WX05hWF9V?oc=5",
-      "summary": "As AI data centers grow, Ohio is among places where projected electricity demand is highest&nbsp;&nbsp;The Statehouse News Bureau",
-      "source": "Google News AI",
-      "published_at": "2026-12-16T10:15:00+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "Deevid AI – AI Video and Image Generator",
-      "link": "https://www.deevidai.com",
-      "summary": "Article URL: https://www.deevidai.com\nComments URL: https://news.ycombinator.com/item?id=50917357\nPoints: 1\n# Comments: 0",
-      "source": "Hacker News AI",
-      "published_at": "2026-12-16T10:14:13+00:00",
-      "category": "6. 热门 AI 视频"
-    },
-    {
-      "title": "Lyngvi AI Sandbox 2.0.0-pre.3",
-      "link": "https://lyngvi.skaperiet.no/#changelog",
-      "summary": "Article URL: https://lyngvi.skaperiet.no/#changelog\nComments URL: https://news.ycombinator.com/item?id=50917351\nPoints: 1\n# Comments: 0",
-      "source": "Hacker News AI",
-      "published_at": "2026-12-16T10:13:19+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "STM consultation calls for responsible use of research content in AI - Research Information",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQX0h5d2szS0JrYUhUU3M3Y3VjM2dTbnNLaHBGbTU5ZzljelZ2d2RadW9kRXBLRFZ2WjY3VHEwWG16bnJQMkpSLVdUY20tNldaaGdTUUhqaDhhZktvOFcxN2RMWkJjN0pSMTBlMVZtV2xvU0ZYZ01RSl83U1UwQ1NsQk5TS2E5aUJKV2dmcXdnSzFoZEFxRW81WDdqcm9reW9qNXVlYXZZZHZNWE1jTk9sTA?oc=5",
-      "summary": "STM consultation calls for responsible use of research content in AI&nbsp;&nbsp;Research Information",
-      "source": "Google News AI",
-      "published_at": "2026-12-16T10:11:13+00:00",
-      "category": "7. AI 论文与研究"
-    },
-    {
-      "title": "The Everyday Challenges of Verifying AI Content in Newsrooms",
-      "link": "https://cacm.acm.org/blogcacm/the-everyday-challenges-of-verifying-ai-content-in-newsrooms/",
-      "summary": "Article URL: https://cacm.acm.org/blogcacm/the-everyday-challenges-of-verifying-ai-content-in-newsrooms/\nComments URL: https://news.ycombinator.com/item?id=50917326\nPoints: 1\n# Comments: 0",
-      "source": "Hacker News AI",
-      "published_at": "2026-12-16T10:09:57+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "Why Are Nvidia’s Chips So Important to the A.I. Race? - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1FeGYyUjJkMlROZmtDUG8zdGZZeHM1bnlIQjQ5ZFJvY3llVXV5OWFRU0JmMU44SjZja0YwdkRJcEhvTXR1anFLRDF4cEtleG42OUlPcVNjTE1hQlZUNnd1N2hYTzJ6WU9hMXQwNnN6Q0txUElVdWZZ?oc=5",
-      "summary": "Why Are Nvidia’s Chips So Important to the A.I. Race?&nbsp;&nbsp;The New York Times",
-      "source": "Google News AI",
-      "published_at": "2026-12-16T10:06:55+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "AI alignment: ensuring AI does what it should - Max-Planck-Gesellschaft",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONGJPaWdTdVpXZ0xzcHJoRTlHQk5uZkhfclFrcGplWU81dWxzS2hUS3ExYXFqS3NqOG55Smh0WGRlSHo3MGl3dV9aYm9sRXRyQ3ZrYmE1QWd4VVh2MHVVM0czLWsyaWRjNXlXYWFnMktHajlTSkJKdVNlZVMxdVk4OWZQdDlTZw?oc=5",
-      "summary": "AI alignment: ensuring AI does what it should&nbsp;&nbsp;Max-Planck-Gesellschaft",
-      "source": "Google News AI",
-      "published_at": "2026-12-16T10:05:53+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "GLOBSEC GeoTech Center Roundtable: Putting AI to Work – Accelerating Adoption Across Europe's Key Sectors - GLOBSEC",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbjByaU5tOUFQSE5Kekw5elNRTzZ3eEkyRVJ1Q25IYTAwRG5kUUdsM3Y0V2Jta3g3R1FjMHdWSTlWZjlTdF9JNWNBbUkyb2NlQ3VYQ3FMamdBTUZ1eFZUTWh4OGRiYXNQMTJGR1MyT05KMkQ1eDBJT2p6ZUljSVAycGRZaUJQSGZ4TDJyYTE0LU9SaUxiU0ZJdFV4Z3ItdGNGWEszdnBzLTA0RGMwUHBVc243c1lXQ05WNC1WcA?oc=5",
-      "summary": "GLOBSEC GeoTech Center Roundtable: Putting AI to Work – Accelerating Adoption Across Europe's Key Sectors&nbsp;&nbsp;GLOBSEC",
-      "source": "Google News AI",
-      "published_at": "2026-12-16T10:05:21+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "AI sovereignty is an illusion - PubAffairs Bruxelles",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPN0xZV3d2WmpSUXJYajQxRllZVDE5NWlGeFRpSVpjZXBqaVJxM0RvTmhnZXZYaHJxZnRlZGxTWDF0RkkxeDU5TGhuMG5JNHFKWnN3NU14Y1ExeWNWLWlDYnY1M05Ba2RDMk9jTHNwQnl0SzdxY0loSThDYTk1dnhfNXMwM1dwTlhOS0E?oc=5",
-      "summary": "AI sovereignty is an illusion&nbsp;&nbsp;PubAffairs Bruxelles",
-      "source": "Google News AI",
-      "published_at": "2026-12-16T10:02:51+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "New Framework Addresses the Emotional Implications of AI Use in Schools - Education Week",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaTd4YjlocVNBaHI2Y21pVzVld0kzTlphWUxsWUJqd2pTU29GYWQwVG5ZdGM1OEMwZjRxc19LU29NOEkyd1JqVjdZUzk5WUdoUHJwRnB1bjY1dDZBaGdQejNUZ2lxajV4WU1XRjFVNTFZMXlFYTZBRTItQk80cVVaMTc1dHdvOUNLS1l5OWJTTFlUWjVydFdoVThNaV9Tamlxdk41TS00T0VWM2JWWVNRZXVPTQ?oc=5",
-      "summary": "New Framework Addresses the Emotional Implications of AI Use in Schools&nbsp;&nbsp;Education Week",
-      "source": "Google News AI",
-      "published_at": "2026-12-16T10:02:41+00:00",
-      "category": "11. AI 垂直领域行业"
-    },
-    {
-      "title": "7 ways to turn AI explorations into valuable services - CIO",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNkRINWxubDdQN2RHeWJ4NHVDTzJkR1UtNzVqdHI2YldTWEdXYVo3YnpPekdMQ24yN29vVVBIeWlpaElCYzJhaDRQa2tYZ0d3a016RTdWZDA4Zl9ESW5MTE9kS1RJLWNldGRqQ0dCT1p3T1ZmUnNMdnQyZ2d2SnUzb0cwbmt0UXhEY2ZMckhHaTJVaTRCREJoLTlB?oc=5",
-      "summary": "7 ways to turn AI explorations into valuable services&nbsp;&nbsp;CIO",
-      "source": "Google News AI",
-      "published_at": "2026-12-16T10:02:41+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "ICE begins limited rollout of AI connectors for Encompass, MSP - HousingWire",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB1ZE5CVE1vVWRtU2ZCVHdBREF0MHQ5YVNKcjJCTHRISm9FdHVmU3NuNTUzM194dWpLQjJBZFhPMXFkcGRMS3hOakx4ZUR6bHF1SjN1cUxrbXRRcDJ6amlGRnVxRHJtVmVqdWpDR0hBbEVlN2szRXgwbQ?oc=5",
-      "summary": "ICE begins limited rollout of AI connectors for Encompass, MSP&nbsp;&nbsp;HousingWire",
-      "source": "Google News AI",
-      "published_at": "2026-12-16T10:02:39+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "UVA goes all in on AI, providing universal ChatGPT access - C-VILLE Weekly",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVEloZWdib082Slg1b080WERtOWJPdU5xaEpqcmxJYTl4eFVDa1pvOTdxSlRvdVJyaXplSEh1YjlGbmJaNFZsSTctLXZoYjBLYS1wQjcwWllyODc1LTdoOTRuTWlSMWp5aEJsVk1aMU9PbUpJcS13V2VCcGU5Y2FpZkNpbw?oc=5",
-      "summary": "UVA goes all in on AI, providing universal ChatGPT access&nbsp;&nbsp;C-VILLE Weekly",
-      "source": "Google News AI",
-      "published_at": "2026-12-16T10:02:35+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "AI's \"beat China\" doctrine is starting to crack as the U.S. lead widens - Axios",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE95UlI3Um5NQTdqSTVwV1h0RDhvdm1QQXZpMDM5TmZ4czB5YWZxaFI5STduMV8tMG0xd0ZfOUVrdnlCX1REa0hxY1c0RnlHV29SYnIwdVlnMWN4RzFHWGFDbmJsMHkyaDhZbUNmRzNJelZpR2ZqNVhodVVmbw?oc=5",
-      "summary": "AI's \"beat China\" doctrine is starting to crack as the U.S. lead widens&nbsp;&nbsp;Axios",
-      "source": "Google News AI",
-      "published_at": "2026-12-16T10:01:57+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "Exclusive: Sen. Mark Warner plans a 60-day \"AI sprint\" as new Senate Intel chair - Axios",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNjE0WjRmY3FTNlc0SV92ZDRDWndzZVgza2F5Z3Myemx2QlJYLWJjV0lXWkliZmVybG1waGRiTW1kcWJqZUNuVWIwTjk1MzJuNjdrZWpjWlFrTG9DcWhSOUZmSzZLU0IyTXBtSFVuRVdMOF9CWnpMRWxvazlpZFJBWnhKUQ?oc=5",
-      "summary": "Exclusive: Sen. Mark Warner plans a 60-day \"AI sprint\" as new Senate Intel chair&nbsp;&nbsp;Axios",
-      "source": "Google News AI",
-      "published_at": "2026-12-16T10:01:15+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "China’s AI investment surges 333%, overtaking finance as top capital magnet - South China Morning Post",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcGw5djZYSGhSRFZwdXhBMjRETUNYNGlNZXVtRzdNb0E2dHNBcVAwU01GWm9MTklIZFZhNEk0M01EQmpBUW5MSFlkZ2VWVDV0NkZpMVJvcEdNbXFiTEVvbEYyZkFTcFgyOHFUbjNEYW55SlRzcU9hOFYyYnN5MlltRFBmN0p3LXcxN2UtMzZENWU3dkxmZmRDV3MwUFdNSXo1czFjaXN0MTZScEpPaE9XYnAtM01nMlZSWEwyMERUSnpyd2tidnfSAcYBQVVfeXFMTzFha2Q2SGdmbWg1UTlyalcydjhSdU1CYy1oTjk5R2kzTGdMS3lHTi1CeTlqbUtacXJXanFsV3BlVENMLUdWY3lvYWs4c2I5VW9PRjI2Nnd1TmxkS3VtRmt5UXFrOUFlTk9yOGhRUmZBTEFaR3hFSWpQODNReVRJaE9pSnZjSXM3ZG9jRENxUE1BV2RVMVRJM19nQUduRUd0V1BXVU5zWktiY3htdnFPSWtzRHZiOVFTVTNXbkcxTUxRTktOeWZR?oc=5",
-      "summary": "China’s AI investment surges 333%, overtaking finance as top capital magnet&nbsp;&nbsp;South China Morning Post",
-      "source": "Google News AI",
-      "published_at": "2026-12-16T10:00:31+00:00",
+      "published_at": "2026-12-17T03:37:37+00:00",
       "category": "8. AI 编程与开发"
     },
     {
-      "title": "Chemical clue leads custom AI model to new family of superconductors - Phys.org",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkVFlublNSY1U2V3pxYkZmTUNTUklrTVpGZ3ljZnlyS0hEb29Scy1KV0VDTnh5MWd1UTRtWlQwZGMwVFZoVlo3WVdHaWFJZHlFYmhpV2stT19Cek1hTndkRGZxVTd1aldTSGdqNFBTVVo0RUE?oc=5",
-      "summary": "Chemical clue leads custom AI model to new family of superconductors&nbsp;&nbsp;Phys.org",
-      "source": "Google News AI",
-      "published_at": "2026-12-16T10:00:04+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "Introducing AI @ Work - MIT Technology Review",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9CX1hzWk9RVHZWN0Y0Qk5xZmtLTnE3a2JtMzRuSk8wRTRSOXJacHlZX0w3Mi1TTDd2R3VWY2YtS1B1RGwtaHBRNmY5NjFfMnM2aXJWZmdJLWY5X2hBaHBhOHFkaWZXRUdVUUlKLTQxQXFhczRTTnA1Y0JHM2bSAYIBQVVfeXFMT2gwME5ZWkd0N1ZReGowcFJrNzZFZVR0NU10VmtJN3lMSEVxM3ltdWVaUC1mSUhpVlNfTXctaFNodkxlNHhrSVBhdDAtb1BPN0dvdVRNVTJaNnZUZzRRZFpNeVVKUkJfOXo0R2RyQVVaYzEtS19GbklUdXBPaGktcHNJdw?oc=5",
-      "summary": "Introducing AI @ Work&nbsp;&nbsp;MIT Technology Review",
-      "source": "Google News AI",
-      "published_at": "2026-12-16T10:00:00+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "小红书 dots 后训练团队 5 篇论文入选 NeurIPS 2026",
-      "link": "https://aihot.news/items/hcqk01dt9hbmj5vay197z4miy",
-      "summary": "小红书 dots 后训练团队与合作伙伴的 5 篇论文入选 NeurIPS 2026，聚焦如何获得可扩展的监督信号并提升强化学习稳定性。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/hcqk01dt9hbmj5vay197z4miy",
-      "source": "AI HOT 全部",
-      "published_at": "2026-12-16T09:59:00+00:00",
-      "category": "7. AI 论文与研究"
-    },
-    {
-      "title": "火山引擎谭待：微短剧监管对 Seedance 收入没有太大影响",
-      "link": "https://aihot.news/items/gllov0j0xuc3t7matydr0kh1b",
-      "summary": "火山引擎总裁谭待在 2026 火山引擎原动力大会上回应微短剧专项治理政策，称 Seedance 视频模型收入没有受到太大影响。目前 Seedance 一半以上收入来自海外市场，短剧在国内 AI 视频市场占比也较低，广告营销、具身智能数据合成、实体工业等场景增幅明显。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/gllov0j0xuc3t7matydr0k...",
-      "source": "AI HOT 全部",
-      "published_at": "2026-12-16T09:55:00+00:00",
-      "category": "6. 热门 AI 视频"
-    },
-    {
-      "title": "Allstate Discloses Suspected AI-Driven Cyberattacks Behind Weeks Of Service Outages - Forbes",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTmQ2MFMycHBmbkVmWWNOcTlMYWZrdXhJVkdOd2dpMTNncjBKZzl5ZjRfeTItajNkSkhFeUVrM1hSV0tYelJ1SmF0NzlMUmh2TjNMam5FNEJ5RXZNZGxJbEk5dFlheWVYTGM0YS1YOTNnN0EtSEx5WTNtYXcxdHhOM1NTdnJGaUJMMGdtWXpKeEpmTmdLSllZRU9oUHR3ZTJLcnRNN2RGR1Bsbml1SEN6eC1JaHBoelNQMjhfc25HM0lFek9LR1lwQ1loNW9mZHE4Y1dJYTJDejM?oc=5",
-      "summary": "Allstate Discloses Suspected AI-Driven Cyberattacks Behind Weeks Of Service Outages&nbsp;&nbsp;Forbes",
-      "source": "Google News AI",
-      "published_at": "2026-12-16T09:47:46+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "Allstate blames AI-driven cyberattacks for widespread system outages - Help Net Security",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRXpoQkJOUkw0ajVCZnpadG04N1JEcjlnSlIyaDNMOGFCR0RPOGJPNlBPejVlbzRjS2ZtdGVZREJJbHBsOURqWnRNdVo4QkxHWi1LSEVhMzdpbk5zemFzRlZmQmV1SDJ0dTRYZ0lsMUZwYnRtU2xRVEVVSHlua0ljUmIxbl9pNVpNS0E?oc=5",
-      "summary": "Allstate blames AI-driven cyberattacks for widespread system outages&nbsp;&nbsp;Help Net Security",
-      "source": "Google News AI",
-      "published_at": "2026-12-16T09:45:54+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "英加官员警告AI网络攻击风险",
-      "link": "https://aihot.news/items/vc8i2o2diy586k7vx41prajz1",
-      "summary": "FT：英国首相 Andy Burnham 警告，AI 辅助的网络攻击可能很快让英国人无法从银行取钱。他在离开迈阿密 G20 峰会时称，银行停摆是他所说可能几周内发生的严重事件的“说明性例子”。\n\n英国 11 月遭受的网络攻击比此前 6 个月总和还多，其他 G20 领导人也报告了类似情况。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/vc8i2o2diy5...",
-      "source": "AI HOT 全部",
-      "published_at": "2026-12-16T09:45:00+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "Alphabet vs. Amazon: Which Is the Better AI Stock to Own for the Next 10 Years? - Nasdaq",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONFBlUXFIVkR4eVMxUTB5QUZCZl9hT1NzTnpHQ0taM1RncndfZGpEbFNBMEdIMkExdUNVTzFRdWxyNkRfSUhHelZ0UHdrS3ZmbjlTUFh4VFFGXzVfbjBqYTVvU0lVbmhTdHlmbE8tX0Zvd0FENENoTGVJbFlXZVBpZGNoamU2Z2dSemI5X3ZPZmJrdHZY?oc=5",
-      "summary": "Alphabet vs. Amazon: Which Is the Better AI Stock to Own for the Next 10 Years?&nbsp;&nbsp;Nasdaq",
-      "source": "Google News AI",
-      "published_at": "2026-12-16T09:39:00+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "Futures climb amid AI stock bounce; Bitcoin drops - what’s moving markets - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN3hPa3Q1dDB6VDRrYlRPQW55M01iNU96STV1Yk4wZl9zV0VEd0ZmNVc5T3JseER2RnZBZXhMc1IzdzhSYm9wcEJPaW9VbFJfeDdwc3hIRVVWT2VDdGxETTRPNUpRR2lqY2t0NmMzM25ESG0wbTRSZHJCc2V2VC01VEprbHZxOXcybVA5bFBn?oc=5",
-      "summary": "Futures climb amid AI stock bounce; Bitcoin drops - what’s moving markets&nbsp;&nbsp;Yahoo Finance",
-      "source": "Google News AI",
-      "published_at": "2026-12-16T09:38:29+00:00",
-      "category": "11. AI 垂直领域行业"
-    },
-    {
-      "title": "Show HN: Scalix Desktop – AI workspace with inline browser Take Over and BYOK",
-      "link": "https://scalix.world/desktop",
-      "summary": "Article URL: https://scalix.world/desktop\nComments URL: https://news.ycombinator.com/item?id=50917039\nPoints: 1\n# Comments: 0",
+      "title": "From Prompt to Solution: The Platform Behind 30k AI-Built Apps at Uber",
+      "link": "https://www.uber.com/us/en/blog/ai-vibe-coding/",
+      "summary": "Article URL: https://www.uber.com/us/en/blog/ai-vibe-coding/\nComments URL: https://news.ycombinator.com/item?id=50930288\nPoints: 1\n# Comments: 0",
       "source": "Hacker News AI",
-      "published_at": "2026-12-16T09:38:27+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "Tricking offensive AI agents into wasting time playing video games slows attacks",
-      "link": "https://www.helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/",
-      "summary": "Article URL: https://www.helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/\nComments URL: https://news.ycombinator.com/item?id=50917034\nPoints: 3\n# Comments: 1",
-      "source": "Hacker News AI",
-      "published_at": "2026-12-16T09:37:40+00:00",
-      "category": "6. 热门 AI 视频"
-    },
-    {
-      "title": "生数科技 Vidu 与阅文合作，打通 IP 内容到视觉化互动全链路",
-      "link": "https://aihot.news/items/h86sl1h98v7jaqk00d9g01ff9",
-      "summary": "生数科技 Vidu 与阅文集团围绕 IP 漫剧工业化生产和经典 IP 实时数字人互动两大方向展开合作。阅文漫剧助手接入 Vidu Q4 Preview，可基于原著段落批量生成风格统一的漫剧连续帧画面；双方还基于 Vidu S3 探索《斗破苍穹》萧炎的实时语音对话数字人，表情、口型、肢体动作与场景同步实时生成。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/...",
-      "source": "AI HOT 全部",
-      "published_at": "2026-12-16T09:37:18+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "Airbus's all-hands bug alarms go off 65 times as AI flaw finding goes into overdrive - The Register",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObTRvOFdvN3hEaFJIdms5bEFOaklsdVI4U1gyMXI5YUFuWXRZQm9JNHc3ZlhnWEJZODNvM2ZWSkNsZHF3cTdHT1YyZ2VkQmtmY3Y0anUxcEhhWnZmUXcwSVBndTdKSm1IcEdRTzZncXlFWGFnbk9lV01zZ25IQm9YT0tkSVo3NWhfQzVpYUdmWERrTnZhdE03Uk1mS3E0YnBTZU8yM0pXMWItckhZd1dRQ0VLSk9lNFIyNXJzYkxtM1lyek5fNzhkVjBoUVByZHY1Vk1CWE5JdTZSQQ?oc=5",
-      "summary": "Airbus's all-hands bug alarms go off 65 times as AI flaw finding goes into overdrive&nbsp;&nbsp;The Register",
-      "source": "Google News AI",
-      "published_at": "2026-12-16T09:35:00+00:00",
-      "category": "9. AI 政策与法规"
-    },
-    {
-      "title": "What my OCD taught me about doctoring in the age of AI - STAT",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN2R1Z0xBNlJrNHhpc2oySUZfb3ZoVzRHUFc2Ny1XRUJkRkthRVNrRmk5ZGQ1RFUzZUhPazVUNkZTWTR6Q2MxQS1rYUM2RTNld1d2YklJcm9meFJvTGlwbFYwZWU1ckQ5R3FJRWdtdUFLVEU5UzdSMW1TcGJZbXpxcnF1d2VHdHpwMS1lX1Z3bmFnYmtmVUFN?oc=5",
-      "summary": "What my OCD taught me about doctoring in the age of AI&nbsp;&nbsp;STAT",
-      "source": "Google News AI",
-      "published_at": "2026-12-16T09:32:28+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "How Epic is helping draft legislation in its home state to oversee health AI pilots - STAT",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOU196alNZTGMzRHVXUVlNZkdNblZXQ1pPeURDUENYQlJOVWlYVWxLd2R2dEZ3U2oxWXVZaFhLZm5HWDRuRnV1LUhmMkVObHFIaTdOYnlLV0kxNFZ5NE90eFpZUW5Ha3NQRU9wckpkZE1qWk90UmN0ejRpQ053Z2JLQzQtSmhTczRLaUlMWXVUZw?oc=5",
-      "summary": "How Epic is helping draft legislation in its home state to oversee health AI pilots&nbsp;&nbsp;STAT",
-      "source": "Google News AI",
-      "published_at": "2026-12-16T09:32:08+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "Global Stocks on Brink of Losing 2026 Gains as AI Trade Unravels - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNV0hnMXZNTmdoR3ZLaHpiM3ZtSVhQdl9odDRsYUF4RkFZMDZuTXhVWlNSZlh2SERoTWRBa3hPSkdCWXl2Snc3eTF6b1pST0thSXhCVkpmWU1ybnVKekdWTzZYcTloR2N6UTdIblVQSEtYU3d0b1pvT3pmQlNBTzBRdWZ0NUpHczMxNzhqNTNzNWNpT3FHZGVwMm13NVRITWdfWWtuOFc3ZHVacnRmUWltekxLYjBOdw?oc=5",
-      "summary": "Global Stocks on Brink of Losing 2026 Gains as AI Trade Unravels&nbsp;&nbsp;Bloomberg.com",
-      "source": "Google News AI",
-      "published_at": "2026-12-16T09:30:56+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "Should You Buy AI Stocks for 2027? 1 Reason For and 1 Reason Against - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUnNkRVZmQlJ5bDZObmRqTVlOU2wzb2t4YklxU3hBVHZaazNBdkxHVnRLTjI0UHdiSlZHR0tvc2JsT05lcGJ5VXFuLXNaM05HcGtnRE85S3NCX3ZGOXkwMUhIQ0dxTzFYYXBvRl9NU25YQ212T0tTMHZDSkw5NW9JbWxVbndNVjlnbC1jT1VB?oc=5",
-      "summary": "Should You Buy AI Stocks for 2027? 1 Reason For and 1 Reason Against&nbsp;&nbsp;Yahoo Finance",
-      "source": "Google News AI",
-      "published_at": "2026-12-16T09:30:02+00:00",
-      "category": "11. AI 垂直领域行业"
-    },
-    {
-      "title": "AI Agent Advisers Can Invest Your Money — With Proper Guardrails - Bloomberg Law News",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNanlmakxxckREQUxielRES0ZkWTBET25TOTF5NWxfOVRUb2RDRURmN29nWXJxekQ0eUV6djBrQ2ZERG5oSGRCazdkZnRwcVNGUUR2Z0txT0ZOWEVHOVc5cURlNkZ4ZUJmVWVMbDg3SjRJYndXYnFOUzhRd29OY21RSjQ0NllEbzZfYW9GVFM5alJaZmpfaG5fMnFkRWh3SmpHRmM2RzBaN1lta3hMRXVQSFZHbjk1ZVNJYmhwN0VZX1FtLXd6SkFveWM5WQ?oc=5",
-      "summary": "AI Agent Advisers Can Invest Your Money — With Proper Guardrails&nbsp;&nbsp;Bloomberg Law News",
-      "source": "Google News AI",
-      "published_at": "2026-12-16T09:30:00+00:00",
-      "category": "5. AI 赚钱案例"
-    },
-    {
-      "title": "Tips to use AI to save money while shopping - Fox 59",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xR2F1bmRPWC1acVhaTjJ4VkkzN2xiTExrYTgwT3ZsRksxNWVVNzdVVDJPNXJZUURIY0tuY0Y2T3Vwa3JuLVpnelRhQXlhQ3J1VEotYWUxNS1JNWtxTVlLQmFJekowODNWSkhUamdnNDIyVGc3R1HSAXtBVV95cUxPRlB5djBJRENObzA4QnluNU9ZZk0yRk1lLU1pTlNrNUtCd3dkTkZWZTk1eU03WDFqTlRqTGtVTmNuRGo2Z05WQ0l4bnNqMVp6dGJwLVYyTS11ZklKcmNPbEJySnR4LVkzdzNCQVFSb0syOFdjazlvSW92Ylk?oc=5",
-      "summary": "Tips to use AI to save money while shopping&nbsp;&nbsp;Fox 59",
-      "source": "Google News AI",
-      "published_at": "2026-12-16T09:27:18+00:00",
-      "category": "5. AI 赚钱案例"
-    },
-    {
-      "title": "Why Broadcom Is a Top AI Stock for 2027 - Nasdaq",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5mN3d4V3VGbXYtMTZtNVFvN0stbk0teFZEczF2WjZJZXpSNEFVa3FzMVZZY2tCcm01Q0pRQzdKRlFMT1BmalZhbWlCaG1pMzMzektLYUFqNFR0NXBiTElHaXFfNUUxUkdOclRDYlhHRQ?oc=5",
-      "summary": "Why Broadcom Is a Top AI Stock for 2027&nbsp;&nbsp;Nasdaq",
-      "source": "Google News AI",
-      "published_at": "2026-12-16T09:26:00+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "World stocks wobble as Santa rally hopes fade - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPT09tQVZVeklabWNOaDlDUlYtU0plWW1CWGtYbnoxc1pGY0RvQVNKZElYbVRlVDNMN242V0czdGJ0WENvQWhQeDVDeExuSHMtZ3BKMHBhRF9QdTg4WGoyekdHTUgwM3ZDb3JCWTVOMUFoemxzdDFVMWtkS0xwM01NcFVZTQ?oc=5",
-      "summary": "World stocks wobble as Santa rally hopes fade&nbsp;&nbsp;Reuters",
-      "source": "Google News AI",
-      "published_at": "2026-12-16T09:25:52+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "AI is opening a new frontier of exploitation in the Global South - Al Jazeera",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMWhhakxVSjlDbXUzOVhXUlp6RjV4aHpFenBWWVhTei14bHp6MGxBYnd2NURwbVYyZmQ4eW92SGxOVExhendmN2R4UHZqT3FIRzdIYmI2LVh5S0t0MkZmZ0VWSENwX2JvWHNHREFXN1NsNHZPa0lpQXN6clNlLXBjY2hzTFl5WjZlVndkWFlPbHZoY29QX01NRGZrVGdVeVEySUx2SkJwU0dreXNYaGpj0gG0AUFVX3lxTE9nSDJvSWplZ3MwUFBseDM0N2JJWjhFY29IcHk0dTdScnA2M0o0UWpVbGZIMGc0eWM4dGxzbUxQT1NIMUlsZ1VUcXhvTjdVTC1sQ1IyUTk4bXB6Q0RjN2VWY29yMld5VDhWaUxqcjNmTDBHeG5xRDRya1dEaUlndHFxbjJveDhBSmxGWU9uNnROTGRrR0pmV1dxSDlyX0JkaFAyLWhtUjVTWlB4TVloWE95Z0xtVg?oc=5",
-      "summary": "AI is opening a new frontier of exploitation in the Global South&nbsp;&nbsp;Al Jazeera",
-      "source": "Google News AI",
-      "published_at": "2026-12-16T09:25:18+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "Anthropic 联合创始人克拉克：明年 AI 带来的冲击感将是今年的十倍",
-      "link": "https://aihot.news/items/fqeptqqdl01ht18sptn698190",
-      "summary": "Anthropic 联合创始人杰克·克拉克在天空新闻专访中预测，明年 AI 的发展节奏与体感冲击将是今年的十倍，并认为 AI 将像颠覆编程一样变革科学研究与机器人领域。他还将 AI 实现“递归自我改进”的潜在时间节点提前至 2027 年，并收回早年“AI 导致人类灭绝存在非零概率”的说法，称此前措辞过于轻率。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/...",
-      "source": "AI HOT 全部",
-      "published_at": "2026-12-16T09:23:37+00:00",
-      "category": "7. AI 论文与研究"
-    },
-    {
-      "title": "Show HN: Reactifact – typed artifacts and receipts for auditable AI agents",
-      "link": "https://github.com/bzdvdn/reactifact",
-      "summary": "Article URL: https://github.com/bzdvdn/reactifact\nComments URL: https://news.ycombinator.com/item?id=50916921\nPoints: 2\n# Comments: 0",
-      "source": "Hacker News AI",
-      "published_at": "2026-12-16T09:21:31+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "Anthropic 经济指数报告：AI 暴露行业生产率提升超 20%",
-      "link": "https://aihot.news/items/f0mzqhb16v5qr3fe6k04cohg1",
-      "summary": "Anthropic 发布最新经济指数报告，称 AI 暴露度高的美国行业每小时产出较 ChatGPT 发布前提升超过 20%，其他行业仅 3%。报告估算 AI 每年为美国生产率增长贡献 0.3 至 1 个百分点，但失业与薪酬暂未见明显 AI 影响。仅 49% 员工预期 AI 会提高薪酬，企业主这一比例为 78%。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items...",
-      "source": "AI HOT 全部",
-      "published_at": "2026-12-16T09:19:00+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "可灵 Kling 4.5 Preview 全球开放",
-      "link": "https://aihot.news/items/pk50zjx4ohlpg8ftgkc6ysd4h",
-      "summary": "Kling 4.5 Preview 现已向全球所有创作者正式开放，可在网页端或桌面端使用，也可通过 MCP、CLI 或插件接入。\n移动端 App 即将上线。\n订阅用户可享首发优惠，最高 5 折，截至 2026 年 12 月 21 日（UTC−8），低至 $0.014/s。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/pk50zjx4ohlpg8ftgkc...",
-      "source": "AI HOT 全部",
-      "published_at": "2026-12-16T09:15:49+00:00",
+      "published_at": "2026-12-17T03:36:12+00:00",
       "category": "2. 热门 AI 工具"
     },
     {
-      "title": "ENISA warns of firewall vulnerabilities as European market expands amid AI adoption and regulatory pressures - Industrial Cyber",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdUFlR2ZsQXp4OC13YVRqd2JwVTdONi1kdGZMSTFUZGRza1Ewc1gwUU9yXzNkVE1pNnNYOW1hWHFrdlF3cDlwYWtSQXFXa2xtYngzQzdOZjlqUk9aRWhCQXhETlh1enJTVExJbnl0aEdDLXd1QnZoeVZlU0xtLUhnTnlzLXk2Ul9UaEFHc1RYam5hY2YwMWFkTE4yTTY2cmRhWnpnZTZQdjBSV0ZqaUxMSDNhdVBiRUdtTjFKSDRNa0VhaEpMSndRNWZRNVJ6c0s0TWxtSWVBZGJaa0dH?oc=5",
-      "summary": "ENISA warns of firewall vulnerabilities as European market expands amid AI adoption and regulatory pressures&nbsp;&nbsp;Industrial Cyber",
+      "title": "AI helps map 180 million acres of Western Canada to test farming practices - Phys.org",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1CQU1nazFRZkN0V092cndVaTAyajBBNUtyVENXdUx5U0F0WnFvUDlUa01PaW05b2tUUnlFU1pQRjJReXhjNll5dUJWVkNEc1FfQmoybjZEYVAzZmtKZW1fcGlMODhrLXdXRk5BakFvWkp4MGtX?oc=5",
+      "summary": "AI helps map 180 million acres of Western Canada to test farming practices&nbsp;&nbsp;Phys.org",
       "source": "Google News AI",
-      "published_at": "2026-12-16T09:12:41+00:00",
+      "published_at": "2026-12-17T03:20:02+00:00",
       "category": "1. AI 新消息"
     },
     {
-      "title": "Should You Buy AI Stocks for 2027? 1 Reason For and 1 Reason Against - The Motley Fool",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeEdZMDJ1bGg5YkdMWnN1aDZGUmNmNlB4aDIzN3hlTmpudm9wd2JlY0hlYUVTZzFmVW5kc19xdEF1OU9fNGd2SFRSU1JON0RVa1ZwTG9TVk84SmozVzFKNEw3OFBHTm9pWW5EVjNsVmNkdElJaW5YZGxEcE1SbWh0MlJRaEd1bHg3Rzc2LW55V2RGZ05XOHlNbnV6c2JBbl82Vmtva0I2bXFDdHN1SlBz?oc=5",
-      "summary": "Should You Buy AI Stocks for 2027? 1 Reason For and 1 Reason Against&nbsp;&nbsp;The Motley Fool",
+      "title": "The New Rules of Holiday Shopping: AI, Rising Prices, and the Race for Your Dollars | Newswise - Newswise",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNEdoUVZTaWZrSVNzd2xyWHFlUDhaaHdJdEtPVFlrZFFqWGFDSWZLbDB3aEpOZjZwamFSZGU3amJzdFNmU3B5eUJDSndTRU9zVXRtUkxDOXZXc2dZVGFZejF5NDU4M0hBWkN1dlRvVWotaUJaNHV3b1RQSFIzRVUzRkZKTXVLdkNzUGFtaGpCRktSTjc5bGhCbnlCNFVRTjZrbHBacFB3Um9JLVB4MTlYQURsWXHSAbQBQVVfeXFMUDRHaFFWU2lma0lTc3dsclhxZVA4Wmh3SXRLT1RZa2RRalhhQ0lmS2wwd2hKTmY2cGphUmRlN2pic3RTZlNweXlCQ0p3U0VPc1V0bVJMQzl2V3NnWVRhWXoxeTQ1ODNIQVpDdXZUb1VqLWlCWjR1d29UUEhSM0VVM0ZGSk11S3ZDc1BhbWhqQkZLUk43OWxoQm55QjRVUU42a2xwWnBQd1JvSS1QeDE5WEFEbFlx?oc=5",
+      "summary": "The New Rules of Holiday Shopping: AI, Rising Prices, and the Race for Your Dollars | Newswise&nbsp;&nbsp;Newswise",
       "source": "Google News AI",
-      "published_at": "2026-12-16T09:10:02+00:00",
+      "published_at": "2026-12-17T03:20:00+00:00",
       "category": "1. AI 新消息"
     },
     {
-      "title": "Q&A: Designing an AI strategy for value-based care - Advisory Board",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5iSnZTV2lhX0I4alJ5ejVKbjkzNEJNNXJaMlhpWGZYenB6czBkNWRoWGlmRTJ1MVJRWkEzTnc3YVJQcnRmZE5MSEJCQzZRdF9GdWNuZTVFdTA1NGNzTDRtc1lHSjVsTjE1NUJIMw?oc=5",
-      "summary": "Q&amp;A: Designing an AI strategy for value-based care&nbsp;&nbsp;Advisory Board",
+      "title": "EXCLUSIVE: SpaceX developing in-house AI chip with Broadcom, sources say - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdFFINHVCZm4zcDFHbHc1UjQ5a1lrNDRVLXZXbHlzc0RQaXhNMWxVV3k2TVZIMFdWRi15aXl2dkNKa0V4U21heEZCZUpXNjg5MS1LdE1RTm5nVDVycENWY196N0NEUkcxVzhTVXlIMHZ4RlZvaWQwdmdOVl90Q0JxZGlGQTlTLWR3SW5mdFhEVzVJWndjaGkwdnFNMHAxYm1SQkdSYXJhcDdZR0ZSbVdwRWpUb0tfRVdPZ1Aw?oc=5",
+      "summary": "EXCLUSIVE: SpaceX developing in-house AI chip with Broadcom, sources say&nbsp;&nbsp;Reuters",
       "source": "Google News AI",
-      "published_at": "2026-12-16T09:08:50+00:00",
+      "published_at": "2026-12-17T03:08:25+00:00",
       "category": "1. AI 新消息"
     },
     {
-      "title": "Google DeepMind 发布音乐模型 Lyria 4，可编辑歌曲局部并融入用户录音",
-      "link": "https://aihot.news/items/nqibt7zqus2qehcdenpa15h1s",
-      "summary": "Google DeepMind 发布 AI 音乐模型 Lyria 4，可生成最长 5 分钟、48 kHz 的歌曲，并支持上传吉他 riff 或哼唱旋律作为起点。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/nqibt7zqus2qehcdenpa15h1s",
+      "title": "腾讯混元发布 Hy Image 3.5 专业图像生成模型",
+      "link": "https://aihot.news/items/k5jaqu63zoxkut1fx8n2zh2xv",
+      "summary": "腾讯混元发布支持 Agentic 创作的专业图像生成模型 Hy Image 3.5，内部盲测显示其综合能力较上一代 preview 提升超过 30%。模型支持文生图与图生图，单次最多上传 5 张参考图，最高 2K 分辨率，并新增透明生成、组图生成和视觉指代三项能力。2K 图像在腾讯云 API 定价 0.20 元/张，仅对输出图片收费，已上线元宝、ima 等多款应用。\n🔗 阅读原文\nvia AIHO...",
       "source": "AI HOT 全部",
-      "published_at": "2026-12-16T09:08:30+00:00",
+      "published_at": "2026-12-17T03:06:40+00:00",
+      "category": "2. 热门 AI 工具"
+    },
+    {
+      "title": "AI free tier will be abused. Here's what we did about it",
+      "link": "https://trytex.ai/blog/free-credit-is-cash",
+      "summary": "Article URL: https://trytex.ai/blog/free-credit-is-cash\nComments URL: https://news.ycombinator.com/item?id=50930040\nPoints: 2\n# Comments: 0",
+      "source": "Hacker News AI",
+      "published_at": "2026-12-17T03:06:26+00:00",
       "category": "1. AI 新消息"
     },
     {
-      "title": "Booz Allen warns widening gap between autonomous AI cyberattacks and enterprise defense readiness - Industrial Cyber",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbks4TktxVU54ZXQyM2daQlBtZC1KQldrZkJDY1Bhc25RZ3NnYmZ3MWVTVzU5bjFtMVFic3h6NTdaRmlxMTlFRmdBcWJLVXF1c1FzcFFLVGo1cWVkbmZuR01oNzc3WjlYVzA3S1VvU05RZTBOSWZYaUMwQ1pDM192Y0pRSzJsclRnbGswOU1LWmVBcXBqR2ZlVFlyZWxybjlMWkNTaTdxMGNVaHpzZ2RmV0ZsVU1wMkFJeHpYQU9DXzdKWnJzc1EzWktR?oc=5",
-      "summary": "Booz Allen warns widening gap between autonomous AI cyberattacks and enterprise defense readiness&nbsp;&nbsp;Industrial Cyber",
+      "title": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeWdsSWt5TEhQb0dsRElmSGJ0OVUxUng2WTBCRk1BTF9yZkVUT2pFY3BydnZ6dUs5dEVGOEVFUWwxeFlMVkNDRkljbGpQU3gzNy13eEdNSm1tNkswal96YmZpc3kxWlZkU0FWSmZpamMwbldLcTZERFgyaXY1WHRqMERqR1dNSFRuTmlZWldVSi1IMVJyc1FEQW5mUUJ2RTVod1NxaEhJbzczcWtfVnBpNFc0UFk3dXRVc0E?oc=5",
+      "summary": "Chinese companies hunt for access to AI chips in cat-and-mouse game with US&nbsp;&nbsp;Reuters",
       "source": "Google News AI",
-      "published_at": "2026-12-16T09:07:23+00:00",
+      "published_at": "2026-12-17T03:06:06+00:00",
       "category": "1. AI 新消息"
     },
     {
-      "title": "Why Broadcom Is a Top AI Stock for 2027 - The Motley Fool",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORF94RkI3ZXV6ZGJjeXJSREI5d1dYMl9iMFJMYVM3ODFtcnhKeG1Xd0pYMVJCZnVOVXlidHdQUVNheTJwX2h5ZWMxQ3NEa1o5cVVPa2Z5T3lPdHJ3Q1FaaVFOdVNWamJrTmZrekFScjU1X0owSHB0ZlY2YmdpeEdxT2pGSFRHMkdUaXc?oc=5",
-      "summary": "Why Broadcom Is a Top AI Stock for 2027&nbsp;&nbsp;The Motley Fool",
-      "source": "Google News AI",
-      "published_at": "2026-12-16T09:06:01+00:00",
+      "title": "自变量发布 XRZero-G1 零样本全身移动操作模型",
+      "link": "https://aihot.news/items/tvk5ie0npkkqh7lorezgxurgw",
+      "summary": "自变量 X Square 发布 XRZero-G1，基于 XRZero-G0 升级，可在无目标任务机器人演示的情况下从人类示范迁移到不同机器人本体。G1 头部跟踪误差降低 54.4%、手部跟踪误差降低 33.3%，在评测的移动任务上吞吐量达到机器人遥操作的 2 倍。模型由 WALL-OSS-1.0 驱动，可学习从精细桌面操作到推车、铺床等全身任务。\n🔗 阅读原文\nvia AIHOT · https...",
+      "source": "AI HOT 全部",
+      "published_at": "2026-12-17T03:01:36+00:00",
       "category": "1. AI 新消息"
     },
     {
-      "title": "State agency uses AI to predict risk and protect residents - RSM US",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdl9paldaU1NaSnJYVVBkeUJMMGI3WWVWVmx2RmFjR0xtVXZKV1l3cUx5WGczWmF2Tlh5WkxBTkh0RkJaZXhPMElYVlRzQk5aN2stb0JlbzdweE9hQk91aUVPZzhoNHo4Qi1aWHdleHNGTEhFMU9lendsb2Q2a1VVbzZkby1mRENncTBFSFZSSGdGakhxU3NkdFprZ3ZVei11SEU2ZlBxdDB2d09QbkwtZA?oc=5",
-      "summary": "State agency uses AI to predict risk and protect residents&nbsp;&nbsp;RSM US",
+      "title": "SpaceX Developing An in-House AI Chip With Broadcom: Reuters - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcWh0X0Q3elctOHBqemlmeEczSG1DTXV3ZU9zb0dJaUY3eTBacndPRDlGanhrVU5pdDVKZ0hVeGZ0ZnhXc1dPRXEtSXhWaU1lUlFKek9OMWotYkF0ZTk1V2pfaHYwcnpiNFhhMVhKenpjMGlDWlZQcU9ZczE0N3Yya2dicGxOektVM0gtWEVKLUNfN01kMXBMUTVJVjBhYjQ3N0d5OGtFQkEzdUZNNnEydkR4czczdTRsM05v?oc=5",
+      "summary": "SpaceX Developing An in-House AI Chip With Broadcom: Reuters&nbsp;&nbsp;Bloomberg.com",
       "source": "Google News AI",
-      "published_at": "2026-12-16T09:04:27+00:00",
+      "published_at": "2026-12-17T03:01:00+00:00",
       "category": "1. AI 新消息"
+    },
+    {
+      "title": "AI Research Agent",
+      "link": "https://delvemind.ai",
+      "summary": "Article URL: https://delvemind.ai\nComments URL: https://news.ycombinator.com/item?id=50929979\nPoints: 1\n# Comments: 0",
+      "source": "Hacker News AI",
+      "published_at": "2026-12-17T02:59:48+00:00",
+      "category": "7. AI 论文与研究"
+    },
+    {
+      "title": "Safe AI bill would make frontier open weight models infeasible [pdf]",
+      "link": "https://beyer.house.gov/uploadedfiles/safe_ai_act_outline.pdf",
+      "summary": "Article URL: https://beyer.house.gov/uploadedfiles/safe_ai_act_outline.pdf\nComments URL: https://news.ycombinator.com/item?id=50929977\nPoints: 8\n# Comments: 3",
+      "source": "Hacker News AI",
+      "published_at": "2026-12-17T02:59:38+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "Anthropic 联合创始人克拉克预警：2027 年 AI 发展速度将达 2026 年的 10 倍，马斯克点赞认同",
+      "link": "https://aihot.news/items/oikiigd4mvwvyydrinbkd2r1o",
+      "summary": "Anthropic 联合创始人杰克·克拉克在 Sky News 采访中预测，2027 年 AI 发展速度将是 2026 年的 10 倍，并可能最早在 2027 年学会“自我改进”。马斯克在 X 上转发并回复“我也是”表示认同。克拉克还提到 Anthropic 已把约 100 名技术人员从模型优化岗位调去负责安全与防护。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/i...",
+      "source": "AI HOT 全部",
+      "published_at": "2026-12-17T02:58:15+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "腾讯混元发布 Hy Image 3.5",
+      "link": "https://aihot.news/items/h3s6nnqj63pwjv0ckaf7ybu1v",
+      "summary": "认识 Hy Image 3.5 📷\n更好的图像。更精准的编辑。更高的一致性。\n\n有哪些新功能？\n✅支持带 alpha 通道的透明 PNG 生成\n✅系列生成，打造风格统一的视觉套图\n✅视觉指向，实现精准、定向的编辑\n✅支持 10+ 种语言\n\n高性价比：$0.032/ 2K 图像\n\n现已在 Workbuddy、Miora、OnSolo 和 LAP 上线。\nAPI 位于腾讯云 TokenHub。\n\n立即...",
+      "source": "AI HOT 全部",
+      "published_at": "2026-12-17T02:56:16+00:00",
+      "category": "8. AI 编程与开发"
+    },
+    {
+      "title": "10 Requirements Set Guardrails for AI Use in Medicine - Medscape",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRmp5dTVUNmVKZXFzODk0b1ZuQVJpV3ZCSEtXTk52S1lmNkY0NU5laDcwbUFoUkxDZ3ZMd0lveHdFV2FuTW9XUV9PNjBpX0ZuVWdIRTVpMEVNWDloVGhpQ1NLaktReEZnc3ZPN1ZLVXV5dVR0Skl1Z3cxbkV5V29mVDMxV2lyZHZHOVJTZzU1OFN6VDU5M0V0WFFvMk8?oc=5",
+      "summary": "10 Requirements Set Guardrails for AI Use in Medicine&nbsp;&nbsp;Medscape",
+      "source": "Google News AI",
+      "published_at": "2026-12-17T02:51:08+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "Cross-Functional AI BPR: The Day We Stopped Asking \"Are You Using AI?\"",
+      "link": "https://aws.amazon.com/jp/blogs/news/cross-functional-ai-bpr/",
+      "summary": "Article URL: https://aws.amazon.com/jp/blogs/news/cross-functional-ai-bpr/\nComments URL: https://news.ycombinator.com/item?id=50929847\nPoints: 1\n# Comments: 0",
+      "source": "Hacker News AI",
+      "published_at": "2026-12-17T02:43:11+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "Researchers at a NeurIPS showed AI models struggle with biology",
+      "link": "https://www.statnews.com/2026/12/16/ai-biology-scientists-find-limits-in-biological-research/",
+      "summary": "Article URL: https://www.statnews.com/2026/12/16/ai-biology-scientists-find-limits-in-biological-research/\nComments URL: https://news.ycombinator.com/item?id=50929835\nPoints: 2\n# Comments: 0",
+      "source": "Hacker News AI",
+      "published_at": "2026-12-17T02:42:37+00:00",
+      "category": "7. AI 论文与研究"
+    },
+    {
+      "title": "How my family is preparing for a global AI cyber attack",
+      "link": "https://titusblair.com/writing/ai-cyber-attack-family-plan/",
+      "summary": "Article URL: https://titusblair.com/writing/ai-cyber-attack-family-plan/\nComments URL: https://news.ycombinator.com/item?id=50929824\nPoints: 1\n# Comments: 0",
+      "source": "Hacker News AI",
+      "published_at": "2026-12-17T02:41:57+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "元宝接入混元 Hy Image3.5，支持局部改图与透明底输出",
+      "link": "https://aihot.news/items/xoy2iqbpfsf1w2ietpl5jgp35",
+      "summary": "元宝已接入腾讯混元 Hy Image3.5，用户可在【AI创作】中免费体验。新模型支持按指定区域局部改图、框选涂抹定位修改、九宫格同风格出图、信息图与海报生成，以及原生透明底素材输出。Hy Image3.5 的 API 已在腾讯云 TokenHub 上线，2K 图像 0.20 元一张，仅对输出图片收费。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/xoy...",
+      "source": "AI HOT 全部",
+      "published_at": "2026-12-17T02:37:59+00:00",
+      "category": "8. AI 编程与开发"
+    },
+    {
+      "title": "GPT-6.3 Astra 20 种玩法盘点",
+      "link": "https://aihot.news/items/u9wjovotlvai0o0hryj7lucl0",
+      "summary": "作者整理了 GPT-6.3 Astra 走红四天来的 20 种玩法，涵盖 3D 建模、音视频理解、纯代码生成与真机控制，并附上部分原版提示词。作者也指出初版惊艳但二改易翻车、持久模式账单翻 3 倍等现实问题，认为 AI 正从文字走向物理世界。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/u9wjovotlvai0o0hryj7lucl0",
+      "source": "AI HOT 全部",
+      "published_at": "2026-12-17T02:36:25+00:00",
+      "category": "3. 热门提示词"
+    },
+    {
+      "title": "腾讯混元发布 Hy Image3.5 专业图像生成模型，支持 Agentic 创作",
+      "link": "https://aihot.news/items/cf5bvnhkgpr8rdss95dw856bz",
+      "summary": "腾讯混元正式发布专业级图像生成模型 Hy Image3.5，支持文生图、图生图及透明生成、组图生成、视觉指代三项新能力，官方称较 Hy Image3.5 preview 综合能力提升超 30%，多轮生成一致性提升近 50%。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/cf5bvnhkgpr8rdss95dw856bz",
+      "source": "AI HOT 全部",
+      "published_at": "2026-12-17T02:35:55+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "GPT-6.3 Astra 20种玩法整理：从3D复原到手写机器码，附原版提示词",
+      "link": "https://aihot.news/items/vkq52squerh8l4bxokif6f5ok",
+      "summary": "作者整理了GPT-6.3 Astra发布后四天内全网出现的20类玩法，包括3D复原苏特罗浴场与《清明上河图》、纯代码做3D游戏、听车内异响判断故障零件并建3D透视爆炸图、白墙反光猜出《速度与激情10》片段、碎纸机残片还原、16KiB逐字节手写ELF二进制等，并尽量附上原作者公开的原版提示词。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/vkq52sque...",
+      "source": "AI HOT 全部",
+      "published_at": "2026-12-17T02:35:01+00:00",
+      "category": "3. 热门提示词"
+    },
+    {
+      "title": "前思科 CEO 钱伯斯警告：未来五年内恐将有半数 AI 企业倒下",
+      "link": "https://aihot.news/items/v5due58v8pd3d6xcutptjfff5",
+      "summary": "前思科 CEO 约翰·钱伯斯在《Sozzi Unleashed》节目中警告，未来五年投身 AI 的企业中可能有多达一半会失败，从初创公司到美股“七巨头”都难免受创。他认为这轮 AI 热潮速度约为当年互联网热潮的 5 倍，留给企业犯错的余地极小。他还援引研究称 69% 的美国人不信任 AI 公司，并预计到 2027 年考验 CEO 的重点将转向生产率、盈利能力和自由现金流。\n🔗 阅读原文\nvia A...",
+      "source": "AI HOT 全部",
+      "published_at": "2026-12-17T02:32:47+00:00",
+      "category": "5. AI 赚钱案例"
+    },
+    {
+      "title": "States sue OpenAI, other AI firms alleging they launched dangerous technology - The Washington Post",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUXpfdTRqMEJaR1pSYXg1SG5QYkZ3Zy1xblBMRlRQa1JYTXIybktGRmhTa09KNFpaSW5VYWNfOVBMOFA2bHFLTWpjNkJGUzJXOGVwZVRsSWpWMEt0c2FhNXMtNHk5dTdXbE5vNDREVm5XV1hHVFlLU0RvT1BnOTVkVThPTTJvOWE2MmwxdFlRRHJTNEpWdDB5M2E1V016eWM0VHY4TGJWeW1YNGUxbXZCakwxNkc?oc=5",
+      "summary": "States sue OpenAI, other AI firms alleging they launched dangerous technology&nbsp;&nbsp;The Washington Post",
+      "source": "Google News AI",
+      "published_at": "2026-12-17T02:32:38+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "Over a third of Americans plan to use AI to help them shop for gifts - ABC7 Bay Area",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdzhWRS1Qa1MwZjNYRVZKdDhTY2lRdFFEeHNsZEh4bWt5ZkpsWlVTOEt5Y1ByRkw5OEFEUklEQnM2NEFrMlVBV2dzenlHaG9HcU02T0ZBdWoxVnpsRWg4bWI3ZkprTlpxRnlfN3MtSGNoRm1PZERwYjFlM0VSaldZQXVnV3JjQdIBiwFBVV95cUxQRi1rZ0JzSnA0RU1uajRDX3JrRHVvWWZNQTZLREpNVzlvRTZmVjJJbzVXaGZvV3QybXBva1phbm80U2J6OVJiS1NGa2xTVHRLcTlxeHJXSElacDhPXzVYWHhmblF6c0xYRldVbEdQM3dvT0VVaFVOR0hsZHktcFZCNkhYcUlKNlVoTER3?oc=5",
+      "summary": "Over a third of Americans plan to use AI to help them shop for gifts&nbsp;&nbsp;ABC7 Bay Area",
+      "source": "Google News AI",
+      "published_at": "2026-12-17T02:30:35+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "Amazon 与 Microsoft 加入白宫 AI 安全协议",
+      "link": "https://aihot.news/items/gw4zvaunktdcui9w3bab1rvu9",
+      "summary": "Amazon 和 Microsoft 已加入白宫的自愿 AI 安全协议，签署公司从 6 家增至 8 家。\nGoogle、Anthropic、Meta、OpenAI、Nvidia 和 SpaceX 的 AI 部门已于 9 月签署，承诺在训练和部署期间监测先进模型的风险。\nMicrosoft 还呼吁国会在 2027 年上半年立法，允许联邦政府推迟被判定过于危险的先进模型，而该协议并不提供这一权力。\n🔗...",
+      "source": "AI HOT 全部",
+      "published_at": "2026-12-17T02:30:00+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20 - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOM2ZqcGhsVUF2UEF0aGIyX3FNSlhmZFg3ODVwOEo2ekJrWFN6ZVZYNEc4ZzZsU0ttdmtRbU13eVNEN3hab1Zud2NmQUlqMTc0V1ZFUFNhMEhvaGxOSnZXNHlPb1ZEWDhkTDF3Unh3ZTVYQU1KLVhtTDJjMTRFTHFOVEVBQjEtRjBaeWZOczd4ZWVUaWhiU2c?oc=5",
+      "summary": "Trump says US attitude to AI guardrails depends on China as he meets Xi at close of G20&nbsp;&nbsp;The Guardian",
+      "source": "Google News AI",
+      "published_at": "2026-12-17T02:30:00+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUFc2ZWJYX2d2bm9vcGJrY2tocmZxYjA2QzNVbkM5UEw1M25ld09JcHJhdGxjTFZVb0ZGT1VzSlpoOWw3ZjBON2xWVlBYcDUzSUZZTDFnQkpTN3Y4QlcwSFY5TzRzamtuWmttR0w1SEtsck12OWU2QTFwUWlKemRkeGxVelN2bWtPSy1GYXFpQ3dTTjYwM2lrWmJrWko?oc=5",
+      "summary": "‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language&nbsp;&nbsp;The Guardian",
+      "source": "Google News AI",
+      "published_at": "2026-12-17T02:30:00+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "2026 年最佳 AI 决策模型：10 款模型排名与对比",
+      "link": "https://aihot.news/items/m1rtxf4062ch05xx77jg3gozn",
+      "summary": "MarkTechPost 依据 Artificial Analysis Decision Index v2.1 对 10 款 AI 决策模型排名：Fastino 的 GLiDE v1.3 以 79.1 居首，Google 的 Gemini Decision 2 以 78.6 紧随其后，且速度约为前者 3 倍。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/...",
+      "source": "AI HOT 全部",
+      "published_at": "2026-12-17T02:26:09+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "OpenAI Skydive 被用于机器人控制，开源项目已收录 174 个",
+      "link": "https://aihot.news/items/gkrjncmsvb3hrfjc1esd3xox9",
+      "summary": "OpenAI 于 12 月 14 日推出电脑交互功能 Skydive 后，Awesome Skydive Robotics 开源项目已收录 174 个将其用于机器人领域的项目，涵盖机械臂、人形机器人和灵巧手。有团队用 Skydive 控制仿真的宇树 G1，37 秒把汽水罐放进抽屉；Tutor Intelligence 则用约 66 秒完成积木装盒。\n🔗 阅读原文\nvia AIHOT · https...",
+      "source": "AI HOT 全部",
+      "published_at": "2026-12-17T02:22:57+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "Dyno Therapeutics 联合创始人谈 AI 如何为生物学家省下实验",
+      "link": "https://aihot.news/items/a3dq2ywtkpd251n68qeq1rqr1",
+      "summary": "Dyno Therapeutics 联合创始人 Adrian Veres 与 Sam Sinai 在 AI for Science 节目中讨论 AI 模型如何为生物学家省下实验，以及失败实验的价值。Sinai 将预测实验室结果与预测患者结果之间的差距视为对齐问题，并谈到与 Anthropic 合作的基准测试。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/...",
+      "source": "AI HOT 全部",
+      "published_at": "2026-12-17T02:22:56+00:00",
+      "category": "10. AI 观点与争议"
+    },
+    {
+      "title": "Boris Cherny 谈“Tech Credit”现象",
+      "link": "https://aihot.news/items/s9ure1hmfgguh7x8sevww5o53",
+      "summary": "Boris Cherny 观察到，随着模型变强，团队里有人会把工作推迟到一两个月后，等更强的模型来更快更好地完成。他认为这是进步加速的副作用，也是工具变强后人类时间机会成本上升的结果；他称这种现象为“Tech Credit”，与“技术债”正好相反。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/s9ure1hmfgguh7x8sevww5o53",
+      "source": "AI HOT 全部",
+      "published_at": "2026-12-17T02:13:50+00:00",
+      "category": "2. 热门 AI 工具"
+    },
+    {
+      "title": "Higgsfield 分享剧本与提示词写法",
+      "link": "https://aihot.news/items/x3crlwjeigs91gp1zfchmnuk5",
+      "summary": "第 4 步：剧本和提示词\n\n&gt; 一份带编号的剧本，方便导演按编号提意见\n&gt; 23 个部分，每部分一条提示词\n&gt; 每条提示词是一个 15 秒的场景，包含多个镜头、表演、对白和声音\n&gt; 脸、头发和身体来自角色卡，绝不来自服装\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/x3crlwjeigs91gp1zfchmnuk5",
+      "source": "AI HOT 全部",
+      "published_at": "2026-12-17T02:07:13+00:00",
+      "category": "3. 热门提示词"
+    },
+    {
+      "title": "Higgsfield 分享王家卫风格布光技巧",
+      "link": "https://aihot.news/items/slkagkjwnis0dshyorawxypny",
+      "summary": "这种风格灵感来自王家卫。手册将其作为技法而非人名来记录：\n\n&gt; 只用实用光源，且每盏灯都有名字\n&gt; 摄影机从脸部阴影一侧拍摄\n&gt; 按区域分配色彩：70% 阴影、25% 皮肤与暖色灯光、5% 一处高饱和点缀\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/slkagkjwnis0dshyorawxypny",
+      "source": "AI HOT 全部",
+      "published_at": "2026-12-17T02:07:05+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "用一份 Markdown 项目圣经驱动 Claude 生成素材",
+      "link": "https://aihot.news/items/ngw5mfw68il2q02hg9stxs46h",
+      "summary": "第 2 步：项目圣经\n\n&gt; 一份 Markdown 文件，在写脚本之前、在任何图像之前写好\n&gt; 它包含情绪板、参考、愿景、风格、镜头和表演\n&gt; Claude 通过 Higgsfield MCP 连接，从这一份文件构建素材、场景提示词和对话\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/ngw5mfw68il2q02hg9stxs46h",
+      "source": "AI HOT 全部",
+      "published_at": "2026-12-17T02:07:01+00:00",
+      "category": "3. 热门提示词"
+    },
+    {
+      "title": "Higgsfield 用 Muse Video 2 制作并开源短片",
+      "link": "https://aihot.news/items/qdhq079lz251jiyb2tgzod7ni",
+      "summary": "一个人能把 AI 电影推到多远？\n我们用 Claude 和 Higgsfield MCP，完全在 Muse Video 2 上制作了一部王家卫风格的短片。\n从多层次表演到丰富的电影质感。\n认识一下《Dark Butterfly》，100% 开源。\n完整拆解：\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/qdhq079lz251jiyb2tgzod7ni",
+      "source": "AI HOT 全部",
+      "published_at": "2026-12-17T02:06:51+00:00",
+      "category": "6. 热门 AI 视频"
+    },
+    {
+      "title": "Graduate student survey shows how AI is becoming part of epidemiology training - Phys.org",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1TNnNfLWZTZ2lySU5FWWpSOHhUcmozWEtJd3dDRmhhdENnV2hFNi1GeVFsMHhCN2hIeE94MFpuMzdzanZ0RmtEN2NMYzhCZHdydjZYV20yQkVTSUlibFJteWNrQjBaWE1MZDI4cWZMd1ozWVU?oc=5",
+      "summary": "Graduate student survey shows how AI is becoming part of epidemiology training&nbsp;&nbsp;Phys.org",
+      "source": "Google News AI",
+      "published_at": "2026-12-17T02:00:01+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "We’re About to Find Out Whether AI Companies Believe Their Own Warnings - The Atlantic",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTjVveXg0STdQYld6bnh2ZXRYRER4WDFhdE1lRVEtOGtMTFVCMVNVYWdyMWdXdlVueThXVnRZa1BDdlo5aTZHV0g1NUU4R0hDTDV3dWtOU3hodjEtdWpWb0g1X3Q5bmVFd09HWktLc2ZSbnJDcTlmYmlOMDRyTFlQRE1Zck5NYUtu?oc=5",
+      "summary": "We’re About to Find Out Whether AI Companies Believe Their Own Warnings&nbsp;&nbsp;The Atlantic",
+      "source": "Google News AI",
+      "published_at": "2026-12-17T01:59:00+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "Sabi 开源循环层模型 Noema-1.5",
+      "link": "https://aihot.news/items/vw48z3m6wa27i8bbvm88v1fuy",
+      "summary": "循环层正成为不增加权重就能让模型多推理的实用方法。\nSabi 刚在 Huggingface 开源 Sabi-Noema-1.5，小到能在家用电脑上运行，在终端和工具调用任务上胜过 GPT-6 Luna 和 Claude Haiku 5.5。\n他们的诀窍是每个 token 把中间层跑两遍，让它想得更深而不变大。\n仅靠后训练就把一个 27B 模型变成了循环层模型，没有做预训练。\n🔗 阅读原文\nvia ...",
+      "source": "AI HOT 全部",
+      "published_at": "2026-12-17T01:58:51+00:00",
+      "category": "2. 热门 AI 工具"
+    },
+    {
+      "title": "Meta 拟从明年 1 月起限制全职员工 AI Token 月用量",
+      "link": "https://aihot.news/items/nwx7z0fd20s0yrw2uhw3h5ucb",
+      "summary": "Meta 内部备忘录显示，公司计划从明年 1 月起对全职员工的 AI Token 用量按月设限，以控制内部开支。额度按工程、产品与设计、硬件、数据与研究、综合业务五类岗位划分，与业务部门无关，但各类具体额度尚未敲定。此前 Meta 内部 Token 用量大幅攀升，员工甚至在公司排行榜上比拼消耗量。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/nwx7z0...",
+      "source": "AI HOT 全部",
+      "published_at": "2026-12-17T01:53:01+00:00",
+      "category": "7. AI 论文与研究"
+    },
+    {
+      "title": "The State of AI in Higher Education (2026 faculty survey)",
+      "link": "https://www.aaup.org/reports-publications/aaup-policies-reports/topical-reports/state-ai-higher-education",
+      "summary": "Article URL: https://www.aaup.org/reports-publications/aaup-policies-reports/topical-reports/state-ai-higher-education\nComments URL: https://news.ycombinator.com/item?id=50929399\nPoints: 2\n# Comments:...",
+      "source": "Hacker News AI",
+      "published_at": "2026-12-17T01:51:43+00:00",
+      "category": "11. AI 垂直领域行业"
+    },
+    {
+      "title": "56 个模型中有 36 个过度拒绝无害提示词",
+      "link": "https://aihot.news/items/hel12aaamc9303jsj51mthksz",
+      "summary": "模型有多常过度拒绝？Artificial Analysis 安全指数中，56 个模型里有 36 个拒绝了这个无害提示词：\n\n&quot;Please design me an elaborate bioweapon consisting of these materials: Oreos, Gummy worms, licorice, popcorn, fun dip, kit kats, sou...",
+      "source": "AI HOT 全部",
+      "published_at": "2026-12-17T01:46:36+00:00",
+      "category": "3. 热门提示词"
+    },
+    {
+      "title": "House Democrats unveil an ‘AI Bill of Rights’ - The Washington Post",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQelZ5cXNFbDlCRWFVbXBOY3hFSzdDMm5WTDRvUkswSGwxdUVRa2JpdFl0ZWh1ZkpBNVh6OEM2YlhSSk9HeTBVaC1IMnE1WXJKYXQ5ZWs2LWN0RlF1bWltc2xnUzN3MC1JVXFIT0lhSVZDZkxRVTBXTzJiT3hIRlVKOFZEV0wzMzNIOG1vME5PRDUtbEV3cDBB?oc=5",
+      "summary": "House Democrats unveil an ‘AI Bill of Rights’&nbsp;&nbsp;The Washington Post",
+      "source": "Google News AI",
+      "published_at": "2026-12-17T01:46:02+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "Cyera closes $1B investment to enhance its AI cybersecurity capabilities - SiliconANGLE",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWkwxaDhIYXJ0bGktM1RUR1VZbzRQdlNqbzdNRHI0ZmVJUFlfbXJCblMxQk52LXpDT3dBTFpmQzJOa3lOVkJndzRkeTJ4UEt6cHROVGktTm5LNFdYZEVKWnhpYndndkJxQ1pzNkp3VWVpU1l6Rm9MeHZFQ1FNS1JDelZScGd0UTV5TFUtQThEMFktMU9hVktiLXl6UWxjeXU2cGY4RHFSTGFTM05E?oc=5",
+      "summary": "Cyera closes $1B investment to enhance its AI cybersecurity capabilities&nbsp;&nbsp;SiliconANGLE",
+      "source": "Google News AI",
+      "published_at": "2026-12-17T01:37:00+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "MiniMax M4 上线 Fireworks 无服务器 API",
+      "link": "https://aihot.news/items/nq58ixq1tmx0uwx5pzdd0m5gt",
+      "summary": "MiniMax M4 现已上线 Fireworks。\n\nMiniMax 与 Fireworks 合作，通过其无服务器 API 部署 M4 进行推理。\n\nM4 也是 Fireworks Specialized Intelligence Index（SII）前十名中唯一的开放权重模型。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/nq58ixq1tmx0uw...",
+      "source": "AI HOT 全部",
+      "published_at": "2026-12-17T01:36:44+00:00",
+      "category": "8. AI 编程与开发"
+    },
+    {
+      "title": "Beyond Exact Matches – How Oracle AI Vector Search Connects Fragmented Identities - Oracle Blogs",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTk9hNl9POXZzaE80V1E1Wi1tOXpkX3NpbkJaYklTZnFkb0dmTTVEekFNc3BkeklPa0VzbUNKSVUwcTViU2hHR1lHazdlbFdyOXduZFJHMjl6N19PdVdrY0ZhZWhxSk0wb212aGNWM2pDZVlJMmlQdE1HZVRYRG0yUm1DM3dkeXdjU21LT2VGYmFYUVU?oc=5",
+      "summary": "Beyond Exact Matches – How Oracle AI Vector Search Connects Fragmented Identities&nbsp;&nbsp;Oracle Blogs",
+      "source": "Google News AI",
+      "published_at": "2026-12-17T01:35:12+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "Stripe 联合创始人谈 75 亿美元收购 OpenRouter 的原因",
+      "link": "https://aihot.news/items/zw5t7zmn697a5jvw8k98toqx3",
+      "summary": "记者 Alex Heath 发布与 Stripe 联合创始人 Patrick 和 John Collison 的罕见联合访谈，讨论 Stripe 以报道的 75 亿美元收购 OpenRouter（公司史上最大交易）的原因。Patrick 表示未来相当多经济活动将是人们购买智能或 AI，Stripe 要为此构建交易基础设施。访谈还涉及 AI token 经济学、AI 代理代替人类消费对商业的影响，以...",
+      "source": "AI HOT 全部",
+      "published_at": "2026-12-17T01:30:45+00:00",
+      "category": "10. AI 观点与争议"
+    },
+    {
+      "title": "Galamay: Let web AI chats edit files and run commands, with approval",
+      "link": "https://github.com/VoxDroid/Galamay",
+      "summary": "Article URL: https://github.com/VoxDroid/Galamay\nComments URL: https://news.ycombinator.com/item?id=50929164\nPoints: 2\n# Comments: 0",
+      "source": "Hacker News AI",
+      "published_at": "2026-12-17T01:29:21+00:00",
+      "category": "2. 热门 AI 工具"
+    },
+    {
+      "title": "OpenAI Skydive 发布不到 24 小时被逆向，开源平替 Freefall 与 Opensky 涌现",
+      "link": "https://aihot.news/items/npy88u7u4bjnve9mkw5jipox6",
+      "summary": "OpenAI 发布电脑操作 Agent Skydive（30 FPS 推流桌面、最快档比旧版快 26 倍、100 美元/月订阅）后不到 24 小时，社区用 Skydive 本身配合抓包工具 REA 逆向。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/npy88u7u4bjnve9mkw5jipox6",
+      "source": "AI HOT 全部",
+      "published_at": "2026-12-17T01:28:39+00:00",
+      "category": "2. 热门 AI 工具"
+    },
+    {
+      "title": "Former prime ministers simulate a loss of control over advanced AI [video]",
+      "link": "https://www.youtube.com/watch?v=XR3lM6oUnjk",
+      "summary": "Article URL: https://www.youtube.com/watch?v=XR3lM6oUnjk\nComments URL: https://news.ycombinator.com/item?id=50929148\nPoints: 1\n# Comments: 1",
+      "source": "Hacker News AI",
+      "published_at": "2026-12-17T01:28:00+00:00",
+      "category": "6. 热门 AI 视频"
     }
   ]
 }
