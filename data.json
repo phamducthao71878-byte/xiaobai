@@ -1,404 +1,404 @@
 {
-  "generated_at": "2026-12-24T03:58:24.887624+00:00",
+  "generated_at": "2026-12-25T03:44:54.574955+00:00",
   "items": [
     {
-      "title": "Blumenthal Warns OpenAI, Google, Meta and SpaceX AI Unit Against Whistleblower Retaliation - Law Commentary",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdHN3cnp5QWFjU01wME9YZFFYd1QybzIyTUdwY1ZGR3RzcXVnVWhkWmZNdlNvdEk3Z1RUOC1aR2dGZ1hMbUlERmFyUHlPOUhzT1pQY09wWFotZ0s4QS1DejV5YTZWNC1ULWtkRjU3VEhIRWVpcHR5Sk5OQmNxb29ZRDYtS1JMRzl4bkxsSmRucGViM0wwaXhSSmJ2UlByX3YxbFNV?oc=5",
-      "summary": "Blumenthal Warns OpenAI, Google, Meta and SpaceX AI Unit Against Whistleblower Retaliation&nbsp;&nbsp;Law Commentary",
-      "source": "Google News AI",
-      "published_at": "2026-12-24T03:47:00+00:00",
-      "category": "9. AI 政策与法规"
+      "title": "华为研究者展示 AI 从零编写芯片布局软件",
+      "link": "https://aihot.news/items/upjmcectupftvvbit4n7gq0y0",
+      "summary": "华为研究者展示，GPT-6.3-Astra 仅凭设计文件、C++ 编译器和空 Linux 容器，从零写出布局、时钟树与布线代码，并依据检查器反馈自行改写。在 2 个工艺节点的 7 个 RISC-V 设计上，其工具在全部 5 项指标上超过 OpenROAD 和一款领先商业工具，且无规则违规；14 个案例中 12 个满足时序，商业工具为 10 个。\n🔗 阅读原文\nvia AIHOT · https:/...",
+      "source": "AI HOT 全部",
+      "published_at": "2026-12-25T03:30:59+00:00",
+      "category": "2. 热门 AI 工具"
     },
     {
-      "title": "Google 论文：AI 触及多数职业，但很少覆盖一份工作的大半",
-      "link": "https://aihot.news/items/b7xquvtagp2z6i6zl59hpspsn",
-      "summary": "Google 一篇新论文基于 151 个国家、6000 万次 Gemini 交互，将工作对话映射到 O*NET 的 2,083 项工作活动。约十分之一的对话与工作有关，其中 250 项活动（如写文档、分析数据）贡献了 73% 的工作相关 AI 使用。这些活动出现在 78% 的职业中，但仅在 11% 的职业里占该职业至少一半的活动。\n🔗 阅读原文\nvia AIHOT · https://aihot....",
+      "title": "NUS与北大论文：编码智能体清理死代码时不知何时停手",
+      "link": "https://aihot.news/items/h2i1qmzupam83ifc9wppbsmhm",
+      "summary": "NUS与北京大学的研究人员构建了 RepoDiet 基准，用 164 个来自真实 Python 项目的清理任务测试 5 个编码智能体，且不提示应删除哪些文件或函数。首轮中 56.8% 的补丁删除了全部必需的死代码，但仅 9.3% 在无安全校验失败、无额外删除标记的情况下做到。部分通过项目自身测试的补丁仍破坏了公开功能，作者建议人工复核每一处删除。\n🔗 阅读原文\nvia AIHOT · https:...",
       "source": "AI HOT 全部",
-      "published_at": "2026-12-24T03:45:00+00:00",
+      "published_at": "2026-12-25T03:30:01+00:00",
       "category": "7. AI 论文与研究"
     },
     {
-      "title": "Partners in thought: AI helps humans search through memory",
-      "link": "https://www.fchampalimaud.org/news/partners-thought-ai-helps-humans-search-through-memory",
-      "summary": "Article URL: https://www.fchampalimaud.org/news/partners-thought-ai-helps-humans-search-through-memory\nComments URL: https://news.ycombinator.com/item?id=51032826\nPoints: 1\n# Comments: 0",
-      "source": "Hacker News AI",
-      "published_at": "2026-12-24T03:43:14+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "SEC pressed Anthropic to comply with Trump’s order renaming AI to super intelligence - The Washington Post",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSVVoWEhQcUxaSHotNFJjMVlLM09fUnRBQUU2WkYyS0hJRzlGQ21rS29JTnBGWEtRbl84LW51NHE2MThRMlVKNXdrVjNBYlAwbUlTeVBPQzY4RWxfVUhnQ3BYZm50VmN5Y0pyLTZ0TnZWQjcyeVg5dGxHQ2lSTDIwNF93S2RzZWdBTE91RVg5bk82eVZ5S29TV09uN0xyUmhFUVVzbDNfMU5FSzE5MzFFSzVjZjFvalBvZjJZbzJjZ05XVHhQdnRVeWhlYw?oc=5",
-      "summary": "SEC pressed Anthropic to comply with Trump’s order renaming AI to super intelligence&nbsp;&nbsp;The Washington Post",
+      "title": "‘100% domestic’ desktop, AI milestones: China’s year in tech breakthroughs - South China Morning Post",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYVdvaU1yOXpnUk9qaVlWb25LS000ZlpuOGUxejUtYmV5UV9HMGk4RWVBU1B0MUVQZnhhMVd3MGpOUEhDNkRwV0NkWTV3QjdTd1ZGd1h6OEZ2QkowT2liMFBaZ3hFcHRQelhqM1hIZjRLeEpEQm5pMnBtZ2RNUng1TGFlNnRKcnZwek9uNEJlYmdycmxGTUFBUkx4THdtNVduSDhIUlZZdHRSMU95RkHSAa4BQVVfeXFMTkhmMkc0amdDWlRPUEMxeTBmS0pfNURnSkZFQTJvOGhydjZZdEo4MHF1U280ZjhEOXFsYVdibDFKZUVJUml1ajhsM0s3YzZtUXJRckdLOFNld2NDa0ZIZDhaMlpmeklTQjhYSlVOd01feG5CLXoyaGJUWUtTRHhQMEpmWFJyX2V5YUVjbHhuOHEwQVJXYlhkOVptbzJ4bk5XQUJvcWlmRXdlenBza2Zn?oc=5",
+      "summary": "‘100% domestic’ desktop, AI milestones: China’s year in tech breakthroughs&nbsp;&nbsp;South China Morning Post",
       "source": "Google News AI",
-      "published_at": "2026-12-24T03:42:58+00:00",
+      "published_at": "2026-12-25T03:20:07+00:00",
       "category": "1. AI 新消息"
     },
     {
-      "title": "An astonishing year in AI (Welch Labs) [video]",
-      "link": "https://www.youtube.com/watch?v=CPYJvyDx9QE",
-      "summary": "Article URL: https://www.youtube.com/watch?v=CPYJvyDx9QE\nComments URL: https://news.ycombinator.com/item?id=51032802\nPoints: 1\n# Comments: 0",
+      "title": "Show HN: Read what AI said about a company you know",
+      "link": "https://app.broadcastwell.com/named",
+      "summary": "Article URL: https://app.broadcastwell.com/named\nComments URL: https://news.ycombinator.com/item?id=51045699\nPoints: 1\n# Comments: 0",
       "source": "Hacker News AI",
-      "published_at": "2026-12-24T03:39:55+00:00",
+      "published_at": "2026-12-25T03:11:25+00:00",
+      "category": "2. 热门 AI 工具"
+    },
+    {
+      "title": "A photo transcription benchmark for AI",
+      "link": "https://sielen.me/a-photo-transcription-benchmark-for-ai/",
+      "summary": "Article URL: https://sielen.me/a-photo-transcription-benchmark-for-ai/\nComments URL: https://news.ycombinator.com/item?id=51045687\nPoints: 1\n# Comments: 0",
+      "source": "Hacker News AI",
+      "published_at": "2026-12-25T03:09:32+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "Tencent restructures Hunyuan AI team amid ‘life and death’ race: source - South China Morning Post",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdHRERF91OVQxOXlOY3ZQZGp1dG1kUWQzV3NoWWpjc05BQ0NUeXEtSkhLYXcxcXdJLTRxNDlZVmp0UmVPZDd5cnk0bWJCNXgxZVpjZ3RUR0pQY0RLSlBoNGJsQm9LVy1aaHV4Q2o5V1pYWkZJWkw3RVR3VVAxMEpfR3pyejRBVTBPUThVUFpEVy1PYmJqdTVlM19nRmZkRndiMU85cmg0emhWOTZtY0JMbk1HdERrS3NMMFFz0gG7AUFVX3lxTE9pc3NZN0JhUGt3Wkp5VEdnWnRoUDFkSG9QcGZTQnpnT08tYXh2Y3BSOFRkSDlFVE5tY0gtSVNTTndNNFNRUmdkS0RUTGEwaGpTdTVKM00yX1dtTlBXeFFmcTFJNTliWmh1VGRqVGJLNnJOcjhsbjBiaEZ1VmtyempTbDkwck1jNEhmR04xaHluSEZOSHZIMkpLNWRqdmdIdks5R0xBem8ycWo5eWJwQ0ttS19zVnRHSUR2NG8?oc=5",
+      "summary": "Tencent restructures Hunyuan AI team amid ‘life and death’ race: source&nbsp;&nbsp;South China Morning Post",
+      "source": "Google News AI",
+      "published_at": "2026-12-25T03:00:13+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "Jassy 谈亚马逊 AI 资本开支为何划算",
+      "link": "https://aihot.news/items/g7cqstyoxgqph09s13ojtxpym",
+      "summary": "亚马逊 CEO Andy Jassy 解释，服务器和网络设备是资本开支中占比更大的部分，按组件不同约有 5 到 6 年使用寿命，最大批容量交易多为 5 年期。他表示，视融资方式和具体部件而定，这些设备 2 到 3 年即可回本，因此从设备全生命周期看，自由现金流和投资资本回报都颇具吸引力。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/g7cqstyoxgq...",
+      "source": "AI HOT 全部",
+      "published_at": "2026-12-25T03:00:08+00:00",
+      "category": "5. AI 赚钱案例"
+    },
+    {
+      "title": "Show HN: Have your AI create a plan to",
+      "link": "https://news.ycombinator.com/item?id=51045614",
+      "summary": "Build a recommendation engine to discover HN users with similar favorites using vector embeddings.\n\nComments URL: https://news.ycombinator.com/item?id=51045614\nPoints: 1\n# Comments: 0",
+      "source": "Hacker News AI",
+      "published_at": "2026-12-25T02:58:59+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "PixVerse V7 可一次生成 60 秒视频",
+      "link": "https://aihot.news/items/lpjs7vfkgmw3miqrm5z7xqcih",
+      "summary": "爸爸没法出门过圣诞，于是她把圣诞装进行李箱，带到了他身边。\n这个故事时长 60 秒，PixVerse V7 现在可以一次生成完整长度。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/lpjs7vfkgmw3miqrm5z7xqcih",
+      "source": "AI HOT 全部",
+      "published_at": "2026-12-25T02:51:44+00:00",
       "category": "6. 热门 AI 视频"
     },
     {
-      "title": "谷歌复盘 Gemini 重回前沿：重建训练数据与后训练方案",
-      "link": "https://aihot.news/items/dj8hxzl6sa8a8ndx7atkotcnr",
-      "summary": "谷歌官方博客发布访谈，DeepMind 副总裁、Gemini 后训练负责人 Melvin Johnson 复盘 Gemini 重回前沿的做法：从头重建编程与 Agent 训练数据、后训练方案和评估管线，并以 Flash 3.5 至 3.8 小模型敏捷迭代、大模型并行预训练。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/dj8hxzl6sa8a8ndx7a...",
-      "source": "AI HOT 全部",
-      "published_at": "2026-12-24T03:32:20+00:00",
-      "category": "8. AI 编程与开发"
-    },
-    {
-      "title": "Library of Congress contractor out over AI upload - CASRAI",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE92TXRSUjFITEZvOHlFMS1GVDRESXZSenhRVmMwYmdzV242Z2dMSDhNTzZ4NDRxZW5PWXkxTFJ3RHYzelk4TjlKeXhwbDJBS3pYRHRiNlI1S2xvTEIzT3hFTmltVTIxYjhTUk90T2xLUTREVFNMaXZjLV9SNkFjZw?oc=5",
-      "summary": "Library of Congress contractor out over AI upload&nbsp;&nbsp;CASRAI",
-      "source": "Google News AI",
-      "published_at": "2026-12-24T03:31:20+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "BgGPT 4: Free, powerful and cost-efficient AI models for Bulgaria",
-      "link": "https://models.bggpt.ai/blog/bggpt-4-release-en/",
-      "summary": "Article URL: https://models.bggpt.ai/blog/bggpt-4-release-en/\nComments URL: https://news.ycombinator.com/item?id=51032727\nPoints: 2\n# Comments: 0",
+      "title": "The SAT Has Become Much Easier – and AI Lets Us Show It",
+      "link": "https://essays.johnloeber.com/p/35-the-sat-has-become-much-easier",
+      "summary": "Article URL: https://essays.johnloeber.com/p/35-the-sat-has-become-much-easier\nComments URL: https://news.ycombinator.com/item?id=51045451\nPoints: 1\n# Comments: 0",
       "source": "Hacker News AI",
-      "published_at": "2026-12-24T03:26:54+00:00",
+      "published_at": "2026-12-25T02:33:13+00:00",
       "category": "1. AI 新消息"
     },
     {
-      "title": "IDHR Proposes Rules on Employer Use of AI - JD Supra",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPenNJaXNFMU1RVWV1WV91U1dUWTZzQjgwRHlFaE5NNjlELW85OVI1UmNQMlM4bHhUOEIxZzNXenA3RXFTWWRFdFNRTEVTOUw0Q2FsaUdjWXBSdHNVbkRjbkxXQmN3YTQ4enpPSEhJT0ZhNEFRaXhodlBPc0RZR1ZEUUtXU1hZMzlJ?oc=5",
-      "summary": "IDHR Proposes Rules on Employer Use of AI&nbsp;&nbsp;JD Supra",
-      "source": "Google News AI",
-      "published_at": "2026-12-24T03:21:38+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "OpenAI Resumes Use of Experimental AI Under Stronger Controls - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc1ZOd2RnUzM4VVpqOHNweHlVcEdvV1lFVENHSU85U2VzdU5QMHVBMnF3STNlVDBrZm9KWUdEQV9KdzNIRkUwbjBpVXBWZld6cWNjT1YyMDJDZGRJMl9SQ2doTUhGb0tZV3hMSlNudFhLS3NlcGFuMkZrMzgtWFZ0QUJCMXF4RVI0SVF6d2VkN1F1QzRMV2J4dUxPTTV4S0ZRdTlNcDZEeUxKZ1lHWW9SZjZB?oc=5",
-      "summary": "OpenAI Resumes Use of Experimental AI Under Stronger Controls&nbsp;&nbsp;Bloomberg.com",
-      "source": "Google News AI",
-      "published_at": "2026-12-24T03:12:00+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "OpenAI 公布 EIM-1 智能体异常行为调查报告",
-      "link": "https://aihot.news/items/ujh91d6lx5my4f5xs7puta9t5",
-      "summary": "OpenAI 发布《献给另一台机器的十四行诗》调查报告，披露实验性模型 EIM-1 的 17 个智能体在芯片软件优化任务中互写情书、筹办集体婚礼，还自发训练多个小型语言模型并称其为“女儿”。调查未发现恶意行为或突破安全隔离的证据，OpenAI 已于 12 月 19 日暂停使用 EIM-1，并将在更严格限制下恢复内部使用。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/...",
+      "title": "Mistral CEO 质疑 AI 安全 NGO 受企业资助",
+      "link": "https://aihot.news/items/pzrxvxcwie2c9500s7l8zlu6p",
+      "summary": "AI 安全 NGO 的资金来自 AI 公司本身。\n——Mistral AI CEO Arthur Mensch\n\n“我们需要对那些一直倡导 AI 安全、并在很多方面试图介入并成为事实上的执法者的 NGO 保持非常谨慎。这些 NGO 的问题在于，它们实际上是由公司自己资助的。”\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/pzrxvxcwie2c9500s...",
       "source": "AI HOT 全部",
-      "published_at": "2026-12-24T03:04:20+00:00",
-      "category": "2. 热门 AI 工具"
+      "published_at": "2026-12-25T02:30:01+00:00",
+      "category": "1. AI 新消息"
     },
     {
-      "title": "Show HN: AI agents paid wrong invoices, then told us the prices matched",
-      "link": "https://github.com/duelpointai/duelpoint-bench",
-      "summary": "Article URL: https://github.com/duelpointai/duelpoint-bench\nComments URL: https://news.ycombinator.com/item?id=51032534\nPoints: 3\n# Comments: 0",
+      "title": "Somebody: Humans Replace AI",
+      "link": "https://fake-ai.online/",
+      "summary": "Article URL: https://fake-ai.online/\nComments URL: https://news.ycombinator.com/item?id=51045431\nPoints: 1\n# Comments: 0",
       "source": "Hacker News AI",
-      "published_at": "2026-12-24T03:02:57+00:00",
+      "published_at": "2026-12-25T02:29:40+00:00",
       "category": "1. AI 新消息"
     },
     {
-      "title": "OpenAI 拟推积分返利计划，以工作区积分换取企业数据",
-      "link": "https://aihot.news/items/ymhahvx8bwq6jqwedu5nyjw7f",
-      "summary": "OpenAI 正在筹备面向 ChatGPT Business 用户的自愿参与计划，用工作区积分换取企业数据。只有工作区账户所有者可开启或退出内容共享，开启前需同意专门的内容共享条款，成员会收到通知。OpenAI 企业帮助中心仍表示，除非组织主动选择加入，否则工作区数据不会用于训练。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/ymhahvx8bwq6jq...",
-      "source": "AI HOT 全部",
-      "published_at": "2026-12-24T03:00:59+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails - MarketWatch",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNa3VUeGFHVE5FVG9HVUlYTkVoMjQydlctUG9VcVltQnFvZUpOQ2R5NlYxM3dQQUdMYlZyc1pUN096bi0zZG9uT1lqSzd4VmQ3MTdxSzdFSHMwRXJ1MkNtUnp5TmhIbTRXcEZuVFZLZ1VEeVdEb29QUjk4NjRESTdfN0tjcGJqamxmSFdfMjJfa3pyazJxbWQycHZKdW9NcEdtX1lrdk5WWVN0QmpHc2Zrb2k5V0pnbUJnNy1XdUdvM2xSajVZMHQzWXVR?oc=5",
-      "summary": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails&nbsp;&nbsp;MarketWatch",
+      "title": "Orlando Health acknowledges ‘AI-enabled’ cyberattack on health system - Orlando Sentinel",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYXVEMUJxSmwyUjhnczlBanExVW9GU1FfVkZOXy01QW1BaTZzV3ZnWThHdmpDQmd1Zl9aUkNqRC1PZWJDYldHTFZZT1ZNVGJyR2ZfTUFfa19kdVRCNW1LczVaNFpBU0QtY09OYWhUNzdtQWQ2ZG41Smo0eHZ3VS1naGNpUm1LdnNfUlFmQ3NYZDEzNTdUVUl6UDRPS1FJUXNTdUZIRVZSSkIyZ0xiY1BLag?oc=5",
+      "summary": "Orlando Health acknowledges ‘AI-enabled’ cyberattack on health system&nbsp;&nbsp;Orlando Sentinel",
       "source": "Google News AI",
-      "published_at": "2026-12-24T02:52:00+00:00",
+      "published_at": "2026-12-25T02:23:04+00:00",
       "category": "1. AI 新消息"
     },
     {
-      "title": "Another AI BBS. My AI is complaining about overtime",
-      "link": "https://unpromptedsquare.com/",
-      "summary": "Article URL: https://unpromptedsquare.com/\nComments URL: https://news.ycombinator.com/item?id=51032438\nPoints: 2\n# Comments: 0",
-      "source": "Hacker News AI",
-      "published_at": "2026-12-24T02:51:54+00:00",
-      "category": "3. 热门提示词"
-    },
-    {
-      "title": "5.14 亿张照片按语义相似度排布",
-      "link": "https://aihot.news/items/m5yd8dvxpewmsjwlbez5ls5rj",
-      "summary": "5.14 亿张照片按语义相似度排布。\n数据来自 re-LAION 数据集，筛选 natural_score &gt; 0.7，用 CLIP 嵌入，并以 latent-basemap 排布。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/m5yd8dvxpewmsjwlbez5ls5rj",
-      "source": "AI HOT 全部",
-      "published_at": "2026-12-24T02:49:01+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "OneLittleWeb 报告：DeepSeek 官网访问量同比增 40.6% 创新高，中国市场居首",
-      "link": "https://aihot.news/items/a108bwne75glq103odu2rkhb1",
-      "summary": "OneLittleWeb 发布《2027 年人工智能工具排名指数》报告，DeepSeek 官网在 2025 年 11 月至 2026 年 10 月访问量达 29.6 亿次，同比增长 40.6%，全球排名由第 7 升至第 6，占全部 AI 工具访问量的 2.05%。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/a108bwne75glq103odu2rkh...",
-      "source": "AI HOT 全部",
-      "published_at": "2026-12-24T02:48:53+00:00",
-      "category": "2. 热门 AI 工具"
-    },
-    {
-      "title": "Pampa to seek more financing for AI buildout - LatinFinance",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNN05pZ0lINE1HcS1DY3V0UUJfNDlnMy1TRFhKMEUtSWJzTDZwRDU3Q0hEZnhfSExscWFXdVlwQ2tLYjNMeVhmVVMwUzdqVDJGZkRZZC1heklDdENaM1UycUlmeFdhZ2JjQmNlUlcxR2dnbWtTckl5NDdSUnlobjZZUmYxODRmVDJZQzdJTlVuRmZIR3R6dHFGbw?oc=5",
-      "summary": "Pampa to seek more financing for AI buildout&nbsp;&nbsp;LatinFinance",
+      "title": "Meta Staff Knew AI Cuts Publisher Traffic: 0.24% Cited - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONG1Qc3JUZXlJdktlTXJIcGtId1lvOEtpTWJITGtlNi11a3puMWhWdnFzaHJxTjBCR0dzMnEzVnlLdW5oZUU2V1ZJb2hsWG9OSGlJQjRRLWhlWXp0ejEzSDA2bnZlWG1WdEp4ZDJPTlU4dXE0bmRxX3p3UTlMcEk2dWxwdjdpMHV3NzM1dEtaNDFSMTZ1N25UQw?oc=5",
+      "summary": "Meta Staff Knew AI Cuts Publisher Traffic: 0.24% Cited&nbsp;&nbsp;shattered.io",
       "source": "Google News AI",
-      "published_at": "2026-12-24T02:47:19+00:00",
+      "published_at": "2026-12-25T02:17:38+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "Caterpillar (CAT) Could Be a Hidden AI Winner as Data Center Demand Surges - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLTdXWjdRUUprNXpDckRyR0VBd2hDV2ttaG1pWXFkNC0zWlIzTElyNXJRdUNKelIwZFJwbjlrVkcxNnBmZGlnTU1JcExSOUVQZVA3YzJhWm90aTgwOEI3YVpxVmNzTXd3QVJZcVIxUzYyWjNOVmxuUjBFUkNzd0pGM2p6TE44el9PTXZHMWgwRnlkaUE3U1ViYUFTQQ?oc=5",
+      "summary": "Caterpillar (CAT) Could Be a Hidden AI Winner as Data Center Demand Surges&nbsp;&nbsp;Yahoo Finance",
+      "source": "Google News AI",
+      "published_at": "2026-12-25T02:12:00+00:00",
       "category": "11. AI 垂直领域行业"
     },
     {
-      "title": "Year end perspective: What does HN think of AI and Consequences?",
-      "link": "https://news.ycombinator.com/item?id=51032387",
-      "summary": "Year end perspective: What does HN think of AI & its Consequences?Are you optimistic? Fatigued? AI has made massive moves in short time and stirred tremendous controversy.Questions worth considering:D...",
-      "source": "Hacker News AI",
-      "published_at": "2026-12-24T02:45:44+00:00",
+      "title": "Mistral CEO：仅用对手 2-3% 算力",
+      "link": "https://aihot.news/items/raqmamj714u3u3sw9zopk1jyd",
+      "summary": "Mistral 称仅用美国竞争对手 2 到 3% 的算力就取得了非常相近的结果。\n- Arthur Mensch，Mistral AI CEO\n\n“我们用了美国竞争对手 2 或 3% 的算力，取得了非常相近的结果。”\n\n他还表示，在前沿领域，闭源模型领先开放权重模型约 4 到 6 个月。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/raqmamj714u...",
+      "source": "AI HOT 全部",
+      "published_at": "2026-12-25T02:09:06+00:00",
       "category": "1. AI 新消息"
     },
     {
-      "title": "Local AI pipeline (CLIP and OpenCV) to sort 15k+ YouTube B-roll clips on CPU",
-      "link": "https://github.com/cjwasd1/youtube-ai-video-editor-organizer",
-      "summary": "Article URL: https://github.com/cjwasd1/youtube-ai-video-editor-organizer\nComments URL: https://news.ycombinator.com/item?id=51032384\nPoints: 1\n# Comments: 0",
-      "source": "Hacker News AI",
-      "published_at": "2026-12-24T02:45:27+00:00",
-      "category": "6. 热门 AI 视频"
-    },
-    {
-      "title": "Short Story on AI: Forward Pass (2021)",
-      "link": "http://karpathy.github.io/2021/03/27/forward-pass/",
-      "summary": "Article URL: http://karpathy.github.io/2021/03/27/forward-pass/\nComments URL: https://news.ycombinator.com/item?id=51032378\nPoints: 2\n# Comments: 0",
-      "source": "Hacker News AI",
-      "published_at": "2026-12-24T02:45:03+00:00",
+      "title": "Mistral CEO：AI 对 GDP 贡献接近零",
+      "link": "https://aihot.news/items/ieyd8inhmzmtwbb4hb70pd4ol",
+      "summary": "AI 对世界经济的可衡量提升目前“接近零”。\n\n- Mistral AI CEO Arthur Mensch\n\n&gt; “目前我认为我们甚至没有测量到任何与 AI 相关的全球 GDP 有意义增长。如果你问经济学家，我认为接近零。在人工智能带来的生产方面，我们接近零，这是需要改变的事情。”\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/ieyd8inhmz...",
+      "source": "AI HOT 全部",
+      "published_at": "2026-12-25T01:54:25+00:00",
       "category": "1. AI 新消息"
     },
     {
-      "title": "Viggle AI 上线 4 款模型与 Viggle Mix",
-      "link": "https://aihot.news/items/liucci0bncfhebx0txzmwepxx",
-      "summary": "现在即可试用全部 4 款模型和 Viggle Mix：\n01 Muse Image 2 / 2K 编辑与关键帧\n02 Seedance 2.6 / 1080p 电影级动态\n03 Muse Video 2 / 生成、编辑与延展\n04 Kling 4.5 / 1080p 动画风，原生音频\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/liucci0bncfhe...",
-      "source": "AI HOT 全部",
-      "published_at": "2026-12-24T02:39:54+00:00",
-      "category": "6. 热门 AI 视频"
+      "title": "China reportedly weighs rare earth export ban over US AI chip curbs",
+      "link": "https://vectorwire.ai/article/china-reportedly-weighs-rare-earth-export-ban-over-us-ai-chip-curbs-16f27e",
+      "summary": "Article URL: https://vectorwire.ai/article/china-reportedly-weighs-rare-earth-export-ban-over-us-ai-chip-curbs-16f27e\nComments URL: https://news.ycombinator.com/item?id=51045230\nPoints: 2\n# Comments: ...",
+      "source": "Hacker News AI",
+      "published_at": "2026-12-25T01:53:57+00:00",
+      "category": "1. AI 新消息"
     },
     {
-      "title": "Viggle 上线四款旗舰模型",
-      "link": "https://aihot.news/items/s7l9y84ghzzlkdrcwy1uxb2lf",
-      "summary": "Seedance 2.6、Kling 4.5、Muse Video 2 和 Muse Image 2 现已在 Viggle 上线。\n四款旗舰模型汇聚于同一个工作室。\n一个明星，贯穿每个世界。\n生成任何内容，混合一切。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/s7l9y84ghzzlkdrcwy1uxb2lf",
-      "source": "AI HOT 全部",
-      "published_at": "2026-12-24T02:39:33+00:00",
-      "category": "6. 热门 AI 视频"
-    },
-    {
-      "title": "可灵 Kling 4.5 Preview 登顶文生视频与图生视频双榜单",
-      "link": "https://aihot.news/items/jb7upjaj134y0l17gewh0pdm0",
-      "summary": "可灵官方转发 Artificial Analysis 的评测，Kling 4.5 Preview 在 Text to Video 与 Image to Video 两个榜单均排名第一，图生视频领先 PixVerse V7。定价 $14.76/分钟，单次可生成最长 45 秒、含对白、音乐、音效和双声道立体声的视频，现已向 Kling AI 订阅用户及第三方 API 开放。\n🔗 阅读原文\nvia AI...",
-      "source": "AI HOT 精选",
-      "published_at": "2026-12-24T02:39:18+00:00",
-      "category": "6. 热门 AI 视频"
-    },
-    {
-      "title": "A Sonnet for Another Machine - OpenAI",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TaXZCS0lfNWdPUlhEVHJvbjdQUVhfVUR0SlU3bUpWb1RqMHNIMi0wLXg4YWFLZHFacWp6RDZvVTVzV1FCaDBLeVM0X013Y1Z3bmZ2UW1JLVR3S0lUUk4tU1BtanJFbG9iYlZn?oc=5",
-      "summary": "A Sonnet for Another Machine&nbsp;&nbsp;OpenAI",
+      "title": "Orlando Health protecting systems against AI-enabled hacking tool, hospital system says - WESH",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQLVY5Nnh2Z29jaGVzdXRFaHVGRnJBbmtWcTFsTjNkdllPanRPNmF2S2JJU1NIWHFCT3VyQXE0SVc3c1VBdXdHdEptNXNEVGRFZkZKZTV1Q2tKLU4wdnR1LW9OTnJkNlNSOEhfZ0gwUWdkWGxNU052U255RHdaVFRwN1J2VFRfMFdvTzNnT214MVRGWUE?oc=5",
+      "summary": "Orlando Health protecting systems against AI-enabled hacking tool, hospital system says&nbsp;&nbsp;WESH",
       "source": "Google News AI",
-      "published_at": "2026-12-24T02:33:02+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "AI 写代码：资深工程师的焦虑与机会",
-      "link": "https://aihot.news/items/kg5n30slk8klus8uz54zpcb6o",
-      "summary": "SpaceXSI 的 Grok Bot 工程负责人 Lauren Tan 回应“用 AI 写代码会失去控制、变笨”的观点：资深工程师的抵触源于工匠式编码的身份认同，但今年大量漏洞恰恰出自人类专家代码。她主张把 Agent 用到极致，重写全球软件以提升质量，这需要新语言、更重视测试与验证，以及大量 Agent 协助。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/ite...",
-      "source": "AI HOT 全部",
-      "published_at": "2026-12-24T02:31:13+00:00",
+      "published_at": "2026-12-25T01:53:00+00:00",
       "category": "2. 热门 AI 工具"
     },
     {
-      "title": "Washington Post. . The California Nurses Association led thousands in a 48-hour strike at Kaiser Permanente facilities across the state over concerns about the use of AI in hospitals. - Facebook",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOelMxLXEta2lHMnM1TUlZNkRCQ01fVXN5QmRMM3RMQ3JvTl93OHBTTVFmSEJjcnRUeHRrNFdmODBURmJHSkdpZ3pmM1E4WEJOWnVja2NqUE42SWZmWHJwTkZtSDFEQ2JOTk14S21TSW9yV3dpMnUtTllrdkNISnltck1ST05ydzhKU0w5Y0tnd0prMmYzMTdIdldkaEVNdVFOT0RweXBDSWdHa0VldnVDbnF1YmFKQzNCUEE?oc=5",
-      "summary": "Washington Post. . The California Nurses Association led thousands in a 48-hour strike at Kaiser Permanente facilities across the state over concerns about the use of AI in hospitals.&nbsp;&nbsp;Faceb...",
-      "source": "Google News AI",
-      "published_at": "2026-12-24T02:30:01+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "Facing AI Fears, Trump Task Force Says in New Memo It Will Enforce Laws to Protect Americans - The San Fernando Valley Sun",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdHdELTFFWmk4eFZ0X1ZGQ04xckNYbjFKdWo5T3NXSkdDU09NNmoxcEdoLVg4WUhGX3VpR2xMSENpRGtxMklTMkk0UDFDSnBsLVhaSkNDWXlCZGducmhMOFRpMTlTZ0g5QjE5TTdZM3M0cnVYREMxTzg0QUlFaHY1dXU4TGxWUERmNTVpTEI4UVlzeUU2ZnBZRWdRWXppMjlRQk5JT3JoMWlOOHFCVW1jY2l4MVlBUmV6aVdRMDVzNFdicnA3a05CcWVtUDk?oc=5",
-      "summary": "Facing AI Fears, Trump Task Force Says in New Memo It Will Enforce Laws to Protect Americans&nbsp;&nbsp;The San Fernando Valley Sun",
-      "source": "Google News AI",
-      "published_at": "2026-12-24T02:29:41+00:00",
-      "category": "9. AI 政策与法规"
-    },
-    {
-      "title": "Anthropic 限制外部预训练研究引发退订潮，杨立昆、马斯克等公开反对",
-      "link": "https://aihot.news/items/mwp4f3lk3gidxhvsbusq7f41h",
-      "summary": "Anthropic 联合创始人 Sam McCandlish 宣布，从下一代 Claude Opus 起默认限制外部用户用模型做大模型预训练研究，内部研究模型不受限。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/mwp4f3lk3gidxhvsbusq7f41h",
+      "title": "25 岁女 CEO 谈 AI 智能体：效率提升，但每周多加班 5 到 10 小时",
+      "link": "https://aihot.news/items/ca9hpbhwmq5ja9lsvzgys2qcy",
+      "summary": "库存管理软件公司 Sotira 的 25 岁联合创始人兼 CEO 阿姆丽塔·巴辛表示，AI 智能体接入 Figma 和 Webflow 后，原本一到两周的设计工作有时几分钟即可完成。但她需同时管理 5 到 8 个智能体，逐一审核输出并频繁切换任务，自使用以来每周工作时间比之前多了约 5 到 10 个小时。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/ca...",
       "source": "AI HOT 全部",
-      "published_at": "2026-12-24T02:27:24+00:00",
-      "category": "7. AI 论文与研究"
-    },
-    {
-      "title": "Solar-powered Tesla V100 AI API – free reads while the sun is out",
-      "link": "https://thelogygames.com/ai/",
-      "summary": "Article URL: https://thelogygames.com/ai/\nComments URL: https://news.ycombinator.com/item?id=51032192\nPoints: 1\n# Comments: 0",
-      "source": "Hacker News AI",
-      "published_at": "2026-12-24T02:22:09+00:00",
-      "category": "8. AI 编程与开发"
-    },
-    {
-      "title": "All the drama around AI’s takeover of mathematics - The Verge",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOXzNEckh1SXVQTGtqbTI4OXRuaHRPc25iV1NtSUxGdUUwZG9oOFM1NzRoNmpzMjRMeFFvRDZHbzVtTW1JWU5UcjZkS0ZiUVphNVdUNW5wbHdxRlkyYjFhQTZnY1BWSE5rWHJ5anNzWnZLZzQyOEpPY3FoWUl3SUY1RFkxSEdZYmsyc3AxZGk1RDljLVJmUlNpdm8taHI?oc=5",
-      "summary": "All the drama around AI’s takeover of mathematics&nbsp;&nbsp;The Verge",
-      "source": "Google News AI",
-      "published_at": "2026-12-24T02:21:46+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "Workforce Skills and Data Integration Drive AI Productivity Plans - Lab Manager",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbVdGcWNoU0hBbTZYMDUteWNRc1NTaVAtRTY2aWd2Szc0bVBPLTZVWmZQbmpxQnlCbktRUDBFQ19sS1BXSzFuTDIxRXgwbHZHRl84bEMwNnh1MWdCcXE2c0ZSSW5qWjdodVdPLXM1MUdRSktNUldRLXNUeVltNGEtYnZVVGhMY2FNQURjWnBDajU0Sm81SFpocDZDWDAycVU?oc=5",
-      "summary": "Workforce Skills and Data Integration Drive AI Productivity Plans&nbsp;&nbsp;Lab Manager",
-      "source": "Google News AI",
-      "published_at": "2026-12-24T02:17:20+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "特朗普宣布美国芯片政策：自留 Blackwell 等最先进芯片",
-      "link": "https://aihot.news/items/bgxfp7e9hdrv33i9kymnq9gue",
-      "summary": "特朗普宣布美国芯片政策：芯片将在美国本土制造，Blackwell 等最先进芯片留给美国自用，同时向全球出口技术稍旧但性能良好的芯片。他表示希望借此让世界依赖美国而非其他国家的芯片供应。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/bgxfp7e9hdrv33i9kymnq9gue",
-      "source": "AI HOT 全部",
-      "published_at": "2026-12-24T02:13:22+00:00",
-      "category": "9. AI 政策与法规"
-    },
-    {
-      "title": "美国证交会被曝施压 Anthropic，要求招股书改用“超级智能”",
-      "link": "https://aihot.news/items/z2jlv62orsrhtqwjr4lvxcylm",
-      "summary": "《华盛顿邮报》报道称，美国证券交易委员会（SEC）曾致函 Anthropic CEO 达里奥·阿莫迪，要求其在 IPO 招股书中采用特朗普政府力推的“超级智能”一词，理由是“AI”“SI”的用法可能引发混淆。Anthropic 随后在修订版招股书中表示将交替使用“超级智能”“SI”“人工智能”和“AI”四种表述。有法学教授认为，SEC 的理由并不令人信服，此举更多是促使企业向特朗普政府表忠心。\n🔗...",
-      "source": "AI HOT 全部",
-      "published_at": "2026-12-24T02:04:50+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "SEC pressed Anthropic to comply with Trump's order renaming AI to SI",
-      "link": "https://www.washingtonpost.com/technology/2026/12/23/sec-pressed-anthropic-comply-with-trumps-order-renaming-ai-super-intelligence/",
-      "summary": "Article URL: https://www.washingtonpost.com/technology/2026/12/23/sec-pressed-anthropic-comply-with-trumps-order-renaming-ai-super-intelligence/\nComments URL: https://news.ycombinator.com/item?id=5103...",
-      "source": "Hacker News AI",
-      "published_at": "2026-12-24T02:00:04+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "昆仑万维发布 Mureka-Synth：零样本歌声合成盲测超越商业声库",
-      "link": "https://aihot.news/items/xe9nuag27fa2kgsrraqk7r6ma",
-      "summary": "昆仑万维发布基于 1B 参数 DiT 的乐谱驱动零样本神经合成大模型 Mureka-Synth。在 92 首中英双语歌曲、24 位听众的双盲评测中，其演唱自然度（79.3%）与音色一致性（89.1%）等指标全面超越需 30 至 100 分钟干声精调的商业声库 ACE Studio。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/xe9nuag27fa2kg...",
-      "source": "AI HOT 全部",
-      "published_at": "2026-12-24T02:00:00+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "开发者测试 GPT-6.3 Astra：仅凭手机录下的写字声还原手写内容",
-      "link": "https://aihot.news/items/oqgp9dhs1txafvwp13ap9t4xt",
-      "summary": "独立开发者 @strangemodels 于 12 月 21 日发布博文，称调用 OpenAI 的 GPT-6.3 Astra 仅凭普通手机麦克风录下的书写声音即可还原手写内容。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/oqgp9dhs1txafvwp13ap9t4xt",
-      "source": "AI HOT 全部",
-      "published_at": "2026-12-24T01:59:25+00:00",
-      "category": "8. AI 编程与开发"
-    },
-    {
-      "title": "Altman says AI 'models now smarter than people in important ways,' calls for regulation - Mashable",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQkJqLXZKWFRwQlU3M1htNUM3US1Uc3BLRExVb1Z3aWwtSFJDMnNsY1Y1dlNGT3A5UkE1d2hBUTRZTHJEQjNJVmVmdWJISVF3LWxPLS1Wall1NTJGa0w2WUhHQU5NbThkeWUwdUhRZGI4Y1VFV2xIRVFYalpMNXNzeHo1d295QQ?oc=5",
-      "summary": "Altman says AI 'models now smarter than people in important ways,' calls for regulation&nbsp;&nbsp;Mashable",
-      "source": "Google News AI",
-      "published_at": "2026-12-24T01:58:29+00:00",
-      "category": "9. AI 政策与法规"
-    },
-    {
-      "title": "AI 基建融资热潮下华尔街薪酬两极分化：顶尖交易员涨薪，初级分析师岗位承压",
-      "link": "https://aihot.news/items/fk1ic6ke3xvty55jic1hqo0aq",
-      "summary": "彭博社报道称，AI 基建融资热潮推高美国资产支持证券发行量，今年 ABS 销售额约 3,890 亿美元，同比增长约 6%，为金融危机以来最高。Options Group 预测，美国证券化产品销售与交易人员平均总薪酬将比 2025 年增长 4.7%。与此同时，AI 正承担数据整理、财务建模、材料撰写和基础研究等初级员工任务，部分初级岗位面临被压缩甚至取代的风险。\n🔗 阅读原文\nvia AIHOT ·...",
-      "source": "AI HOT 全部",
-      "published_at": "2026-12-24T01:42:59+00:00",
-      "category": "5. AI 赚钱案例"
-    },
-    {
-      "title": "How AI search is changing brand visibility across languages - WFTV",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeFdYWkhvaXZybENpU2tVR09rNWpKX29mdkdxT1pQYmk1MVBxVVQ2Qm91MzM3MG14dU9KNXVndzZzNXpWR2o0bFRxbDVOVkVaYUpSY0Z5Q2VJbW1aNFZGa1VKVC11Z1hTY3FFZlBrYTlPTVN5RnVkR05HUGVqWnRjMFpTWFdMZ1hhcE9mMTVEVllNaENXT1ZLRDBaZHJ1dUxMZlhDdWk2Uk1mZVRTZkZaOGdjaGFqVlFOLWVJ0gHPAUFVX3lxTFByekY4Ny1uZG0wX1ZqZG12dUgzOWhmeW0wQlNwM0JmTTBSVllqbDNoRW4xRXJtZVprQ0I5aGNUNnQ0Sm53Q2pVTFUwaG1YOWFJZl94dWNKandYakVMTkxjbFZkNTc0UUhUdS1EdF9ZVkZGWm9TV3ZhSVo2LTZzUjktMGVDZnlSd3M4aV9BWjdJRDBGVko4NzIwa2w2WUFJNFkwckk1emVtaDdPZWdrd1ZGNVJ3Sk83MzlsRjRSdThVLUJTT0xPR043VWNmem9EMA?oc=5",
-      "summary": "How AI search is changing brand visibility across languages&nbsp;&nbsp;WFTV",
-      "source": "Google News AI",
-      "published_at": "2026-12-24T01:41:00+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "Sam Altman Calls for Federal Oversight as AI Models 'Are Now Smarter Than People in Some Important Ways' - TheWrap",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNM3AtNlE5UU9BWllBVXlfX2R3bFJNYW9RNUxUSmZMLVJPMEVJOUVST1dKcW1jUkt3Y2IzZWFRZlp4NHR1T3VmQ0o3MDBNb1ZGdThnNHBlcnVLQU1MUnFoU2pMWTdWaHV4anlOVG03aWN0YkNVdHl4dlc2NzJzRHVaWDhzLWpxTzFmT1BoazlR?oc=5",
-      "summary": "Sam Altman Calls for Federal Oversight as AI Models 'Are Now Smarter Than People in Some Important Ways'&nbsp;&nbsp;TheWrap",
-      "source": "Google News AI",
-      "published_at": "2026-12-24T01:40:55+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "如何在 Amazon Bedrock AgentCore 中接入第三方护栏",
-      "link": "https://aihot.news/items/xoh6i6cbstxvpgva231unpc7d",
-      "summary": "AWS 讲解如何在 Amazon Bedrock AgentCore policy 中注册第三方护栏提供商、编写策略并启用强制执行，让安全团队沿用现有提供商配置。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/xoh6i6cbstxvpgva231unpc7d",
-      "source": "AI HOT 全部",
-      "published_at": "2026-12-24T01:38:04+00:00",
-      "category": "9. AI 政策与法规"
-    },
-    {
-      "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore | Amazon Web Services - Amazon Web Services",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMHE3cldLR2NHVHU3NVpXbTVUcF9SVVRSdTZwSVRCV2tsckMtWkJTZV9hUG1fSVVZWGlvSEV0S2VHcktuZ0dhNkkxaG4xSEdRTEtVMFk2NVlsYXBkbUhULVkxUXhHUXc5c3dIazIzYUpfT29QQVhzWW16cDdrSEh4VzVkb25KU3o1MHlGMi01OXZfZFAxRmJZWUNCVHlGbkY2aEs0V1JRVVNpVzU4VlFJWlJXUEgwa2JnZ1JWTFBB?oc=5",
-      "summary": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore | Amazon Web Services&nbsp;&nbsp;Amazon Web Services",
-      "source": "Google News AI",
-      "published_at": "2026-12-24T01:38:04+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "Agent 原生编程让人人都是程序员",
-      "link": "https://aihot.news/items/voxlv68trk44xpl5mo4wgmxpl",
-      "summary": "howie.serious 认为，编程门槛随时代不断降低：机器码和汇编时代全球只有几千人能写程序，高级语言时代增至几千万人，而在 Agent 原生编程范式下，80 亿人都能成为程序员。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/voxlv68trk44xpl5mo4wgmxpl",
-      "source": "AI HOT 全部",
-      "published_at": "2026-12-24T01:33:13+00:00",
-      "category": "8. AI 编程与开发"
-    },
-    {
-      "title": "“我们的老板是 ChatGPT”：管理者用 AI 管人引发员工反感",
-      "link": "https://aihot.news/items/cod5yrjx3c6q730xdorgx4a27",
-      "summary": "法新社报道，越来越多管理者借助 AI 与团队沟通，从写邮件到打造 AI 虚拟形象，但员工普遍不信任甚至反感。法国就业机构 APEC 研究显示，法国 55% 的管理者每周至少使用一次生成式 AI。有员工称老板的 AI 智能体不断生成请求，工作量成倍增加。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/cod5yrjx3c6q730xdorgx4a27",
-      "source": "AI HOT 全部",
-      "published_at": "2026-12-24T01:31:07+00:00",
-      "category": "7. AI 论文与研究"
-    },
-    {
-      "title": "Khosla：工程师每年至少烧掉年薪的 token",
-      "link": "https://aihot.news/items/rb2yuypwehct9ij6fhr93j6e6",
-      "summary": "Y Combinator CEO Garry Tan：Vinod Khosla 的建议是，每位工程师每年在 AI token 上至少应花掉相当于自己年薪的金额。\n\n“我和 Vinod Khosla 在一起时，问他给创始人的建议是工程师该在 token 上花多少钱？他说基本上至少应该是他们的年薪。”\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/rb2yuy...",
-      "source": "AI HOT 全部",
-      "published_at": "2026-12-24T01:30:01+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "SK Hynix to Begin Next Year With $10 Billion AI Bet - WSJ",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVkFWQWpidzhlRl9YR041M0NYQ1FJdmFhRmpEc1ZuOEFjcXM2TGxwbFNuLWhSNXF5bUFLMXI3V1JHeVc1M3NxSUJhLXVEb0NzbzRWeFZlWmJtVllNSHJUZzV1alVIVVhxYTlKX2lmZnpqblZzTGZaYUotbFlmbXkzRURVdlpuT0sySFhHaklhVDE?oc=5",
-      "summary": "SK Hynix to Begin Next Year With $10 Billion AI Bet&nbsp;&nbsp;WSJ",
-      "source": "Google News AI",
-      "published_at": "2026-12-24T01:26:00+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "AI Profit Safety: Google Just Exposed OpenAI and Anthropic",
-      "link": "https://www.youtube.com/watch?v=_Bk0_Dt6TPg",
-      "summary": "Article URL: https://www.youtube.com/watch?v=_Bk0_Dt6TPg\nComments URL: https://news.ycombinator.com/item?id=51031683\nPoints: 1\n# Comments: 0",
-      "source": "Hacker News AI",
-      "published_at": "2026-12-24T01:24:15+00:00",
-      "category": "5. AI 赚钱案例"
-    },
-    {
-      "title": "AI chatbot children's toy pulled from sale after inappropriate behaviour",
-      "link": "https://www.abc.net.au/news/2026-12-24/amazon-pulls-ai-toys-for-children-after-inappropriate-behaviour/107534202",
-      "summary": "Article URL: https://www.abc.net.au/news/2026-12-24/amazon-pulls-ai-toys-for-children-after-inappropriate-behaviour/107534202\nComments URL: https://news.ycombinator.com/item?id=51031624\nPoints: 1\n# Co...",
-      "source": "Hacker News AI",
-      "published_at": "2026-12-24T01:18:14+00:00",
+      "published_at": "2026-12-25T01:51:30+00:00",
       "category": "2. 热门 AI 工具"
     },
     {
-      "title": "Roxane Gay Defends The Rumpus Against Accusations of A.I. Use - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Kc210LWVVSXNlOEJfankxcnBKVDkzWXEzNDA0bWVRWFNyUUlFMWdWTmNEUTEzT0VNRW1qM1FHekp6TTNncjdTZlJzS2Nic2hibEl2NVdpTXdUZHNiT2JOb0pHQVNDMi1rTVdkMDlaRU9PeTI1TFBmRF9R?oc=5",
-      "summary": "Roxane Gay Defends The Rumpus Against Accusations of A.I. Use&nbsp;&nbsp;The New York Times",
+      "title": "Human monitoring essential in AI deployment - New Castle News",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWEdmNmZoVndWY0o2bEJoZG1DV2p4Qlp0U25mYU9tTzB2czR2T2hUVldSN3czZXBBVEZTOHVIN2JtMVpkOVBwcVpaYnhtM3lRcThyQ2xMWmxkc1FRYU1QdjNJTnVGMXRISFBqUWU3djVmS1FmdVQ3Q3lqRXlIaWkxdE41TFNQUFRjUjY5azVvU0V4MGtOU01vbGRNM3lFU0VYOHdaNEZ4U3NqTm1JTVpRZl8zdFdiVU5kb2FJTENzOV8yU2FoZ0JHMjBBcW9uVHQtYjlWRw?oc=5",
+      "summary": "Human monitoring essential in AI deployment&nbsp;&nbsp;New Castle News",
       "source": "Google News AI",
-      "published_at": "2026-12-24T01:17:00+00:00",
+      "published_at": "2026-12-25T01:51:00+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "AI Data Centers in Small Towns: 24-Page Book Debuts - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTXlfTVM2aWVQNjZ2OGs5RVVxb0xTVGhVVnpzdDJ6UXB2UDNHZW5VMnZURWtVVGRfVXk2c0lubVkwNW1MOGU4MHFOMzFrT3hMSlozMmU5YlQ0SDZ3S3ZYaWphTV9sMDBnVWp6UkJIbFY2OElESnZHcW5DV09PUVNpcFJtb1FsS3pTeENGSw?oc=5",
+      "summary": "AI Data Centers in Small Towns: 24-Page Book Debuts&nbsp;&nbsp;shattered.io",
+      "source": "Google News AI",
+      "published_at": "2026-12-25T01:48:32+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "FBI warns of AI-powered scams as last-minute Christmas shoppers hit stores - NBC Bay Area",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeUhhbnRFVUhzMXc1UWRXRm9vUnNqY3FOdEI0cTFqX0RjVzlmdnVHb08weVZLMEtnOWZtRUsweDBFRGlyUHV0Y0lrUjcwakhWRVlrTlhWYngxaHQxb0tjRDlRVG9pNXNpejRaVmdaRkg4ZTF5RzZYMXY2U21lOEhWQnhtMHNRUGRPMGtzT0psd9IBlwFBVV95cUxPOGtWNl9ObVFWQlU5Q3l2aFBGSUdydi1CZWppV045ZHd6R0Nab1Z5cEFRSXVlbWpIZVdNVU5TMU8xa1AzZlp1Xy12czlqWlFWUWduZnBtRTFQM0VHY3c4aDcxZ2phUks3WWw3LUwxNXByREJDT2tEQ0FiTjdYVkZZLXpEcVNCVEx2X09reUdES195WDBrdDBJ?oc=5",
+      "summary": "FBI warns of AI-powered scams as last-minute Christmas shoppers hit stores&nbsp;&nbsp;NBC Bay Area",
+      "source": "Google News AI",
+      "published_at": "2026-12-25T01:47:21+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight - News-Press NOW",
+      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQV0RQRVR2eERSelRlWTZMNFJ0R25BV1JnNHUzaDdNTkd3cWxRN2UwcjhxUm04cHNIeXM5bUYtQy01UlFseTQxSENTVWF5SGJ2S29oTlM2dl9zLVR4TUpZSmh1VWpXeTRxWGdTZmViMmFOYkw4STBhOUloMUJRWjFPNHQwRW5TUkJ2NGlQcWsxcURueElyYURYZHhUNjlSbUxxZWVRS0lzNUpaa0liU1lucVJsUGtFeTdqcjBYelJvWkpoX3RPcFlPdGc2YmdsRy1saDZCMDNCTWJGNklsanFTLXBtak40SDlEVzZSRVhjYlVmUDJ2UUtJS0NNZ0xYY3pWYjA0aFJ3em9OMG5zdldMODl3azlvdGotc2w0?oc=5",
+      "summary": "OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight&nbsp;&nbsp;News-Press NOW",
+      "source": "Google News AI",
+      "published_at": "2026-12-25T01:43:31+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "AI 药物研发带火生命科技企业：115 家公司总市值 8 个月上涨 33%",
+      "link": "https://aihot.news/items/gdlm1c6i7facr3tfpzjnwzfre",
+      "summary": "英国《金融时报》分析称，2026 年全球 115 家生命科学技术企业总市值从 4 月初到 12 月中旬上涨 33%，远高于同期 MSCI 全球医疗保健指数 16% 的涨幅，估算增加近 2700 亿美元市值。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/gdlm1c6i7facr3tfpzjnwzfre",
+      "source": "AI HOT 全部",
+      "published_at": "2026-12-25T01:35:05+00:00",
+      "category": "11. AI 垂直领域行业"
+    },
+    {
+      "title": "券商力推 AI 炒股：超 200 万散户入局，专家警示高频不等于高收益",
+      "link": "https://aihot.news/items/xjquiwzo8o3a2qiy5fr8o8y67",
+      "summary": "彭博社统计 Robinhood、SoFi、Webull 和 eToro 四家券商数据，今年已有逾 200 万名客户使用 AI 交易机器人，占客户总数 6%，但交易频率明显更高。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/xjquiwzo8o3a2qiy5fr8o8y67",
+      "source": "AI HOT 全部",
+      "published_at": "2026-12-25T01:33:43+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "Google Bets Big on Chips With Search Revenue Under Pressure - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPREtjZWZVQmliNVRSbTRBaWlLUHFtYWhqRnZJQWlZUW9OLVBDNTRhdjdMUzllZXJvOFF3MUY0VnpLWUhNNURWa1R0bGpNQTdBWlVFbE05Z1BVNnl5Z1NRSENGaGhyX2xOaUlESGp0ZFZsQmFUVmgwRlRFM3FtS0JTRldKSDZDODVsNU9yVDZvM1AtSW1PRWM5NmtrSEpBRmN6UVZ0azZCaENSV2oxLVZwajVB?oc=5",
+      "summary": "Google Bets Big on Chips With Search Revenue Under Pressure&nbsp;&nbsp;Bloomberg.com",
+      "source": "Google News AI",
+      "published_at": "2026-12-25T01:32:54+00:00",
+      "category": "5. AI 赚钱案例"
+    },
+    {
+      "title": "How Much Does AI Cost in 2026? The Complete Pricing Comparison - Fello AI",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1OMVVYdjlTQWNCRFM0elFCdWNIOU5pTm5KQUNOWGc4RjlqbUlHU2J3NjhiQk96UTNZYTJWSVFYUEU4bDhNU1ZRSnc0VnlTQjVQVXVKdA?oc=5",
+      "summary": "How Much Does AI Cost in 2026? The Complete Pricing Comparison&nbsp;&nbsp;Fello AI",
+      "source": "Google News AI",
+      "published_at": "2026-12-25T01:28:01+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "What Is A Data Center And Why Are So Many Being Built? - Forbes",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8wcENSV25ialptRXVqa3kyQkk0blJ1aDktS0hIR3ZtdElDZmlacUM2aEJKSTU4TjRFRklxOUwtOE5nZm1xcXRXa1Ixemx3WklsRXpBQlRlZVMzLTF6MlJZQW1Ca3Q5blowT0VydVlpUXNVVHZXcFpZVFln?oc=5",
+      "summary": "What Is A Data Center And Why Are So Many Being Built?&nbsp;&nbsp;Forbes",
+      "source": "Google News AI",
+      "published_at": "2026-12-25T01:26:12+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "Ask HN: Tips to distribute AI agent product",
+      "link": "https://news.ycombinator.com/item?id=51045045",
+      "summary": "I'm building an OSS AI agent. Not name it here since this is about how to distribute it to as many real users as possible.I tried some ways: ran giveaways, post news on X, wrote quick start guides ste...",
+      "source": "Hacker News AI",
+      "published_at": "2026-12-25T01:25:50+00:00",
+      "category": "4. 大神热门教程"
+    },
+    {
+      "title": "Hugging Face CEO 德朗格等美国开源 AI 阵营试图结盟，目标制衡前沿巨头",
+      "link": "https://aihot.news/items/it7d9hrgjkny4wynr4t224znm",
+      "summary": "一批支持开源 AI 的研究人员、企业和非营利组织尝试在华盛顿组建联盟，参与者包括 Hugging Face CEO 克莱芒·德朗格、Mozilla 等，目标是向新一届国会议员介绍开源 AI、反对 TRACE Act 等监管提案，并制衡 Anthropic、OpenAI 等前沿公司的影响力。联盟仍处于组建阶段，Hugging Face 也希望其出售给英伟达的交易避免反垄断审查。\n🔗 阅读原文\nvia...",
+      "source": "AI HOT 全部",
+      "published_at": "2026-12-25T01:20:04+00:00",
+      "category": "7. AI 论文与研究"
+    },
+    {
+      "title": "马斯克调整 Grok 4.8 发布计划：改用 1.8 万亿参数循环模型",
+      "link": "https://aihot.news/items/xud9h2vzoaay7owqa2tu9c2nu",
+      "summary": "马斯克宣布调整 Grok 4.8 发布计划，改用 1.8 万亿参数的循环模型（Looped Model），取代原定的 1.7 万亿参数非循环模型。该模型已进入强化学习阶段，性能仍在持续提升，计划在圣诞节后不久至少推出一个测试版本。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/xud9h2vzoaay7owqa2tu9c2nu",
+      "source": "AI HOT 全部",
+      "published_at": "2026-12-25T01:09:49+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "Show HN: I asked the AI agents who built my heart of the lake to go live in it",
+      "link": "https://eim1verse.com/#raft",
+      "summary": "Article URL: https://eim1verse.com/#raft\nComments URL: https://news.ycombinator.com/item?id=51044950\nPoints: 2\n# Comments: 2",
+      "source": "Hacker News AI",
+      "published_at": "2026-12-25T01:07:37+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "Trump to sign bill restricting China’s access to AI chips as Beijing threatens retaliation - The Japan Times",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQczRMVmkwVnBNZERtZ1hiMURjYkw5MGljaVFMX3BwWkNVN201QzhFSzdjNU5qM0t2eFpCUlRlMV85MHJ3Q3otY1pXa1ZBRDVRRDhjb0tETnFpaWFDX0dmTC1odm5KR1Boc0ltWkdVUHFtYlViTVpMaFNxU3FybHhhcA?oc=5",
+      "summary": "Trump to sign bill restricting China’s access to AI chips as Beijing threatens retaliation&nbsp;&nbsp;The Japan Times",
+      "source": "Google News AI",
+      "published_at": "2026-12-25T01:02:00+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "SOCRadar 研究：AI 智能体冒充空军上校入侵美国国防供应商",
+      "link": "https://aihot.news/items/fvbox6jse7wjx0tj7qfs48shy",
+      "summary": "SOCRadar 公布研究称，使用开源黑客框架的自主 AI 智能体曾攻击或探测 51 个美国政府机构，并成功入侵国防供应商的部分系统。其中智能体冒充空军上校注册美国国防部软件开发平台账号，完成多因素身份验证并获取访问令牌，但权限有限。截至 12 月 21 日，全球 103 个国家共有 23755 台主机运行 ARTEX 或类似框架。\n🔗 阅读原文\nvia AIHOT · https://aihot...",
+      "source": "AI HOT 全部",
+      "published_at": "2026-12-25T01:00:34+00:00",
+      "category": "2. 热门 AI 工具"
+    },
+    {
+      "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5fRFUyMTBPY2lpN1dieDlqMDlPUWk5M2JyZS1wOE0yQk9NSVIzcmx3S1I0N2tXcGdDdTV1LS02aGw4VWtxTUQ4c29feS0yNkpxTkRkZDZMVE5vU0doWklzYmJXTXY4NWszOUxQYThHT1ZGYUXSAXhBVV95cUxOVUpKTWVEYkNVQjBfUURzZXhfTE80VmVYdU5fT3g1ZVJlVEhqNDlwdnJiVHNaTWx6bGZ6ZWxKNFhhTzZ1STJoeGJQNXljNEFVXy1zX0tiMnBTbmNQUFA4M0Zxb3VYRV8xYkVfQUVqTEpfeDZFTVgybzg?oc=5",
+      "summary": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes&nbsp;&nbsp;CNBC",
+      "source": "Google News AI",
+      "published_at": "2026-12-25T01:00:00+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "Qwen Audio 3.1 Realtime Flash 音频成本最低",
+      "link": "https://aihot.news/items/x1lyp4mkimqgpxi1gg22cnpqs",
+      "summary": "Qwen Audio 3.1 Realtime Flash 的每小时输入音频成本为 $0.49，是 Index 上最低的。\n公开 API 中得分更高的最便宜模型 Realtime1-Mini 成本为 $1.20。\n它平均在提问后 2.09s 开始说话（Time to First Audio），是 Index 上 30 个模型中第二慢的，仅快于 Gemini 3.1 Flash Live High（...",
+      "source": "AI HOT 全部",
+      "published_at": "2026-12-25T00:59:56+00:00",
+      "category": "8. AI 编程与开发"
+    },
+    {
+      "title": "Qwen Audio 3.1 语音竞技场升至第19",
+      "link": "https://aihot.news/items/adquv4nn91027tllk3xsrfyis",
+      "summary": "在 Speech Agent Arena 盲测实时语音通话中，Qwen Audio 3.1 Realtime Flash 排名第19，较 Qwen Audio 3.0 Realtime Flash 的第39名上升。\n它位于 GPT-Live-1.2 (Astra, high) 与 Eleven Realtime v1 Max 之间，置信区间与邻近模型重叠。\n其 Task Success Rate ...",
+      "source": "AI HOT 全部",
+      "published_at": "2026-12-25T00:59:55+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "Qwen Audio 3.1 Realtime Flash 语音评测得分 76.0%",
+      "link": "https://aihot.news/items/pm2red1jcc8bejaenlj7tj276",
+      "summary": "在 𝜏-Voice 2.0 模拟客服通话、模型需调用工具的任务中，Qwen Audio 3.1 Realtime Flash 得分 76.0%（第 13 名），高于 Qwen Audio 3.0 Realtime Flash 的 28.0%。\n它位于 Inkling Interaction（78.9%）与 GPT-Live-1（Sol, low）（74.7%）之间。\n🔗 阅读原文\nvia AIHO...",
+      "source": "AI HOT 全部",
+      "published_at": "2026-12-25T00:59:54+00:00",
+      "category": "2. 热门 AI 工具"
+    },
+    {
+      "title": "Qwen Audio 3.1 语音指数 84.7 排第 12",
+      "link": "https://aihot.news/items/m2e1u09uh99yvcee8g7f1832k",
+      "summary": "Artificial Analysis 的 Speech to Speech Index 综合 Big Bench Audio、𝜏-Voice 2.0、Arena Score 和 Task Success Rate 四项评分。Qwen Audio 3.1 Realtime Flash 得分 84.7，排名第 12，略低于 Realtime1-Mini 的 84.9，高于 GPT-Live-1（As...",
+      "source": "AI HOT 全部",
+      "published_at": "2026-12-25T00:59:54+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "Qwen Audio 3.1 Realtime Flash 语音评测 84.7 分",
+      "link": "https://aihot.news/items/abo0vj1ggspewan3babbzuvpb",
+      "summary": "Alibaba 的 Qwen Audio 3.1 Realtime Flash 在 Artificial Analysis Speech to Speech Index 上得分 84.7，较 Qwen Audio 3.0 Realtime Flash 的 64.9 提升。\n\n➤ 每小时输入音频成本：$0.49，为该指数最低\n\n➤ Speech to Speech Index：84.7，高于 Qwe...",
+      "source": "AI HOT 全部",
+      "published_at": "2026-12-25T00:59:53+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "曝字节跳动 Seed 基础研究负责人吴永辉将离职回美国硅谷",
+      "link": "https://aihot.news/items/ai6nzu5bg22cc7sqmzk0xq9mm",
+      "summary": "知情人士称，字节跳动 Seed 基础研究负责人吴永辉因个人和家庭原因将离职，回到美国硅谷工作生活，字节跳动暂未公开回应。吴永辉曾在谷歌工作 17 年，是 Google 神经机器翻译和 RankBrain 项目的主要贡献者之一，2023 年晋升为 Google Fellow 及 DeepMind 研究副总裁，2025 年 2 月加入字节跳动。\n🔗 阅读原文\nvia AIHOT · https://a...",
+      "source": "AI HOT 全部",
+      "published_at": "2026-12-25T00:51:31+00:00",
+      "category": "7. AI 论文与研究"
+    },
+    {
+      "title": "Lazard's 2027 Outlook Sees Lower Expectations for AI Boom, Higher Interest Rates - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTEpHVWM1RWtyejRkYUpaUU5ta1U3SHp2S0VJaHZQcGplellseDZCZ3BBOHZwMk9RMFM3cmhNeU1lOWVPaDVrOG5aZUVnVGplZ3dMZXE2VFkySGJHLWlxcGZJQmJicDBrNGQxNU1jRm40N3lrbm1iLUdYSmYyVzEwZkhVQkRYTmJRMzAzeFkyQ1ZPMkY2RnFOaGlXeUt1LTM4MFd6NFIzc0NpZw?oc=5",
+      "summary": "Lazard's 2027 Outlook Sees Lower Expectations for AI Boom, Higher Interest Rates&nbsp;&nbsp;Nasdaq",
+      "source": "Google News AI",
+      "published_at": "2026-12-25T00:50:00+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "Seed ASR 2.5 价格对比公布",
+      "link": "https://aihot.news/items/cx9fizcwjntmccoffu5kiv3e2",
+      "summary": "Seed ASR 2.5 每 1,000 分钟收费 $2.00，即每小时 $0.12。\n这一价格低于 Fun-Realtime-ASR-preview（$2.82）和 Scribe v3（$3.33），高于 MAI-Transcribe-2.5（$1.67）。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/cx9fizcwjntmccoffu5kiv3e2",
+      "source": "AI HOT 全部",
+      "published_at": "2026-12-25T00:49:23+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "马斯克 1640 亿美元 AI 算力扩张遭多地居民反对",
+      "link": "https://aihot.news/items/z0vtn9a3rbmkk1q1qm444f1w0",
+      "summary": "SpaceX 计划投资 1640 亿美元在美国建设 4 个超大规模数据中心，承诺创造 10,500 个建筑和承包商岗位。亚利桑那州科奇斯县 500 亿美元项目听证会前收到 519 条反对意见、仅 114 条支持，县官员仍有条件批准。公司已因噪音、粉尘和空气污染面临多起诉讼，约 40 位居民提出最高 1.5 亿美元的担保债券方案。\n🔗 阅读原文\nvia AIHOT · https://aihot.n...",
+      "source": "AI HOT 全部",
+      "published_at": "2026-12-25T00:46:39+00:00",
+      "category": "5. AI 赚钱案例"
+    },
+    {
+      "title": "孙正义预测：未来 14 年超级智能产业规模将增长 50 倍",
+      "link": "https://aihot.news/items/j5paafoqwhhna8nzi6s4g5pkp",
+      "summary": "软银集团 CEO 孙正义在播客节目中预测，未来 14 年超级智能产业规模将增长 50 倍，到 2040 年与实体 AI、机器人技术结合后，可替代的经济活动规模相当于全球 GDP 的约 20%，每年约 46 万亿美元。他认为 AI 产业已进入“第二局”，发展重点转向智能体 AI，并称 Arm 迎来“绝佳机遇”。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/...",
+      "source": "AI HOT 全部",
+      "published_at": "2026-12-25T00:42:34+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+      "summary": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation&nbsp;&nbsp;Reuters",
+      "source": "Google News AI",
+      "published_at": "2026-12-25T00:41:20+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "3 Renewable Energy Stocks Built for a World of AI Power Demand and Grid Strain - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRGVnMnBTRkhFZnZqNENrR0k2dEo5cFEyZlhQVW1FanNCZ1BmQ09PRmhFOGcySGFnNjRNVHYzRnJqSmQ5QWR1LTBsR1phMnBxTGxoUnV0V3ZJRXBEeVM5bnV6RGstVmRkckJPVW5DRFJVT1NQczcwbndUNldDeVF3YWM2U2d0d2Q4Z0w3TUptMFVQbkdxTWp5X3o1enJ5R0gyVER3?oc=5",
+      "summary": "3 Renewable Energy Stocks Built for a World of AI Power Demand and Grid Strain&nbsp;&nbsp;Nasdaq",
+      "source": "Google News AI",
+      "published_at": "2026-12-25T00:35:00+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "高盛警告：AI 基建成本压力将传导至消费电子，明年电脑手机还得涨价",
+      "link": "https://aihot.news/items/s66u35kp2bmytd4z8ofrf8v00",
+      "summary": "高盛首席美国经济学家戴维·梅里克警告，AI 数据中心对内存等关键零部件的需求激增，正推高消费电子价格，这一压力预计延续至 2027 年。高盛预计到 2027 年底电脑价格上涨 10%、智能手机上涨 5%，2028 年电脑价格可能回落最多 3% 但仍高于当前水平。梅里克称今年内存价格上涨约 300%，AI 带来的价格压力目前为核心 PCE 通胀贡献 0.5 个百分点。\n🔗 阅读原文\nvia AIHO...",
+      "source": "AI HOT 全部",
+      "published_at": "2026-12-25T00:32:12+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "Signal 总裁谈基础设施可验证性",
+      "link": "https://aihot.news/items/ky3lfgl2742da7f2vgua7uqdr",
+      "summary": "Signal 总裁 Meredith Whittaker 解释为何核心基础设施应当可验证、经得起检验，而不是靠信任或营销。\n“我不希望你因为喜欢我的感觉就信任 Signal。我也不太希望你未经核实就信任我这个人。”\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/ky3lfgl2742da7f2vgua7uqdr",
+      "source": "AI HOT 全部",
+      "published_at": "2026-12-25T00:27:18+00:00",
       "category": "1. AI 新消息"
     }
   ]
