@@ -1,405 +1,405 @@
 {
-  "generated_at": "2026-12-30T03:59:46.646385+00:00",
+  "generated_at": "2026-12-31T04:10:59.332881+00:00",
   "items": [
     {
-      "title": "Think with Ari – an AI coach that breaks a decision down to first principles",
-      "link": "https://thinkwithari.org",
-      "summary": "Article URL: https://thinkwithari.org\nComments URL: https://news.ycombinator.com/item?id=51114063\nPoints: 1\n# Comments: 0",
-      "source": "Hacker News AI",
-      "published_at": "2026-12-30T03:44:55+00:00",
+      "title": "The ‘AI and Future of Work’ Series — How the University is preparing students for what is next - The Cavalier Daily",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdGFyR2EwcXM5VHM0a2lONU91QUk3MkMwUGtRdlRqRFFxcjk1bjJVWXdzdi1IZzdTekxFS1FfSkZxTE45d3JjdWJzb2RDWmE3NWxVRnJBSy0wTTdtdnZwTE9LY0hiRHZKNjU1dk5sR3RoM25vcXdvdDV3Zks3bW1vNzFiTXRGbW5oVy00OGY5TWtNSE0wbERseFBKeTY3VTN3VDBPZFNKM3BVc2ljSTdoVG5MS3loeEZ1dVcybm5WeHd1MzFzMDduZEo4SFZZSVJQeXc?oc=5",
+      "summary": "The ‘AI and Future of Work’ Series — How the University is preparing students for what is next&nbsp;&nbsp;The Cavalier Daily",
+      "source": "Google News AI",
+      "published_at": "2026-12-31T04:07:10+00:00",
       "category": "1. AI 新消息"
     },
     {
-      "title": "Kimi 推出生命科学插件",
-      "link": "https://aihot.news/items/df6kyglbc5nz4uk05j3p2889p",
-      "summary": "科学是人类最古老的开源项目。\n研究人员已在 Kimi 开放权重上构建了专用模型。面向日常研究，我们在 Kimi Work 和 Kimi.ai 上推出 Kimi Life Science Plugin。\n20 项科学技能，10+ 个数据库。\n这是早期版本，欢迎反馈！\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/df6kyglbc5nz4uk05j3p288...",
-      "source": "AI HOT 全部",
-      "published_at": "2026-12-30T03:23:58+00:00",
+      "title": "AI Security Tool",
+      "link": "https://grrrds.com/",
+      "summary": "Article URL: https://grrrds.com/\nComments URL: https://news.ycombinator.com/item?id=51128442\nPoints: 1\n# Comments: 0",
+      "source": "Hacker News AI",
+      "published_at": "2026-12-31T03:57:18+00:00",
       "category": "2. 热门 AI 工具"
     },
     {
-      "title": "Australian writer who won multiple literary prizes accused of wholesale AI use",
+      "title": "Can you please stop selling me AI wrapper apps",
+      "link": "https://medium.com/@adminos/can-you-please-stop-selling-me-ai-wrapper-apps-52f432af11bb",
+      "summary": "Article URL: https://medium.com/@adminos/can-you-please-stop-selling-me-ai-wrapper-apps-52f432af11bb\nComments URL: https://news.ycombinator.com/item?id=51128437\nPoints: 1\n# Comments: 0",
+      "source": "Hacker News AI",
+      "published_at": "2026-12-31T03:56:20+00:00",
+      "category": "2. 热门 AI 工具"
+    },
+    {
+      "title": "After weeks of speculation, NSA identifies vulnerable cryptographic algorithms - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSTBJX2ZXMGRDYXhKYzdJbGZqUHYxdDlpb083cVZNVWlSRzlObWltOVRjam5wVW1NYmZiWTRlZFRUUnRkQ1E0S3dCalJOa3c2M0R0VnhsSlJ5YWloeTFBSnNFd2JsSnFrUUNGczJuNjhkN01fSDNfN0JMU1hpZGQwbmZPYWoxOEVfWWF4dGlKYWFZQjlSekRrT3J0LWdaaTBqSklEWHBKdDB4WEJ0WW9pNWZ6VlVKU3IzQ3pFQUJSMUxIelQ2R1E?oc=5",
+      "summary": "After weeks of speculation, NSA identifies vulnerable cryptographic algorithms&nbsp;&nbsp;Reuters",
+      "source": "Google News AI",
+      "published_at": "2026-12-31T03:56:10+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "Prize-winning Australian writer accused of wholesale use of generative AI",
       "link": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
       "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai\nComments URL: https://new...",
       "source": "Hacker News AI",
-      "published_at": "2026-12-30T03:18:31+00:00",
+      "published_at": "2026-12-31T03:52:04+00:00",
       "category": "1. AI 新消息"
     },
     {
-      "title": "Show HN: Wikis.ai – Ask once and compare answers from leading AI models",
-      "link": "https://www.wikis.ai",
-      "summary": "Article URL: https://www.wikis.ai\nComments URL: https://news.ycombinator.com/item?id=51113875\nPoints: 1\n# Comments: 0",
+      "title": "Show HN: Prometheus.md – bring Robert Anton Wilson's eight circuits to AI agents",
+      "link": "https://github.com/eliyastein/prometheus.md",
+      "summary": "This was inspired by the shrooms.md thread.\n\nComments URL: https://news.ycombinator.com/item?id=51128367\nPoints: 1\n# Comments: 0",
       "source": "Hacker News AI",
-      "published_at": "2026-12-30T03:18:30+00:00",
+      "published_at": "2026-12-31T03:46:33+00:00",
       "category": "1. AI 新消息"
     },
     {
-      "title": "Auditing AI-Written SQL Is Hard. Try This No-Registration Website",
-      "link": "https://github.com/SPLWare/SQLazy/blob/346e6f7d3ad981b6972791d872a94345aa3d167a/Auditing%20AI%20SQL%20Is%20Hard.%20Try%20This%20No-Login%20Site.md",
-      "summary": "Article URL: https://github.com/SPLWare/SQLazy/blob/346e6f7d3ad981b6972791d872a94345aa3d167a/Auditing%20AI%20SQL%20Is%20Hard.%20Try%20This%20No-Login%20Site.md\nComments URL: https://news.ycombinator.c...",
+      "title": "Running local AI models on my M1 MacBook Air",
+      "link": "https://sashko.dev/local-ai-macbook-air/",
+      "summary": "Article URL: https://sashko.dev/local-ai-macbook-air/\nComments URL: https://news.ycombinator.com/item?id=51128305\nPoints: 1\n# Comments: 0",
       "source": "Hacker News AI",
-      "published_at": "2026-12-30T03:17:37+00:00",
+      "published_at": "2026-12-31T03:38:37+00:00",
       "category": "1. AI 新消息"
     },
     {
-      "title": "Meshy T3 正式上线",
-      "link": "https://aihot.news/items/c7dah8a9kldia51lffk2cxlbp",
-      "summary": "Meshy T3 正式上线！\n\n更新内容：\n- 更干净的拓扑：连续边环，易于编辑，角色面部更完整。\n- 面数控制：最高 25K quads。\n- T3 + N1 Texture：风格化游戏资产的强力组合。\n\n现已在 Meshy 网页端、桌面端和 API 上线。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/c7dah8a9kldia51lffk2cxlbp",
-      "source": "AI HOT 全部",
-      "published_at": "2026-12-30T03:13:55+00:00",
-      "category": "8. AI 编程与开发"
+      "title": "What Should AI Companies Do To Serve Humanity? - Forbes",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ19CLTRGM2pPcHY0ajAzUmFxZ0JqMjc3UHNmU0lOZVg2T1NnWHNjcEFqQlBtU2hzWFZza0tpTmF3NzU0bGtiWlZvYnpFdFlacTNzbE5GM3owMnFHWGcyMHNDMVhBTnNPSTUtczdWZDhpVEw0YmNRMmhydG4wYll0TWZURzU0c20zYk9rTmtwTjZkVmVrOWNxYXJ1ZU8?oc=5",
+      "summary": "What Should AI Companies Do To Serve Humanity?&nbsp;&nbsp;Forbes",
+      "source": "Google News AI",
+      "published_at": "2026-12-31T03:34:38+00:00",
+      "category": "1. AI 新消息"
     },
     {
-      "title": "Gemini 代码被盗与 AI 监管加码致美股科技股承压，标普 500 现“死亡交叉”",
-      "link": "https://aihot.news/items/u2fnn670mlamzuc4e79mt54ad",
-      "summary": "受谷歌 Gemini 两款模型代码遭窃及美国可能加强 AI 监管影响，美股周二下跌，Alphabet 领跌大型科技股，标普 500 指数下跌 0.5%，其 50 日均线跌破 200 日均线形成“死亡交叉”。OpenAI、Anthropic、Alphabet、Meta 和 SpaceX 五家公司 CEO 将于 2 月 9 日出席美国众议院委员会听证会，就技术安全问题作证。\n🔗 阅读原文\nvia AI...",
-      "source": "AI HOT 全部",
-      "published_at": "2026-12-30T03:09:48+00:00",
-      "category": "8. AI 编程与开发"
-    },
-    {
-      "title": "Photobooth Website Using MagicHour AI",
-      "link": "https://picstrip-photo-booth.vercel.app/",
-      "summary": "Article URL: https://picstrip-photo-booth.vercel.app/\nComments URL: https://news.ycombinator.com/item?id=51113805\nPoints: 1\n# Comments: 0",
+      "title": "Show HN: Sgyal – Local AI for Mac/Linux with a scanner for Claude trackers",
+      "link": "https://sgyal.ai/",
+      "summary": "Article URL: https://sgyal.ai/\nComments URL: https://news.ycombinator.com/item?id=51128256\nPoints: 1\n# Comments: 1",
       "source": "Hacker News AI",
-      "published_at": "2026-12-30T03:09:19+00:00",
-      "category": "2. 热门 AI 工具"
-    },
-    {
-      "title": "TasteShift: AI Recipe and Chef",
-      "link": "https://tasteshift.applaunchpage.com",
-      "summary": "Article URL: https://tasteshift.applaunchpage.com\nComments URL: https://news.ycombinator.com/item?id=51113791\nPoints: 1\n# Comments: 0",
-      "source": "Hacker News AI",
-      "published_at": "2026-12-30T03:07:36+00:00",
-      "category": "2. 热门 AI 工具"
-    },
-    {
-      "title": "Cyber-attackers steal code linked to Google's Gemini AI models",
-      "link": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
-      "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas\nComments URL: https://news.ycombinator.com/item?id=51113761\nPoi...",
-      "source": "Hacker News AI",
-      "published_at": "2026-12-30T03:03:39+00:00",
-      "category": "8. AI 编程与开发"
-    },
-    {
-      "title": "Samsung Shares Poised for Worst Quarter in 26 Years on AI Doubts - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNamwyMnhkZW9CYTJkZkJua1RqVm0waWowdDRQTFN0WWtxNmNOT1EwUFBzOXdPVHJtMVpjNUxHM1VWQmVMd1FJZkZYaUQ2dFNBSWJnTGJ6TkptbFFqUm9tYmRobHluRXhmcUpHRDN2Yi1tdU1DMFI4NHBfSVRfYy02WDJqWGh5YlY5Wm9FTnlBenkwcUh4MVJOWldwWVZUWWdSOG50QXRZaHVaQ2RhOU01WDVTcWRTQQ?oc=5",
-      "summary": "Samsung Shares Poised for Worst Quarter in 26 Years on AI Doubts&nbsp;&nbsp;Bloomberg.com",
-      "source": "Google News AI",
-      "published_at": "2026-12-30T03:03:00+00:00",
+      "published_at": "2026-12-31T03:31:53+00:00",
       "category": "1. AI 新消息"
     },
     {
-      "title": "What AI Competition? China and the US Are Running Different Races. - The Diplomat – Asia-Pacific Current Affairs Magazine",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMUdXYjNWTUlQcDVFSGs4eEhfRTVDSUdZQzdpOHpmQ0VFdGt4WE1TTVBWTnlpbk93bjdFazhmZWplLWJBWTdaanBMTzZGOXJranpIQjNFQzRiTHdvRlcyeG5vemFyWGlNRlFlMjFPLUp5OEhicFNhcTRGOHpXY2tXNVFPTmdReHlhalNacVVPTUJHWTFCVWpZcVd6UUtsZw?oc=5",
-      "summary": "What AI Competition? China and the US Are Running Different Races.&nbsp;&nbsp;The Diplomat – Asia-Pacific Current Affairs Magazine",
+      "title": "Micron Stock And Other AI Chip Names Outside China Investors Should Watch - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZUxEeDhCUU5qVmNuY0puTDRNUk9oNlZ3Z3U0STA0UDV6bDVzUmZmdm5MZkxjbWkxMnFVdG5JejNzTGNpUE94WVdyeVVGTUN5LTM1ZHdMWEx5R2JFQUdkcTY1d1NGQl9HREFnc2xWZnFCanNOWFkzaGczanJnX2pISUpxbFotUFo3OHBrUXVjVjgxdXVT?oc=5",
+      "summary": "Micron Stock And Other AI Chip Names Outside China Investors Should Watch&nbsp;&nbsp;Yahoo Finance",
       "source": "Google News AI",
-      "published_at": "2026-12-30T03:02:36+00:00",
+      "published_at": "2026-12-31T03:31:16+00:00",
+      "category": "11. AI 垂直领域行业"
+    },
+    {
+      "title": "How to protect your finances and identity from rising AI-driven cyberattacks - KKTV",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTldJUlZtQ3p2Y2hMR1pxYmFXWHF0OXlzanVfYjlab2FvYlRCaXV2MFpZc29SS1JBMV81Ymd2OGt0bExyTXZvSXhjU3A1dTI3cnc2ZEdnWEJaTDlOYkhSbks0MUgtbzlBT2U2YUJCVG1ZMEQxRTJOaUZCcURDQVlBQTRldlB1UjFHVktOWUItX0Rqb3hKNVI0VGVNU2lWWm51YXpMWkhKTUhtSWxIT2x3RkxJeTFjRFc3TkhvRHFucGxuMFdlWHhSVHRKbXhDS0s4WklIanBDbkR3TTJzb0E?oc=5",
+      "summary": "How to protect your finances and identity from rising AI-driven cyberattacks&nbsp;&nbsp;KKTV",
+      "source": "Google News AI",
+      "published_at": "2026-12-31T03:20:52+00:00",
+      "category": "11. AI 垂直领域行业"
+    },
+    {
+      "title": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5",
+      "summary": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says&nbsp;&nbsp;Reuters",
+      "source": "Google News AI",
+      "published_at": "2026-12-31T03:16:54+00:00",
       "category": "1. AI 新消息"
     },
     {
-      "title": "Show HN: PulseAgent AX Audit – Free check if AI agents can parse your site",
-      "link": "https://pulseagent.io/leaderboard",
-      "summary": "Article URL: https://pulseagent.io/leaderboard\nComments URL: https://news.ycombinator.com/item?id=51113653\nPoints: 1\n# Comments: 0",
-      "source": "Hacker News AI",
-      "published_at": "2026-12-30T02:49:59+00:00",
+      "title": "12 Predictions For 2027, The Year AI Has To Pay Its Bills - Forbes",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcHp4aWNMc1pWTTY2cmNybzZaTkg4OXhPakVaZ3UyZWVSSHE0UG9HdW5oakFmdmtZTlhXT2ZMQjUwaW9zR3VTWjZ1dThubW1oTFNMeVRkeFpaVUtlUEFWck5pOWtzS1hRSncycThzbUQ1ZUNKaXM5Z1d0X2prblhNR1gtTmJlY2JIdmVMNVd3bnpsVk5Hd2laYU9GakNuS1RXSEk3NWF6aXZaNmRQcUMw?oc=5",
+      "summary": "12 Predictions For 2027, The Year AI Has To Pay Its Bills&nbsp;&nbsp;Forbes",
+      "source": "Google News AI",
+      "published_at": "2026-12-31T03:16:31+00:00",
       "category": "1. AI 新消息"
     },
     {
-      "title": "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTEd1ZGJyaTBFdUxJMlFyZVBPWE9SNDAxWTAtbHlmdXF0X1FXVE5ZT0VDRllQS2FzXzRGMnFzYmpIdENnazlUSzFJdTg4NW1PQW0wRmNxWm5BaDZNa0tlYTNLQ3dUVVpWZ1JPbmpOMFpGQ0laNkVsc3RLbTRmN0FIbjhzY1lUZlZrOW9Dd3BKRWk0a3RUYnVTaDRjYjdNUDMtUzZYVXBkR3Y?oc=5",
-      "summary": "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation&nbsp;&nbsp;Reuters",
+      "title": "Stocks dip, dollar stands tall as AI worries loom over 2027 - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
+      "summary": "Stocks dip, dollar stands tall as AI worries loom over 2027&nbsp;&nbsp;Reuters",
       "source": "Google News AI",
-      "published_at": "2026-12-30T02:47:24+00:00",
-      "category": "9. AI 政策与法规"
-    },
-    {
-      "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
-      "link": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
-      "summary": "Article URL: https://soullessmusic.com/articles/biggest-ai-artists-december-2026\nComments URL: https://news.ycombinator.com/item?id=51113632\nPoints: 28\n# Comments: 26",
-      "source": "Hacker News AI",
-      "published_at": "2026-12-30T02:47:06+00:00",
+      "published_at": "2026-12-31T03:15:32+00:00",
       "category": "1. AI 新消息"
     },
     {
-      "title": "Beyond the pilot: Enterprise workflows turn AI into action - Fortune",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcDlLbjJyWWNnZl9RUWlLbWdxUXZ6QWFaNms2d3dWMWgxSThKNDdId1dTYmlPREpYU3BFOENDVkthSlhSSWJaRWZoSVFJcE5qQWp3VWlfUVVBdGJScDM3WDNZSG90OGR4RU1RYWdTUmlENFhVMklLQVpHNndjN21SYlpMSGtqbXJORTd0MUxOVDkxWEdYQ1VuMU5WMngxSUFsSW9TcDBtdjJrcWRpVjdBcHBiWWJRZ0dpSE44SWR0alpzQQ?oc=5",
-      "summary": "Beyond the pilot: Enterprise workflows turn AI into action&nbsp;&nbsp;Fortune",
-      "source": "Google News AI",
-      "published_at": "2026-12-30T02:45:41+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "OpenBMB 开源 CPM-o Desktop 全双工全能智能体桌面应用",
-      "link": "https://aihot.news/items/xlkskuxdu9txfihsdpdd7ezbn",
-      "summary": "OpenBMB 开源 CPM-o Desktop，这是一款基于 MiniCPM-o 5.5 的全双工全能智能体桌面应用，可在智能体执行任务时实时语音对话、随时打断或追问。它支持语音、摄像头与屏幕共享的实时多模态交互，并可通过自然语音指挥 Codex 和 Claude Code，同时提供本地存储的多模态记忆、MCP 服务器接入与自定义工具插件。\n🔗 阅读原文\nvia AIHOT · https://...",
-      "source": "AI HOT 全部",
-      "published_at": "2026-12-30T02:44:52+00:00",
-      "category": "2. 热门 AI 工具"
-    },
-    {
-      "title": "Rohan Paul：私人场合应能测试大胆想法",
-      "link": "https://aihot.news/items/kvan69cht41la6gb9mc0crci3",
-      "summary": "人们应该能够在私人房间里测试大胆的想法。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/kvan69cht41la6gb9mc0crci3",
-      "source": "AI HOT 全部",
-      "published_at": "2026-12-30T02:36:54+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "Sanders invites Big Tech CEOs to testify over AI concerns - The Washington Post",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSUlMTzNWNHY0OUdiMzZDay1YeFJlWk9nQXdsNEt6eldnTG5iZUV2WFplb1Y5MWJJeDBsWEVDTEZ5V2dlSU44QUxCMmNOb3pIa2tPZUtsOGFpSnlaQkhHakpSek4zakItVURlRFJyWm44ZnRMajJLYmg5MzVlV1I4VmJNUWNENEd3YmVqekNoMTZUbXljM0hwbVlmVGZOMF9nTzNfMHZSQnhydw?oc=5",
-      "summary": "Sanders invites Big Tech CEOs to testify over AI concerns&nbsp;&nbsp;The Washington Post",
-      "source": "Google News AI",
-      "published_at": "2026-12-30T02:32:33+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed - The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPakNVTWFUakJZR1phaHRiYW1rZHdsWjRLQ2FyQlBEMHpndnNpR09XRVRsYWcxa0cwcGI3NjZTNjBYQmZBLVI1T3VvVTEwdnNCZ2ZNYTBNQ2xwNktXMGlxTEJlTVhOY0RibnpkVW5vTUd1bGQ2V0dlQlhkcUY5X1dwME8tVWNmalhKQXpxV2kzNWVqYW56ZzF1MlBmSEhuVkw1WmpSRC1aZkl3aWFKZEp6NFhJaTU?oc=5",
-      "summary": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed&nbsp;&nbsp;The Guardian",
-      "source": "Google News AI",
-      "published_at": "2026-12-30T02:30:00+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "Could Chinese IP theft destroy the US AI lead? - Redwood Research",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5oZjVmazQzX21UbVFtaE1ZVXF6XzBnS3l3OUFSMXYwaGx1eVU1emE5bFhDdkpQX3pOMmhPNEJTMjZoNHVmSm02eVZhQVpLMXc5ZVpUcTdHdlBpUUt6em8taEk4OVNTZW00czFBaENZUWhwU2ZGYXVNVTExcw?oc=5",
-      "summary": "Could Chinese IP theft destroy the US AI lead?&nbsp;&nbsp;Redwood Research",
-      "source": "Google News AI",
-      "published_at": "2026-12-30T02:21:24+00:00",
-      "category": "7. AI 论文与研究"
-    },
-    {
-      "title": "AI Company Audits Under Illinois Law Could Raise the Bar for the Industry - Institute for Law & AI",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUEdwdmVKSWJQVGdUSEhnTFJnbEhLN2FtZ1VnV19fRkZNZ01xb2pyMDQ4d0l6dTMwY3htcGZzRlF6SHYtdjVXa2g2VkNNSjZaclhMandkNEN4ZW1EZmFHYVlKYlVXdnY2dXVlUkF2SFJkM1FBc2l4VWN2aGgzMi13WWRYaTA4WXBaZWZDS1hCRzJuM2tCaE5DTA?oc=5",
-      "summary": "AI Company Audits Under Illinois Law Could Raise the Bar for the Industry&nbsp;&nbsp;Institute for Law & AI",
-      "source": "Google News AI",
-      "published_at": "2026-12-30T02:21:19+00:00",
-      "category": "9. AI 政策与法规"
-    },
-    {
-      "title": "多 Agents 任务无缝切换 非常好用 推荐给大家👻",
-      "link": "https://aihot.news/items/c05u8l0lk1qhcmickfdyzptsp",
-      "summary": "多 Agents 任务无缝切换 非常好用 推荐给大家👻\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/c05u8l0lk1qhcmickfdyzptsp",
-      "source": "AI HOT 全部",
-      "published_at": "2026-12-30T02:19:23+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "微软等提出 SMAT 框架：让智能体自主招募队友，147 个智能体 3 小时写赢世界冠军方案",
-      "link": "https://aihot.news/items/s6hmx5bw1rno3jjgt0qqhbtm6",
-      "summary": "微软亚洲研究院联合华中科技大学、复旦大学在 arXiv 发布论文，提出 SMAT 多智能体协作框架，把团队组织权交给每个智能体，成员可自行招募、等待、唤醒或退出，并共用可搜索看板。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/s6hmx5bw1rno3jjgt0qqhbtm6",
-      "source": "AI HOT 全部",
-      "published_at": "2026-12-30T02:16:55+00:00",
-      "category": "7. AI 论文与研究"
-    },
-    {
-      "title": "Rapid7 Stock Gets New AI Testing Tools With NVIDIA Deal - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYnVvMkd3c0pSTWVzLXJVRXBWMDlIVWRIa00tVkk5NGFnSkJnU0cwdnhsYTZRNDhNQ01HZzNkeW9SMXd5a0FmdVFuWlI4bFBZdnNZRWZTdEFtaEd4WHVUUDFqdFh2b1RMdS0yUkxwWmFGeWxocjdvVEpkdVEtWWtXc2JadXBiWlVmTVBtSWt2R25vbFRyLW5pag?oc=5",
-      "summary": "Rapid7 Stock Gets New AI Testing Tools With NVIDIA Deal&nbsp;&nbsp;Yahoo Finance",
-      "source": "Google News AI",
-      "published_at": "2026-12-30T02:11:00+00:00",
-      "category": "2. 热门 AI 工具"
-    },
-    {
-      "title": "Show HN: Ru-skydive – Native Rust Windows AI agent (84.5% WAA) and MCP server",
-      "link": "https://github.com/uniteonline/ru-open-skydive",
-      "summary": "Article URL: https://github.com/uniteonline/ru-open-skydive\nComments URL: https://news.ycombinator.com/item?id=51113290\nPoints: 1\n# Comments: 0",
-      "source": "Hacker News AI",
-      "published_at": "2026-12-30T02:05:40+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "Congress calls on top tech CEOs to testify on AI regulation - SiliconANGLE",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWV91Uk5EYVN6T24wMXpEVFFZUU1HUk1IcjltMjdVbGFpRkZnYThMRDQ5WmZNeVZobDZmWC1BTkV5NUs5ckVvd0hqWmI4QmJqMHNCYzBhNGNQWjkyRXF3T200M2cyYzFYeEZ1cTEwRTh4OHdRbXg3OExtX0drWWVnZ0JvM0JtU1ZmTnJWOWs0LXdNRFdIdWVTLThLSkY?oc=5",
-      "summary": "Congress calls on top tech CEOs to testify on AI regulation&nbsp;&nbsp;SiliconANGLE",
-      "source": "Google News AI",
-      "published_at": "2026-12-30T02:02:00+00:00",
-      "category": "9. AI 政策与法规"
-    },
-    {
-      "title": "Why One-Size-Fits-All AI Governance Fails in APAC - Dark Reading",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObC03MHN6YUtiblJ6X1JUWlQxUlBwa1JVU2xqdEM5TkJVbmRtSTVwdk5TR0FRempjNk15NmJTMHNGZW9ScllxUkdfd3lGMndHMnk5MENyZTMxUUJyRXZlQWZHeVZ0QWp5MDl1U0NzQ0JZcEw1a3BNdkUwX005dWktQnBEV3c4aHZIS0drRHQ1QQ?oc=5",
-      "summary": "Why One-Size-Fits-All AI Governance Fails in APAC&nbsp;&nbsp;Dark Reading",
-      "source": "Google News AI",
-      "published_at": "2026-12-30T02:01:55+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "Redwood Research 分析 AI 知识产权安全与前沿模型能力差距",
-      "link": "https://aihot.news/items/zlwrepw8293fqyoxp0jnn5ywr",
-      "summary": "Redwood Research 发布分析文章，讨论在模型权重之外，代码、数据管线与算法洞察等 AI 研发知识产权若保护不足，可能如何影响前沿模型训练能力的追赶速度。文章以算力规模、训练集群改造、数据与硬件适配等因素为框架，估算不同安全情景下的追赶时间与稳态滞后，并指出知识产权安全比模型权重安全更难保障，需要人力与物理安全措施。\n🔗 阅读原文\nvia AIHOT · https://aihot.n...",
+      "title": "千问发布 Qwen-Audio-4 系列语音模型，含 Live、TTS、ASR 三款",
+      "link": "https://aihot.news/items/cg7l5n6vwrvffi1g4fo7m09nt",
+      "summary": "通义实验室发布 Qwen-Audio-4 系列模型，沿实时交互、语音合成和语音识别推出 Qwen-Audio-4-Live、Qwen-Audio-4-TTS 和 Qwen-Audio-4-ASR 三款专项模型。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/cg7l5n6vwrvffi1g4fo7m09nt",
       "source": "AI HOT 精选",
-      "published_at": "2026-12-30T01:59:35+00:00",
+      "published_at": "2026-12-31T03:12:24+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "Tell HN: I'm sick of the AI witch hunters",
+      "link": "https://news.ycombinator.com/item?id=51128066",
+      "summary": "The people who turn up in the comments and say any use of AI makes your work slop.The people who accuse you of using AI like it’s a bad thing.The people who don’t actually know what AI can do and not ...",
+      "source": "Hacker News AI",
+      "published_at": "2026-12-31T03:07:00+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "Asia needs to diversify beyond the AI boom: Milken Institute's Curtis Chin - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYlVEM29CQWhwbjZMTTNhWWd5dFo2WnFJYi1fX0U2c2ZHbEpIdmhnTWhTd0gySDVfZHk0UFh0Yms2X3dpQl80aXBRcGI2TGlzblVEWnR0X0ZqVDdWOG5xbC1YbUYxc05PengycG9aTGpVNTFDdmZ3bWhDdVdhTktZTlpyS2Q1amx5WktSWlo3NGlVU09aNkxKaWNqSzhLdw?oc=5",
+      "summary": "Asia needs to diversify beyond the AI boom: Milken Institute's Curtis Chin&nbsp;&nbsp;CNBC",
+      "source": "Google News AI",
+      "published_at": "2026-12-31T03:00:46+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "Enforcing read-only AI code reviewers on Linux with bubblewrap and frozen Git",
+      "link": "https://gitverdict.dev/notes/bubblewrap-ai-review/",
+      "summary": "Article URL: https://gitverdict.dev/notes/bubblewrap-ai-review/\nComments URL: https://news.ycombinator.com/item?id=51128032\nPoints: 1\n# Comments: 0",
+      "source": "Hacker News AI",
+      "published_at": "2026-12-31T02:59:40+00:00",
+      "category": "8. AI 编程与开发"
+    },
+    {
+      "title": "EBSTEIN: My New Year’s Resolution Was to Befriend AI. Here’s What Happened. - NH Journal",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOXBQNlotSHAxcmZxZk5HNlhnRmd1Qk9nR2xJWlZWN2pXTW9HcUUxS0ZNcVZjdlg0QTVscUR1LU9PUUtKc29TQzlHU05NUEVrUXByZGRqUklYRHBtMUlwYmJYZVdHbklyQVp0U3MwZDd2X0lXUUV1eWplYlF4UzRVNHpiUFJLTHFfcDNfLWlR?oc=5",
+      "summary": "EBSTEIN: My New Year’s Resolution Was to Befriend AI. Here’s What Happened.&nbsp;&nbsp;NH Journal",
+      "source": "Google News AI",
+      "published_at": "2026-12-31T02:52:10+00:00",
+      "category": "2. 热门 AI 工具"
+    },
+    {
+      "title": "AI Economics for Dummies - McSweeney’s Internet Tendency",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Qem5uUVFocG12djNtTUhnRUFGMkoxZHRpRS1taTRWMnI4aE5iR3V0WVBLTWh4d1VJU1pudFhvLURNQ1JRWm5RNTF1TUQyd090MTVtRFFEMF9oVFNVX0FGM1dQU2Q5bXFEanVSZA?oc=5",
+      "summary": "AI Economics for Dummies&nbsp;&nbsp;McSweeney’s Internet Tendency",
+      "source": "Google News AI",
+      "published_at": "2026-12-31T02:42:47+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "Outpacing Security: how the AI frontier is wide open - The Sopris Sun",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NdjIxU3kxX0Y1TGkwODVKZFBoNmtxMmxPWXJlcUJRc2RfQ0VHbEh2VnA0V2lNSTZFX0ttTmxMeGdkazdBZlRpMWVfN1Q4MlpFVXVQdTUyNnNIZDRaMWFUa0ZrLXpYLS1BX1BtS09yQXRyOUlZM2VvY1A3MlNiMXc?oc=5",
+      "summary": "Outpacing Security: how the AI frontier is wide open&nbsp;&nbsp;The Sopris Sun",
+      "source": "Google News AI",
+      "published_at": "2026-12-31T02:31:18+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNcWgwWGx2LWJ6MEI5X2NHMEkyMW9kWFZhUExqVmloWk42eUU3RHJqTU1CeTgtZXl4dmEweFpZZTFuYU9zdXRvRXpEeE5sRTBMVlhEX0lzd1FjbE51dVczc3hhbWFPRXR1eUN6Ql8yX1p4cFdvblNWTXRiYWxfbnFkS1JLdV8tLXpmR1dwTGhvMnhSeFU4YXVFNnBaR002ek5GaUhNNS13MmhRQ0hNVG1kWWM0VlF5clE1dEdXTzR2U3hFcUVCVF9RUUpadEw2LU1YNnhPMEpXQXJWYmJIVVpzRmxkWFY0RkpndGtRUDJNN0xKMTg?oc=5",
+      "summary": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI&nbsp;&nbsp;The Guardian",
+      "source": "Google News AI",
+      "published_at": "2026-12-31T02:30:00+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "Chinese vs. Western interpretations of AI safety [video]",
+      "link": "https://www.youtube.com/watch?v=4f1M99meWOo",
+      "summary": "Article URL: https://www.youtube.com/watch?v=4f1M99meWOo\nComments URL: https://news.ycombinator.com/item?id=51127806\nPoints: 2\n# Comments: 0",
+      "source": "Hacker News AI",
+      "published_at": "2026-12-31T02:29:59+00:00",
+      "category": "6. 热门 AI 视频"
+    },
+    {
+      "title": "DuckDuckGo cited a satirical 'dog meat farm' in its AI result",
+      "link": "https://momandpop.network/posts/duckduckgo-cited-satirical-dog-meat-farm/",
+      "summary": "Article URL: https://momandpop.network/posts/duckduckgo-cited-satirical-dog-meat-farm/\nComments URL: https://news.ycombinator.com/item?id=51127766\nPoints: 2\n# Comments: 0",
+      "source": "Hacker News AI",
+      "published_at": "2026-12-31T02:24:23+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries - The Hacker News",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPZlNrQnRJczhXenFfa0ZUbFJPeHVoM3VKVGtJUWpCamEtYk8zbl9ITzBEazdKdnExSjJ3VFp3Y1o5MnhLM1BMOHdkN3NBU2dvaU9FcXd0UUg3T0JBZVdmd2VNNTh4aDBxNWo5Y252U3FkTzlJbTIwbjFiVUg0eWs?oc=5",
+      "summary": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries&nbsp;&nbsp;The Hacker News",
+      "source": "Google News AI",
+      "published_at": "2026-12-31T02:17:00+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "Ask HN: Has your AI missed things People spotted easily?",
+      "link": "https://news.ycombinator.com/item?id=51127682",
+      "summary": "Has it ever happened to you that you published or created something using AI and it completely overlooked simple things that normal people spotted in seconds?I had just posted my Paper on HN but somet...",
+      "source": "Hacker News AI",
+      "published_at": "2026-12-31T02:14:43+00:00",
+      "category": "2. 热门 AI 工具"
+    },
+    {
+      "title": "OpenFactory by Agently: the open standard for AI factories",
+      "link": "https://openfactory.agently.dev/",
+      "summary": "Article URL: https://openfactory.agently.dev/\nComments URL: https://news.ycombinator.com/item?id=51127668\nPoints: 2\n# Comments: 0",
+      "source": "Hacker News AI",
+      "published_at": "2026-12-31T02:13:21+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "South Korea approves funding for public-private frontier AI company",
+      "link": "https://www.koreajoongangdaily.com/business/korea-to-invest-35-billion-in-publicprivate-frontier-ai-company/13047653",
+      "summary": "Article URL: https://www.koreajoongangdaily.com/business/korea-to-invest-35-billion-in-publicprivate-frontier-ai-company/13047653\nComments URL: https://news.ycombinator.com/item?id=51127666\nPoints: 2\n...",
+      "source": "Hacker News AI",
+      "published_at": "2026-12-31T02:12:15+00:00",
+      "category": "2. 热门 AI 工具"
+    },
+    {
+      "title": "AI, Artemis II, Cancer Vaccines and Climate Change: Looking at Science in 2026 - WTTW News",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTDVqU0lkVjFlT1hRSDVtVEdrb0pXd1RLREdLM2dzdGk3NkJtbEhMbVpVd3J1SHNTTHNVVjMxdThfM24ydGoyZl8xWThKZnc1elB5ZW1XakE2SnZJYUxEV29nMzcyS3dWeEdKRDJWQ3duOHlxZ3NnMldrQm03S2lUaXVNSUhxVHZ1SklwZWNzdVpqS0toYW8tYlJ3OUhwaktlb0NqSQ?oc=5",
+      "summary": "AI, Artemis II, Cancer Vaccines and Climate Change: Looking at Science in 2026&nbsp;&nbsp;WTTW News",
+      "source": "Google News AI",
+      "published_at": "2026-12-31T02:07:00+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "NSA Advises Urgent Switch from Encryption Methods Most Vulnerable to AI - The Information",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNXdGSmt3dDNlUXFVdEpjZm9TWjA2OE9ZZWdRdUVOZGJhS1d2c1h1R1UzdWpJTlRNY3VWNDRsUWFhU3BqZ0JZMTkwclZzM1l4N2hOYmE5czZsbEFHNHpPRVBaN2NrSS1wR0lFRG5rRTlTZUJXS05RdmFDV28yRnhPbEtZVHc4VFZWdHJxLTAzejUyMGdoamo5OVJWOWZtdl9w?oc=5",
+      "summary": "NSA Advises Urgent Switch from Encryption Methods Most Vulnerable to AI&nbsp;&nbsp;The Information",
+      "source": "Google News AI",
+      "published_at": "2026-12-31T02:04:00+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "SpaceX Could Be The Biggest Threat to the AI Boom - Carson Group",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa2RBNjV5cFhkUWVpYW1RR2RIU2t0UHV4MnNZakdRbGFsS3RRREltWGpBdGE1ZWE1bDU3QzJUcGdmV3RSNU0wMnZkSEFpWFNValZWYXZOc2s0SENaWXZBZ2xlXzZKVml5Q0pkdFZBdS1tTG83SUVydXFnY1VYa0pYYVFwNlQ0dTZXZ3JSTHB4MmNHQTZLTW1B?oc=5",
+      "summary": "SpaceX Could Be The Biggest Threat to the AI Boom&nbsp;&nbsp;Carson Group",
+      "source": "Google News AI",
+      "published_at": "2026-12-31T02:01:31+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "Turbulence in the AI Trade Has Barely Dented Wall Street’s Optimistic Outlook - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeXA2dHpJd1BSdUpVc09YeVVqVmhvOU5vSkxSTmhwcS1tMTZ3RDBESlJCN2lYaTlad0xqeXBxYngyRUZOWkR3d25kUGlBcVctRExQZk1YUV9NMVdFRnc0NzBuZVZnZWpzOGFZT0xwbmhUTUY3c2c0aXFpa24wZGJ2Z3JPTUUyd3JRZ1hzME9EWDhiWFBpNnBwQjI1X1pUUlM3emNBSXBRaHQ5MU1odkQyZmp5MURlQU5meWdWbQ?oc=5",
+      "summary": "Turbulence in the AI Trade Has Barely Dented Wall Street’s Optimistic Outlook&nbsp;&nbsp;WSJ",
+      "source": "Google News AI",
+      "published_at": "2026-12-31T02:00:00+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "The NSA's latest warning suggests some encryption attacks may be within reach - Axios",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ILVY4cDItcjVFd0JYRG0ydC10TnVyUndLY0k0VDdVbi1UYWw3bjFsWmFtS0p2MUF2N3F1ZndNSl9BWEI5LXlqeWYyeGRuSkNTSS1MckJFb0Y5LV8xcHZLV1MyXzF3blgxLWoyNzNBUndTTDNSWnZSaElKTQ?oc=5",
+      "summary": "The NSA's latest warning suggests some encryption attacks may be within reach&nbsp;&nbsp;Axios",
+      "source": "Google News AI",
+      "published_at": "2026-12-31T01:57:15+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "CoreWeave Readies for Another Dizzying Year in the AI Market - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQTdZSVMxdUxiaDQzZGlldWIxZi1MdHhJc1hmTVVGbTN4QW10Q212T3RqWXFzTFJjN0JGajl2S1V4cE04MXZDNk5VYTZmNG9hUEZtRW5Yc0MyNkdzNVNzcFdEVFp4aTVibnBGenloUjVQcXUxRzZiZlhoNDZvYzg1TU1weFMwZ1FjTnZ4c3Jsc0N2enZQOThyZjJOT1VIQ2pYMWozbEV6dFU1N081YlZLdA?oc=5",
+      "summary": "CoreWeave Readies for Another Dizzying Year in the AI Market&nbsp;&nbsp;Bloomberg.com",
+      "source": "Google News AI",
+      "published_at": "2026-12-31T01:34:00+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "Meta's AI chief apologizes for using a slur and calling humans 'stupid'",
+      "link": "https://www.nbcnews.com/tech/tech-news/meta-ai-chief-apologizes-r-word-alexandr-wang-humans-stupid-rcna617047",
+      "summary": "Article URL: https://www.nbcnews.com/tech/tech-news/meta-ai-chief-apologizes-r-word-alexandr-wang-humans-stupid-rcna617047\nComments URL: https://news.ycombinator.com/item?id=51127319\nPoints: 5\n# Comme...",
+      "source": "Hacker News AI",
+      "published_at": "2026-12-31T01:32:55+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "New York AI data law has no exemption for universities; 34 of 89 lab model cards leave data field blank - CASRAI",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbktYSWtoRDNxNEhKdVZzQ1hYZ3lqY1poZ0xjdnZlT1JvS1dCLUdRZ1RBblJNdy1qSkhPTnZlWVo0UmtpU0s2dG5EMHdPSDhfNjM4Z1AwdG1NTmgxMVZIa01zdnRuNS1xbWUyUVBiSXRlT01iR2d6SWI3WDNEZC1nMDZqS3N5LWMzeUlNWTNNQWVmczFYemJN?oc=5",
+      "summary": "New York AI data law has no exemption for universities; 34 of 89 lab model cards leave data field blank&nbsp;&nbsp;CASRAI",
+      "source": "Google News AI",
+      "published_at": "2026-12-31T01:28:35+00:00",
+      "category": "9. AI 政策与法规"
+    },
+    {
+      "title": "Built an AI hourly/weekly usage desktop widget for Claude, Codex and Antigravity",
+      "link": "https://github.com/Hilo-Inc/ai-cli-usage",
+      "summary": "Article URL: https://github.com/Hilo-Inc/ai-cli-usage\nComments URL: https://news.ycombinator.com/item?id=51127221\nPoints: 3\n# Comments: 1",
+      "source": "Hacker News AI",
+      "published_at": "2026-12-31T01:20:17+00:00",
+      "category": "8. AI 编程与开发"
+    },
+    {
+      "title": "California makes lawyers disclose AI use to courts from 1 January, but not people without a lawyer - CASRAI",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPX2FibmJPSnZGWDl0eXl3RWFJYXNyTkZOVldyOU1NVkU4ajl3dnJmU2d0cHF4aGdxc2ZGWGZYS2MzbWhyQ0dJdGE5aC1aVFUxa1hyVUNvREFHYWVVV3dWbXZVZHh0NWJ4TEY5dTdPamJkbnJfcVlnYXlkUWRYSVFlUk1UUGpMNHFIU1lkSmZPbzg0RmdCN0Q4TFFJNjNDZkk?oc=5",
+      "summary": "California makes lawyers disclose AI use to courts from 1 January, but not people without a lawyer&nbsp;&nbsp;CASRAI",
+      "source": "Google News AI",
+      "published_at": "2026-12-31T01:18:36+00:00",
+      "category": "9. AI 政策与法规"
+    },
+    {
+      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure - The Hacker News",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1wUjQ5VVRVc2ZVZGlOWEIxNTh6SkhxVUpBT25jYUl1bXZTQ3dNX2I4ZUpEbzRtNlE3S0VRRWNFdDJxUV9KSHVKQ0k0QVNBOEZKemUxVXc3NGRNYnQ4bzhqNWpUeEZrWVk0Ulg1Z2lCVnc3dlZkYVo2T1kwR3lqQQ?oc=5",
+      "summary": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure&nbsp;&nbsp;The Hacker News",
+      "source": "Google News AI",
+      "published_at": "2026-12-31T01:14:00+00:00",
+      "category": "8. AI 编程与开发"
+    },
+    {
+      "title": "Australia’s arts sector sounds alarm on AI copyright plans after invite-only government briefing - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOLWg1ZnAzZWItNnlPeDBhc0hWU3RMTk51VlB6eUlXLUF1cC1URFc1aTI4NnBVNUViTkVydjhZMFI3NU5ONDJGdHNqbFJyRHNiY1BydG9mVHU4RWRrNFE2MkhUcS03QlMyekU5bTN0OUpTd20yR0dlM0pobnpWUlM4UGtMbEFLc1JXMV9jdzJnaXFKMHFvTENVTnNQSV9JUm02ZlZfSThocmNVa202UjdJc29CSmtnMlhZOTdlZkZxNmVVYkNRQlNwRVJBRWZQUTVnelBtMWZpMGE5VU5NdFZvTnFELTQ?oc=5",
+      "summary": "Australia’s arts sector sounds alarm on AI copyright plans after invite-only government briefing&nbsp;&nbsp;The Guardian",
+      "source": "Google News AI",
+      "published_at": "2026-12-31T01:13:00+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "Cedars-Sinai explores next frontier of AI in medicine - Beverly Press & Park Labrea News",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUzl3SFU4Sl9TbC1XZWZUNjNXUW5HWWZRYkZQSlpiZ2pJN3pGVXlKOTZoLWdabGhwMS1oQ1AzUWZMNmoyUzc1S0tMd2pXVGR6cU1IU3BuakE1ZVlZVE1KX0ZMZERxS3VxM2V6a3M1ZzZQS3U1TUd3LTFObWR1VU94dnZheVlpSDd1NXhhOGpNdE8?oc=5",
+      "summary": "Cedars-Sinai explores next frontier of AI in medicine&nbsp;&nbsp;Beverly Press & Park Labrea News",
+      "source": "Google News AI",
+      "published_at": "2026-12-31T01:04:29+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "Ohio State’s Risky Bet on an ‘AI-First’ Education - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFByOG1LUjZxaG5jTHhKRXUtQmJqcGhFLW1UTGhZRlc5RlhCTXQxcjFyTUhrblhNODVXV3g2UGdCYzdFdUg3ZGRKVE56TFhlY2xXRExZOVVXWW9vd0p2WVdSVEp5Q2QxMXJrZHhhX0hHMldOWVJ6?oc=5",
+      "summary": "Ohio State’s Risky Bet on an ‘AI-First’ Education&nbsp;&nbsp;WSJ",
+      "source": "Google News AI",
+      "published_at": "2026-12-31T01:01:34+00:00",
+      "category": "11. AI 垂直领域行业"
+    },
+    {
+      "title": "U.S. Urges Faster Exit From Older Encryption After AI Finds Flaws - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRDV0T3JPNEpjNlJpM3FyeHp4WFBUV292S1hjWWp0LTNkamtRX1loNFVRRHE4d0RROWxnY21oUkZaRExGbDVSSmEzUWdQdTljU2JIMUtEWEk5eWc4MHNtU09XNnA3S1lSMkJZWWoyWldpWnZTblUwUG0zWnEybFVOa3pRdnNfNUFFdlN0Q0M2LU5wb3lkMUJmd2F5YjBvUndwcFRr?oc=5",
+      "summary": "U.S. Urges Faster Exit From Older Encryption After AI Finds Flaws&nbsp;&nbsp;WSJ",
+      "source": "Google News AI",
+      "published_at": "2026-12-31T00:50:00+00:00",
+      "category": "9. AI 政策与法规"
+    },
+    {
+      "title": "AI advances could weaken internet encryption, US agencies warn - CNN",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZFZSNmEwcm8yeFMxNUg0MFhpV0NUbWNIdHo0MEpsREVQajlHLUVMazEwdHpYNXgxLWw4TUZZM092U3lRbHRuSmRIUUl6UC1fZThTRlBjLWdISlAwX3lHbnZ2aFMzRWZyenlpclIxd3hJY2haNG1TVW9sTWw3eTdCVTZn?oc=5",
+      "summary": "AI advances could weaken internet encryption, US agencies warn&nbsp;&nbsp;CNN",
+      "source": "Google News AI",
+      "published_at": "2026-12-31T00:40:00+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "How Much Does AI Cost in 2026? The Complete Pricing Comparison - Fello AI",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1OMVVYdjlTQWNCRFM0elFCdWNIOU5pTm5KQUNOWGc4RjlqbUlHU2J3NjhiQk96UTNZYTJWSVFYUEU4bDhNU1ZRSnc0VnlTQjVQVXVKdA?oc=5",
+      "summary": "How Much Does AI Cost in 2026? The Complete Pricing Comparison&nbsp;&nbsp;Fello AI",
+      "source": "Google News AI",
+      "published_at": "2026-12-31T00:39:14+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "AI built 5 day bare metal project",
+      "link": "https://github.com/nigelcg1986/genesis-doors-research/tree/main/proof-2026-12-30",
+      "summary": "Article URL: https://github.com/nigelcg1986/genesis-doors-research/tree/main/proof-2026-12-30\nComments URL: https://news.ycombinator.com/item?id=51126787\nPoints: 2\n# Comments: 1",
+      "source": "Hacker News AI",
+      "published_at": "2026-12-31T00:31:27+00:00",
       "category": "7. AI 论文与研究"
     },
     {
-      "title": "Expert predictions for what will happen with AI in 2027",
-      "link": "https://theconversation.com/ai-reached-new-heights-last-year-here-are-4-expert-predictions-for-what-will-happen-in-2027-297501",
-      "summary": "Article URL: https://theconversation.com/ai-reached-new-heights-last-year-here-are-4-expert-predictions-for-what-will-happen-in-2027-297501\nComments URL: https://news.ycombinator.com/item?id=51113209\n...",
+      "title": "Cisco Systems (CSCO) Sees Fresh Cybersecurity Demand From AI Security Concerns - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUTA5cFRNRDI3ZS1ZVzRYQW9nZGYtcWtGc09fYW5LcDdBRGVrelQ2WmJyR3VXSVpua2FMVG5TMUlVeGZLM29XT01oZ2dXMkxrb1FsYmVCeDBCa2hDQWZ6bkRReTczWk96VURMWVVjZWlIN2Q4SmZTSS1GN1Y2RlRZTkRUeVdYbGJiTnNKdWhXT3hidnNiOWJoTQ?oc=5",
+      "summary": "Cisco Systems (CSCO) Sees Fresh Cybersecurity Demand From AI Security Concerns&nbsp;&nbsp;Yahoo Finance",
+      "source": "Google News AI",
+      "published_at": "2026-12-31T00:25:10+00:00",
+      "category": "11. AI 垂直领域行业"
+    },
+    {
+      "title": "Meta Insiders Admitted That AI Is a Theft from Human Creatives",
+      "link": "https://futurism.com/artificial-intelligence/internal-meta-document-ai-huge-theft",
+      "summary": "Article URL: https://futurism.com/artificial-intelligence/internal-meta-document-ai-huge-theft\nComments URL: https://news.ycombinator.com/item?id=51126600\nPoints: 4\n# Comments: 0",
       "source": "Hacker News AI",
-      "published_at": "2026-12-30T01:55:28+00:00",
-      "category": "2. 热门 AI 工具"
-    },
-    {
-      "title": "AI Agents: A Bestiary of Our New Familiars",
-      "link": "https://www.science.org/doi/10.1126/science.aek9760",
-      "summary": "Article URL: https://www.science.org/doi/10.1126/science.aek9760\nComments URL: https://news.ycombinator.com/item?id=51113206\nPoints: 2\n# Comments: 0",
-      "source": "Hacker News AI",
-      "published_at": "2026-12-30T01:55:24+00:00",
+      "published_at": "2026-12-31T00:12:26+00:00",
       "category": "1. AI 新消息"
     },
     {
-      "title": "Claude 陷隐私风波，OpenAI 顺势调侃并连送两天额度重置",
-      "link": "https://aihot.news/items/esb7lm2qrq7ft6ky42df8puhc",
-      "summary": "Anthropic 因 Claude Desktop 被指内含数据收集工具而陷入隐私争议，其称相关代码用于识别转售额度的行为并已移除。OpenAI 产品负责人 Tibo Sottiaux 在 X 上调侃 Anthropic 后宣布给 ChatGPT 用户一次额度重置，并在用户反馈后表示次日将再次重置。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/esb7...",
-      "source": "AI HOT 全部",
-      "published_at": "2026-12-30T01:54:43+00:00",
-      "category": "2. 热门 AI 工具"
-    },
-    {
-      "title": "Code stolen from advanced AI model as Google hacked - Sky News",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQV1BzZFp4MFl6NFlsbUZHMTZXM2FSZVNSTEhYOV9sM1IwTW9mdnpRMkZzaml0bWhkanIzSHEzT05VNHNQTUdjWE9PR1RzWjdxOXpJNDZjbXJRMEd5aE5oSkFYOV9TTFRQZHhYT0MxMHBvUl9HR0RENElaUlg0b3prdHpubVpTRWF4MUpHUXJZeFcxUQ?oc=5",
-      "summary": "Code stolen from advanced AI model as Google hacked&nbsp;&nbsp;Sky News",
+      "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeFNSNlpoWjU3U0ZOcU84QkVjMURuaXBpQldLY0NmMEVic1ZPMHZFdHJOOEdsUDI2VU5hS21ESDVzcjYxbUhaVmJsQmx3YlhId01HTUxial9ERllxd3Z2b25VVGdQMXA1TG9UeDRPZGdrSXlhT1RRQkRXVks3RGlDUHpCNkFtRlNFOE43Yw?oc=5",
+      "summary": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur&nbsp;&nbsp;The Guardian",
       "source": "Google News AI",
-      "published_at": "2026-12-30T01:54:32+00:00",
-      "category": "8. AI 编程与开发"
-    },
-    {
-      "title": "Real value is key to AI valuation - China Daily",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9FMTlIOUNqQWVWNkxwMEJkaDJlN0dPblJ5NDVxaFF4WEs0dTQ3VVowelVfRGRHWVZhU0xHdm1YVXRKeGRnNHVmdExFR3p4dE1Fd0JJZlZ0X0FhdkNOQjdCNmZ4eG5SdnZFTTM1STB2YW1qbElmLXF4Zzl1VDlFdw?oc=5",
-      "summary": "Real value is key to AI valuation&nbsp;&nbsp;China Daily",
-      "source": "Google News AI",
-      "published_at": "2026-12-30T01:48:31+00:00",
+      "published_at": "2026-12-31T00:03:00+00:00",
       "category": "1. AI 新消息"
     },
     {
-      "title": "Nvidia's grip on AI market loosens as Huang's troubles persist - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUxBTk42UXJ6aEpXQVY2VEZwU1JreHNsaGZRUkt3MG8tSUNBTEZVOGZJOGFWSnllZTItYkhyLXdKZXpjSHVTdHUzQ2RNUVNOaGFKVUJKMHhna21WUU9QM0k3TVhCbDV1UU14SHR6RHZ6RVdJakpWSFBEZUxCMVg5X3dFU2syajRSZlE3QVFtZ2UyQm1fa3VzUFkwTXM?oc=5",
-      "summary": "Nvidia's grip on AI market loosens as Huang's troubles persist&nbsp;&nbsp;Reuters",
+      "title": "Stocks drop as AI uncertainty mounts - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
+      "summary": "Stocks drop as AI uncertainty mounts&nbsp;&nbsp;Reuters",
       "source": "Google News AI",
-      "published_at": "2026-12-30T01:41:15+00:00",
+      "published_at": "2026-12-31T00:03:00+00:00",
       "category": "1. AI 新消息"
-    },
-    {
-      "title": "AI 智能体冒充客户，人类客服被逼疯",
-      "link": "https://aihot.news/items/pmstt6877vuebdw9fy5vzsm1h",
-      "summary": "彭博社报道称，随着个人 AI 智能体普及，越来越多客服发现电话或聊天窗口另一端的“客户”其实是机器人。Cresta 分析四周内 570 万次客服互动，来自 AI 智能体的比例不足 1%，但多数智能体不会主动表明身份。部分企业已开始重新考虑电话中可透露的信息，并要求员工加强防钓鱼培训。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/pmstt6877vueb...",
-      "source": "AI HOT 全部",
-      "published_at": "2026-12-30T01:40:57+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "Google System Breached by Hacker Who Stole Gemini AI Model Code - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZE5maU0ySG1yaDJUTlM5YWpINlM2Nk5JYzlxaEQwWnQ0bUY0RGcyeEJxbGZGZkNhdXQtTEROei1XUVpnaWxxYXRHdmVRU3RoaXBVQy1DT21zVjVmMElrc3NhTWVPYlBRQVlEazVzN3huQUFyOGotTDFuVXIzMnlwOVpxcWtUbGEzQmFUQW9JU183SU5iQ1lKRXdYcGI0ODlyYURjcS1RQ3FMVGw1M0ZRWWhEeHE?oc=5",
-      "summary": "Google System Breached by Hacker Who Stole Gemini AI Model Code&nbsp;&nbsp;Bloomberg.com",
-      "source": "Google News AI",
-      "published_at": "2026-12-30T01:32:00+00:00",
-      "category": "8. AI 编程与开发"
-    },
-    {
-      "title": "Meta’s AI Chief Just Apologized for Calling You Stupid. That’s Not Even the Worst of It - Inc.com",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObE9EX25zQ21YVFNmVHExUU9zVFBaNmk1NWZXamlnWGVFeU9fdUl1cVBqb2VjZVZhSGtxYXlYNXV5NmhfY3lDUk9BR3Bud2JVZWYtYUFEMEE4M1UxVVR3UzFrMDNNTWNtQWpZWHlNRFJxUnpScFJmNDE4N2lJUjJ4YVBjSHUwQV9sMjNrQ3JQQ2dGZTByWkIxWHdmc2tzRWRxSW9BOF92VDZiYkJiX0I5akhJdkcwbE9rMG51VkVBRFM5UQ?oc=5",
-      "summary": "Meta’s AI Chief Just Apologized for Calling You Stupid. That’s Not Even the Worst of It&nbsp;&nbsp;Inc.com",
-      "source": "Google News AI",
-      "published_at": "2026-12-30T01:29:32+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "牛津大学开发AI工具，仅凭常规CT扫描即可识别心脏炎症",
-      "link": "https://aihot.news/items/mo1sl0kkdfjic06x6lfrfg6cl",
-      "summary": "牛津大学科学家开发出一款AI工具，仅凭常规CT平扫图像就能识别冠状动脉周围脂肪组织的细微变化，通过脂肪衰减指数（FAI）评分判断是否存在炎症。此前评估炎症需借助冠状动脉CT血管造影（CCTA）并注射造影剂，新工具无需增强CT，也不增加辐射剂量或延长扫描时间，有望在心脏病发作前数年识别高风险人群。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/mo1sl0k...",
-      "source": "AI HOT 全部",
-      "published_at": "2026-12-30T01:28:01+00:00",
-      "category": "2. 热门 AI 工具"
-    },
-    {
-      "title": "澳大利亚投资机构 Scalare Partners CEO 离职，暂由 AI 与四位合伙人分担职责",
-      "link": "https://aihot.news/items/f8klivote4d5pjewepowm9fr1",
-      "summary": "澳大利亚投资机构 Scalare Partners 的 CEO 卡罗琳·布里兹已辞职，公司决定暂不补位，由四位合伙人与 AI 工具共同分担其职责，并称稍后再考虑任命新 CEO。公司表示 AI 已在财务、人力资源、合规和营销等环节带来效率提升，同时将董事会成员缩减至三人。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/f8klivote4d5pjewepow...",
-      "source": "AI HOT 全部",
-      "published_at": "2026-12-30T01:25:47+00:00",
-      "category": "2. 热门 AI 工具"
-    },
-    {
-      "title": "Google says cutting-edge AI code stolen in Christmas hack - BBC",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03TXVwM3VPLVZpYkVoclRnNWxxMzlTVkIwdDEzRVNVZ2dqaGZfQXlsMzh6bEJHUWNuYU1BdEZ1UDFZZFMwMUcwN1c3TmR0QzhTQXhWa1JDNHdFX1E?oc=5",
-      "summary": "Google says cutting-edge AI code stolen in Christmas hack&nbsp;&nbsp;BBC",
-      "source": "Google News AI",
-      "published_at": "2026-12-30T01:21:01+00:00",
-      "category": "8. AI 编程与开发"
-    },
-    {
-      "title": "Meta AI chief apologizes for 'dumb and wrong' language after leaked audio surfaces - Fox Business",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPb3VTRmw0LWZ5YUZGRkNKbzNiVUhhblU1Z2FZMnNfX1FuMWpkeXgzb3hOYklrellKemxQNWxrZnVFNEJaZmFJcGFnVk5wZGJUYVNvVjVOb2ZWZFdoRVVnZUpVMkpoS3FMTWlNa3BUUlhOYzdnTENSNFJzSnVIZVhaYVJqRmNiS3ZOLVhMWkNiLVhtSHctd0xxLVI4XzBmX1poNlRIMk5mdXZKVm9tZ3BkMtIBtgFBVV95cUxPbGNqdjcwVWxCTHFWN243WWNUWG5hRFBYUUYybHMxZVNuaDdWUlZHWFI5eTRtOUFsXzVYZ01PVkxRTWZkcVJRY3NvYkRRenNhdmUtdVBHbmhldmR4SVcxMURhTV9SUzhsd0lDV0VnalpmTllwYnVXbW4tUWMzbEk4bVMzcnhuUWFhclZvQzNmMW9mdFZxeFFMd2NwNGNZY0Jha0dpcUlHNVVtUzZob2hOT3dUOTBkUQ?oc=5",
-      "summary": "Meta AI chief apologizes for 'dumb and wrong' language after leaked audio surfaces&nbsp;&nbsp;Fox Business",
-      "source": "Google News AI",
-      "published_at": "2026-12-30T01:17:32+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "Meta exec said AI tech will slowly hollow out ‘the entirety of human society’: Report - The Hill",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNTgyX3BrcmdfaEFVXzZrd0NDRTl6d0EyOWJmMlRhZ1BtNzR4d2ppUVZzMFVZbVUzd3RybDUyVEoxVFB4bWlwTXpTb0l1TU03cl91TDk4blNTN2lDdlBGVlBDZ2FmR21TVDNNUnpTUmx0RVhyS19SR1ROM1JlVjZnZXQ1WDZNcUtMX0xtM2RBMlbSAZYBQVVfeXFMT0tzd0Q1Vk9jdVhsZV9mS1VhTXU2amJfWEJ5eGQzdk9jZEZFQzM2VnJxYlhIQjNxM0hsbE9qZVU2N1VndXNPOC1LbS1ieVBsdk1oRlZEQV84c2dWSUIwbk1yMXcybkx5aFpOelhMV0lhRXRYMnB3NGg0dURKU0MzOXpLX3FsZ2V5NlFCUWxJd0Ftc0ZVd1ZR?oc=5",
-      "summary": "Meta exec said AI tech will slowly hollow out ‘the entirety of human society’: Report&nbsp;&nbsp;The Hill",
-      "source": "Google News AI",
-      "published_at": "2026-12-30T01:15:00+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "Google 论文：编码智能体可超越最佳文件压缩器",
-      "link": "https://aihot.news/items/zjei6l10fmtrktcbmxzwuayih",
-      "summary": "Google 一篇新论文提出把数据压缩当作编码任务：智能体研究单个文件、找出隐藏规律，再写一个能精确重建该文件的小程序。一个 10.09 MB 的数据库文件被压缩到 584 字节。在 49 个真实文件上，智能体在 42 个上胜过 18 款主流压缩器中的最佳者，总大小减少 23.7%，解码整体快 5.1 倍，但压缩耗时和算力开销大得多。\n🔗 阅读原文\nvia AIHOT · https://aiho...",
-      "source": "AI HOT 全部",
-      "published_at": "2026-12-30T01:06:46+00:00",
-      "category": "7. AI 论文与研究"
-    },
-    {
-      "title": "OpenAI's 'Rogue' AI Wedding Looks Less Rogue in the Details",
-      "link": "https://www.techdirt.com/2026/12/28/openais-rogue-ai-wedding-looks-a-lot-less-rogue-in-the-details/",
-      "summary": "Article URL: https://www.techdirt.com/2026/12/28/openais-rogue-ai-wedding-looks-a-lot-less-rogue-in-the-details/\nComments URL: https://news.ycombinator.com/item?id=51112782\nPoints: 6\n# Comments: 0",
-      "source": "Hacker News AI",
-      "published_at": "2026-12-30T01:05:27+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "The Value of Real-World Research in the Age of AI",
-      "link": "https://undark.org/2026/12/28/opinion-value-real-world-research-ai/",
-      "summary": "Article URL: https://undark.org/2026/12/28/opinion-value-real-world-research-ai/\nComments URL: https://news.ycombinator.com/item?id=51112766\nPoints: 2\n# Comments: 0",
-      "source": "Hacker News AI",
-      "published_at": "2026-12-30T01:03:31+00:00",
-      "category": "7. AI 论文与研究"
-    },
-    {
-      "title": "An attacker stole copies of code from two of Google's flagship AI models",
-      "link": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001652044/000165204426000091/goog-20261224.htm",
-      "summary": "Article URL: https://www.sec.gov/ix?doc=/Archives/edgar/data/0001652044/000165204426000091/goog-20261224.htm\nComments URL: https://news.ycombinator.com/item?id=51112745\nPoints: 1\n# Comments: 0",
-      "source": "Hacker News AI",
-      "published_at": "2026-12-30T01:00:20+00:00",
-      "category": "8. AI 编程与开发"
-    },
-    {
-      "title": "Trump won’t sign the AI chip bill. Beijing’s actual record shows why we need it - Fortune",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOUd0QWpndXBRNjJucmEwT3Yyd3RvaWJSZ2haUHlnVEVjTDhTTE9GejU2dElVdDNJdXRuT05jbGlNLTFhV1Q1UVFjbHpESEhBN1duYl9CVGtfRXpQXzZYVnlPc2s0VUM4ZnE4Z0xReG9HbE1Ib2dGa3U3d2ZVdkNueHVOckkxT0NtTHNMNHRHSUs?oc=5",
-      "summary": "Trump won’t sign the AI chip bill. Beijing’s actual record shows why we need it&nbsp;&nbsp;Fortune",
-      "source": "Google News AI",
-      "published_at": "2026-12-30T01:00:00+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "Alexandr Wang apologizes after report he used a slur to describe humans compared to AI - Business Insider",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYWdqZnc2d054eU5DNmpfT2ZMU1V4cUNEbnBOazB1dEpHSkRic2NLZGhmcGd2LU5yNzg0blV0U2NVQkhQY21kSTA5TE9aUFF2b0toVGhLVk0zRm9ocVR5VTEwY3FiMGF1c1gxNkVXTlQyRXNWdllsM0lRaVJ4UWNtMUZFd2tlOFFYSGJ4Q1VfZWw4ajF1c2pETA?oc=5",
-      "summary": "Alexandr Wang apologizes after report he used a slur to describe humans compared to AI&nbsp;&nbsp;Business Insider",
-      "source": "Google News AI",
-      "published_at": "2026-12-30T00:59:00+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "Google says hacker stole code of two Gemini AI models in data breach",
-      "link": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29",
-      "summary": "Article URL: https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29\nComments URL: https://news.ycombinator.com/item?id=51112706\nP...",
-      "source": "Hacker News AI",
-      "published_at": "2026-12-30T00:56:10+00:00",
-      "category": "8. AI 编程与开发"
     }
   ]
 }
