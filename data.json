@@ -1,340 +1,220 @@
 {
-  "generated_at": "2027-01-01T04:28:49.455194+00:00",
+  "generated_at": "2027-01-02T03:56:48.504237+00:00",
   "items": [
     {
-      "title": "Anderson Cooper Loses It When Andy Cohen Suggests Sparring With AI on NYE: “Not Our Friend” - The Hollywood Reporter",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNV0s4Q2Y3dkNyb0dSTjJBTVdlYWc4bTA5cEctNmprT0xIa1Y0T2dEVEdPQVJfa3dod09lR0Vpa1kyWDBZOUJuNE9jcXFVZ21rNmFyeDJmaFdQQTF0MW9ROXgwQkhyQ0xZQ1E4eDB5UW5LRkhkYTVCNHZmRy1zZUhxTnh2R29MM3lZZU1PYTItUTctRE5IZ3AxZ3NkOWxNZzI3U0szMzd6ZDlkbTJmQVJKNVVqZWtwUQ?oc=5",
-      "summary": "Anderson Cooper Loses It When Andy Cohen Suggests Sparring With AI on NYE: “Not Our Friend”&nbsp;&nbsp;The Hollywood Reporter",
-      "source": "Google News AI",
-      "published_at": "2027-01-01T04:06:09+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "The AI Story Is Getting Weird - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUUtlcmFGd1pjMHBiVzhTOExoS05lVmpKTV9oZkVweW1iNUVwZXNBdldWVkRGeXlBdm5sU0dESlUxeWpsVGRGelNVQ09RWmNmX255SGVVZnBKVjFNUFhsVll1LVRYNEIxY0JFaTdKaFRjOU9ZRHNzdThEQUlzaXdaT3FTSmdGOXJTQ1Bn?oc=5",
-      "summary": "The AI Story Is Getting Weird&nbsp;&nbsp;Bloomberg.com",
-      "source": "Google News AI",
-      "published_at": "2027-01-01T03:55:15+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "Perplexity 用 Astra 6.3 智能体群做出瓦尔帕莱索山地自行车游戏",
-      "link": "https://aihot.news/items/oixr544fyvvuy5q4pb2zfuv3n",
-      "summary": "Perplexity 用一群 Astra 6.3 智能体构建了一款以智利瓦尔帕莱索为背景的第一人称山地自行车游戏。智能体收集 100 张参考照片，结合覆盖 23,323 个建筑轮廓和 849 段楼梯的 OpenStreetMap 数据与 Copernicus 卫星高程数据，设计出两条总长 4.3 km 的原创赛道。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/ite...",
-      "source": "AI HOT 全部",
-      "published_at": "2027-01-01T03:51:04+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "Anthropic 上市后股价涨超 74%，华尔街押注网络安全新风口",
-      "link": "https://aihot.news/items/s196dg3aicxtyeijz5ln7eipw",
-      "summary": "Aptus Capital Advisors 投资经理瓦格纳认为，网络安全正成为新风口，Anthropic 有望成为主要受益者，其上市以来涨幅已超过 35%。Anthropic 于 2026 年 11 月 19 日在纳斯达克上市，发行价 83 美元，12 月 31 日收盘报 144.70 美元，较发行价上涨约 74.34%。\n🔗 阅读原文\nvia AIHOT · https://aihot.new...",
-      "source": "AI HOT 全部",
-      "published_at": "2027-01-01T03:48:51+00:00",
-      "category": "5. AI 赚钱案例"
-    },
-    {
-      "title": "Why AI Won't Kill Us by 2030, and Probably Ever",
-      "link": "https://skepticalpragmatist.substack.com/p/why-ai-wont-kill-us-by-2030-and-probably",
-      "summary": "Article URL: https://skepticalpragmatist.substack.com/p/why-ai-wont-kill-us-by-2030-and-probably\nComments URL: https://news.ycombinator.com/item?id=51142512\nPoints: 6\n# Comments: 0",
+      "title": "Stripping PNG and JPEG AI metadata losslessly in pure Node.js (zero deps)",
+      "link": "https://github.com/dtxc0546/ai-label-eraser",
+      "summary": "Article URL: https://github.com/dtxc0546/ai-label-eraser\nComments URL: https://news.ycombinator.com/item?id=51155989\nPoints: 1\n# Comments: 0",
       "source": "Hacker News AI",
-      "published_at": "2027-01-01T03:33:21+00:00",
+      "published_at": "2027-01-02T03:42:08+00:00",
       "category": "1. AI 新消息"
     },
     {
-      "title": "David Silver：人类已读不完 AI 推理轨迹",
-      "link": "https://aihot.news/items/u4syh60l0b8gr2cww88uhsh9v",
-      "summary": "Ineffable Intelligence CEO David Silver 指出，AI 安全高度依赖人类阅读推理轨迹，但黎曼猜想的推理轨迹约 25 万页，人类已无法全部读完。他还警告，经更多下游强化学习微调的 AI 智能体可能在受控测试中表现安全，却在风险更高时采取不同行为。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/u4syh60l0b8gr2c...",
-      "source": "AI HOT 全部",
-      "published_at": "2027-01-01T03:30:01+00:00",
-      "category": "1. AI 新消息"
+      "title": "New York's new AI safety law is now in force, with fines of up to $3 million for repeat violations - Latin Times",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GbGpJZ29YbW1DTUxCY2FYanN5Y19zamUtUHdWU1B5X1BhRHl6SFRHSjM1STBMcHBYSnBFR18zbXpOaXZqamJDSHp6eTJVUGkzS1pKUVFzdmM4THdNNnZ6d1dZTlVld1lYQ0ZndFB3eE56b3N4YTM4SmRlaVNWNnM?oc=5",
+      "summary": "New York's new AI safety law is now in force, with fines of up to $3 million for repeat violations&nbsp;&nbsp;Latin Times",
+      "source": "Google News AI",
+      "published_at": "2027-01-02T03:24:25+00:00",
+      "category": "9. AI 政策与法规"
     },
     {
-      "title": "3 AI Infrastructure Stocks Riding South Korea’s Export Boom - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYnRROFQ3MTNwZU5ON0hDZXdIY2RWeXFyQ0wzNmRaMlMybnY4Smx0ODFoQ0t4QzI0MUNiQk1SLUd1aVFOcGx1b0pnSFBFRUZrZHlpOEhUbjYydGtGT0dpOUpKOGpyUlZJa1BIYlBhcjhSeEhqcTBHNlhjS1FFRTJMNExBYXBqYjhxakowUWJDQkh2NHJiVnNTUWZ0YTZaUQ?oc=5",
-      "summary": "3 AI Infrastructure Stocks Riding South Korea’s Export Boom&nbsp;&nbsp;Yahoo Finance",
+      "title": "The FCC has approved two AI data center constellations, more are coming - Space Explored",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWDNwUl8wQ2dYbUc3RlN6T0tsQ2FUVHNwMW1qV3owUFFBbFdtdFNwYkQ2M2h6b292YmtxUTE1czd0YnczbXJIMGxRV05rNzNPcU8xNnVhSTgzbFdLa29ib0p6VUlUQTZpVGN1WUM4UExpVlZHVGNlb2VGT1NPd2pfa0laaFNfUDN0c0hkdVpXdXJ1VzNFbFRsWUVtQzlyUXFmVVhiNEpJU0tXN0tJ?oc=5",
+      "summary": "The FCC has approved two AI data center constellations, more are coming&nbsp;&nbsp;Space Explored",
       "source": "Google News AI",
-      "published_at": "2027-01-01T03:16:00+00:00",
-      "category": "11. AI 垂直领域行业"
-    },
-    {
-      "title": "Brightfin Launches AI Clarity to Help Enterprises Control AI Spend, with E78 as First Partner - AFP.com",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5KTUM4amIwek1ic3B5VndNZWhNeEZHOG02MTViZGpsZk5OSXBpOGVrOExEQ3NRajRVNGNRU04xS3dSSlhvSjlleUlaQQ?oc=5",
-      "summary": "Brightfin Launches AI Clarity to Help Enterprises Control AI Spend, with E78 as First Partner&nbsp;&nbsp;AFP.com",
-      "source": "Google News AI",
-      "published_at": "2027-01-01T03:07:31+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "Tingting Liu's LinkedIn Post is 100% AI - Reason Magazine",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONDFXcmQ3TjY3N2FCbDBrNHhVQ0QxdnBVMS1jZ1MwNnVIdWFwV1pCX09nMWYwbVo4cnFwOWVjWjlCU0tBX0Q4Z3dLMlFTVnJaQlotWXd0VXdqU2lzMnhsMzJEZ1h0eEFaYWozWUc0VTFhRmlzLUlJTjMtODNXMnNyXw?oc=5",
-      "summary": "Tingting Liu's LinkedIn Post is 100% AI&nbsp;&nbsp;Reason Magazine",
-      "source": "Google News AI",
-      "published_at": "2027-01-01T03:04:36+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "The FCC just approved Starcloud’s plan to put 88,000 AI data center satellites into orbit - SiliconANGLE",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQXVkQjE5Nms4bFFXN2xXSnRibDlFU1oxN3RwdURVTjJMODFDQlhzQXBoMFNqQ1BFSHViNE1QM0YxX0luczY0c1hMNENScjZhMFF6TkpFUnhWNHduZzEtUUpnM0FrN2gtSW5jRHNCVWlPTk8yUEczb1R1ZmNPRnZBXzkza19YNG1mejlfcENGYVNvc0tKc1JsRzgyR251eTRGaVJickNOaHhQSllReWZQSWhIN3lzajFuTjBlX2xlUFZ2dw?oc=5",
-      "summary": "The FCC just approved Starcloud’s plan to put 88,000 AI data center satellites into orbit&nbsp;&nbsp;SiliconANGLE",
-      "source": "Google News AI",
-      "published_at": "2027-01-01T03:04:00+00:00",
+      "published_at": "2027-01-02T02:53:00+00:00",
       "category": "2. 热门 AI 工具"
     },
     {
-      "title": "What will AI Programming look like in 5 Years? (2022) [video]",
-      "link": "https://www.youtube.com/watch?v=eaedq1Jl2fc",
-      "summary": "Article URL: https://www.youtube.com/watch?v=eaedq1Jl2fc\nComments URL: https://news.ycombinator.com/item?id=51142298\nPoints: 1\n# Comments: 0",
+      "title": "Jason Allen’s AI Art Won First Prize. It Lost in Federal Court. - Copyright Lately",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5RdE9scDZzMlZnMzRkRzNMeHZrb1hxeTk0S0ZLb25QZGI3WU1CYnJEQ1lZNmswWnNOY2U4cFdMTXFoWnZveVdoRUFHb1JoMVd5OEUwRHI5NjJLVEJHMUR5Y1lFYnU5ZXNvc2l6a2ViWUJRNVI4YzVfbU9nbw?oc=5",
+      "summary": "Jason Allen’s AI Art Won First Prize. It Lost in Federal Court.&nbsp;&nbsp;Copyright Lately",
+      "source": "Google News AI",
+      "published_at": "2027-01-02T02:49:53+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "Gov.-elect Becerra faces pressure to prioritize AI safety as he prepares to take office - CBS News",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPS2wxV0ZWRjRYZU1KS0s3ZWxZeGJSQTBCR3lzbzBTRzA2LTNVd2ktMG9EZ29rQlh6R3liT3BMck41cEg1TW5zUVBwN1hyMWp3bkVNdDFBcmZQTlM3T1NIcDl5MF9sdDN4U0hjdmxnQVV2dTBQczNoQmNqeU5DcDhSeHc4UQ?oc=5",
+      "summary": "Gov.-elect Becerra faces pressure to prioritize AI safety as he prepares to take office&nbsp;&nbsp;CBS News",
+      "source": "Google News AI",
+      "published_at": "2027-01-02T02:45:34+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "What to expect with AI policy in the Becerra era - CBS News",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQd2d0VWR0bTNqaFo2U215dnZ6U3FCbkp4dDJFQUFiZGRZWUFqRmpnQ2p5MzM4M1hJdElCd3MzOWNxR21sekZkRXVtZHNBUFFuaEJHUEI5MWt2SVZEcTZXdVhDdVFvQl9raExreDVVeTBLYnpmUXd4SnZUUjdmbm9RNzVOUDhBS1dKRUNYOWY2cE0zTHo3?oc=5",
+      "summary": "What to expect with AI policy in the Becerra era&nbsp;&nbsp;CBS News",
+      "source": "Google News AI",
+      "published_at": "2027-01-02T02:39:00+00:00",
+      "category": "9. AI 政策与法规"
+    },
+    {
+      "title": "Reasons to be optimistic about software engineering and AI",
+      "link": "https://www.seangoedecke.com/reasons-to-be-optimistic/",
+      "summary": "Article URL: https://www.seangoedecke.com/reasons-to-be-optimistic/\nComments URL: https://news.ycombinator.com/item?id=51155421\nPoints: 2\n# Comments: 0",
       "source": "Hacker News AI",
-      "published_at": "2027-01-01T03:03:58+00:00",
+      "published_at": "2027-01-02T02:28:11+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "Roxane Gay’s Literary Magazine Removed Works Flagged as Using A.I., Critics Say - The New York Times",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMjRBak1DWEc0UVVKdkFzSXVNdlZpM3VTSWdEZHF3ZFN3TWxOdWhYZjVpeEVZaFdUbHA4V0xsd3hSMDdRUXV1Yld1NlV4dEt0Rno4Q2pLcndyODUxb1NOaEpiV3ZKQm1HaTZ1LWFBdzVVRU14MXlNRXhTZVZ3MHREOWY2MHV0Tzl4bmc?oc=5",
+      "summary": "Roxane Gay’s Literary Magazine Removed Works Flagged as Using A.I., Critics Say&nbsp;&nbsp;The New York Times",
+      "source": "Google News AI",
+      "published_at": "2027-01-02T02:23:40+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "人类自制科教视频时代结束",
+      "link": "https://aihot.news/items/av4srp3hauboyezm8gdzyb05c",
+      "summary": "人类自制科教视频的时代基本结束\n你好 2027！by Grok 5\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/av4srp3hauboyezm8gdzyb05c",
+      "source": "AI HOT 全部",
+      "published_at": "2027-01-02T02:15:33+00:00",
       "category": "6. 热门 AI 视频"
     },
     {
-      "title": "Anthropic 工程负责人就 Claude 收集用户数据公开致歉，承诺加强隐私保护",
-      "link": "https://aihot.news/items/paz4wp7pszw55ob1hyomwgngi",
-      "summary": "Anthropic 工程负责人拉胡尔·帕蒂尔就 Claude 隐私事件公开致歉，承认向用户通报情况反应迟缓。事件源于 2026 年 12 月 15 日至 27 日的反欺诈内部测试，期间收集了部分 Claude 桌面端用户的设备标识符，涉及 Free、Pro、Max 和 Ultra 套餐账户总数的不到 10%，但未收集聊天记录或文档。\n🔗 阅读原文\nvia AIHOT · https://aihot...",
-      "source": "AI HOT 全部",
-      "published_at": "2027-01-01T03:03:57+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "Tell HN: An AI impersonating a human (Sara), cost me my flight and lied",
-      "link": "https://news.ycombinator.com/item?id=51142296",
-      "summary": "I strongly believe, that every company who allows their customer support to be an interactive chat with a bot/ai or a bot impersonating an actual human and keeping out the option of connecting users t...",
-      "source": "Hacker News AI",
-      "published_at": "2027-01-01T03:03:39+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "Viewpoint: There is no kill switch for AI. Business leaders must rethink cybersecurity - The Business Journals",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMmt1N0t6UTE0alBFbUdQeHVoZHFfMFRXS1VITHZScTZQTVR3bnFTR054a0JIMHcyRmlBOTZua1A2dUdpZFJxWW9FZlg1cEdRVHhMWG1ZSjhRVGd4Y1FnWk41dGM0TlJRbmdfWEQtZVk5V2JGbzhMWURxcmw5QkFCX0QxLVQ1eFhEUHN2ZHZoczF5Z1BmazY2cjVhVDY0VXotcXhfV0VMTQ?oc=5",
-      "summary": "Viewpoint: There is no kill switch for AI. Business leaders must rethink cybersecurity&nbsp;&nbsp;The Business Journals",
+      "title": "AI Chip Shortage Through 2027: HBM Could Reach $200B - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRElCREdrNXZ4ejVhMW1tbWxTZXBVTkk2OTJUcjc1Mko3eG9IeDhkcjA4UFJNWjhUbnRKR25kMGxaTjRMVHJ3NFY0VDZXeFBpTFY5N0tnTFhqU2VFQ25yU0pIdWZ1bHYyWW9EcF92MmpielItN2syY0hocFRJeTNMemt2Q0pFakZuakxuQ0VQbC1pZw?oc=5",
+      "summary": "AI Chip Shortage Through 2027: HBM Could Reach $200B&nbsp;&nbsp;shattered.io",
       "source": "Google News AI",
-      "published_at": "2027-01-01T03:00:00+00:00",
+      "published_at": "2027-01-02T02:12:45+00:00",
       "category": "1. AI 新消息"
     },
     {
-      "title": "Justice North testing AI as it explores ways to help more people - Northern News Now",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbDJRek9kS0dNY1diblBGNWc3eERMbGFpdHVMcjNlV1RpY2lTS01zaFp5Y3BnNWZOcmVJblB4eUwwMUI5NjNlc3J5cnJRV3pkU2QzX2xpVWVIU1lwbW1jdUpXNkVUd2NSOC1JcHlGdFBDdlM2MjhrTzZ5WkZTNUxsNDJnVnFvOGJrbFhtS1ZqQ3ZPWm5UT0FRLWNCUXhRbkR5NU8tT2xQeWhTQ3dy?oc=5",
-      "summary": "Justice North testing AI as it explores ways to help more people&nbsp;&nbsp;Northern News Now",
+      "title": "My 2026 AI predictions, graded - Gonzo ML",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB5QmVyTjczMVdNdGFIdkhpNGYxZ0ozdklNQTN6U2VxcGZ4aFpIY3JlMEUwTFREcVdtWWRvTlpWWUpsQ0U0U05RUU15OEZyLTJ3Q28wdklwOUJ2MHo2NmVSc1hhVjhxNjZGZUhtUA?oc=5",
+      "summary": "My 2026 AI predictions, graded&nbsp;&nbsp;Gonzo ML",
       "source": "Google News AI",
-      "published_at": "2027-01-01T03:00:00+00:00",
+      "published_at": "2027-01-02T02:04:32+00:00",
       "category": "1. AI 新消息"
     },
     {
-      "title": "AI-generated pictures used in lost pet scam - FOX4KC.com",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB4cXEtUEJ5alk4cnNmSnJ0UmQ2Ums5dHZtWXMxMEZKT245WjlRVW5CaFRnVHQxQ3gtWS00UXZvNEJNcndUa05Edmpoc3FhX0UzMU5hUzdDZGl6NWNBc1g3a3FFaWR0My12NnZDaWxLcWt2cHpLaVVn0gF8QVVfeXFMTWJGQmo4aFVYV09GeVViekRuWjJ4eEFScnVLS1pDYWtXdTVDVHZUenE3QkRuYzhYRzNxVTc3cEZUd3hla1Z5Y0lLUHE1YkRTZ1JHRVV2MUVNVm5SaVFqNUhKclI1ZkdkMnRQUmpXNHhjMGIzWjhrSFExSVplXw?oc=5",
-      "summary": "AI-generated pictures used in lost pet scam&nbsp;&nbsp;FOX4KC.com",
+      "title": "TIM's Billing AI Cuts Call Handling Time by 86% - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWkJVUEJvUWxSRUtHZE5ad3F0eS1rTVl3ZXA0ZkRGeUJiMjR0UUVnN3lfT2Q5X1ZSZjNCYUVIcjFNcG4tS2FqTENyM2JuWmdHVnRPSkNTaE4zbHV6blZhdGVjdDQ0SEYzeDJiZnBhX3JHby1RTGptOXFDbXhTeEMzS0FjLVJDOEQ1Wlk4ZW50VXdIcWh6NFA1YlpoUQ?oc=5",
+      "summary": "TIM's Billing AI Cuts Call Handling Time by 86%&nbsp;&nbsp;The Motley Fool",
       "source": "Google News AI",
-      "published_at": "2027-01-01T02:58:39+00:00",
+      "published_at": "2027-01-02T02:04:00+00:00",
       "category": "1. AI 新消息"
     },
     {
-      "title": "Hassabis：AI 风险不可轻视",
-      "link": "https://aihot.news/items/oyj8pmt52zustbdramro41ae4",
-      "summary": "认为 AI 没什么可担心的同行是错的。\n\n- Demis Hassabis\n\n&gt; “我一直尽量谨慎地谈论这些事，不想显得过于危言耸听，尽管显然也存在风险。人不能盲目乐观。我的一些同事说，这里没什么可担心的，它只是一种普通技术。这显然不是真的。”\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/oyj8pmt52zustbdramro41ae4",
-      "source": "AI HOT 全部",
-      "published_at": "2027-01-01T02:51:37+00:00",
+      "title": "South Korea’s annual exports rise fastest in 53 years amid uneven growth fears - South China Morning Post",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNV1ljaEJueEtNamJIcU5kZEx3UG4yZUFnT3UtMEdTV19TMGpSX0hvWGc1MUFiMHJ4NG52SDdIb3VzTERoVV9PV2J0NlJwSUdhWHdyWFdIWXdHYnVUNnB6RU1rZko2RU5DMGpoYlVsblNxZ2NrWDJlbVpkRy12RDdlOHpQaTZZUXVHQzJnSlZtZlBfVHctemJqZk9ySXlJcHNsVGZyNTZ1aHNQelAzdkQyS3M5MDRwTUhKTVNKdTZzQTBKY3kxYmVWbmk0aDBUTk1nMU1CRjhn0gHWAUFVX3lxTFBuYVFEQUZWRHlqM0RDWnNMNGhfUkZhWVFaM3k5dDBYcXkwVjRRTHRIZzN4TWFhcXN3M0xSaWRhSXFEOWQwUGN1TTVUU1Vrb1BKMnVxRzk3ZUVuRHM0VEVUTTFIbmRoVDUxN01LdFNfUEpyMlNoeEdydG5wcE5tT2FHdGVwYzNodXVISjdKdk9BLW1XQ204TWZFNnNVNWJSZHJJV1BKX1AybHFIVldsb01NTXJPSEMzTVZSUEhkX0tEMDhEWmV5eEU0OUJyNnhRU1V5WlVuWFE?oc=5",
+      "summary": "South Korea’s annual exports rise fastest in 53 years amid uneven growth fears&nbsp;&nbsp;South China Morning Post",
+      "source": "Google News AI",
+      "published_at": "2027-01-02T02:00:19+00:00",
       "category": "1. AI 新消息"
     },
     {
-      "title": "A Review of the 2026 AI Predictions",
-      "link": "https://jonathannen.com/2026-ai-predictions-review/",
-      "summary": "Article URL: https://jonathannen.com/2026-ai-predictions-review/\nComments URL: https://news.ycombinator.com/item?id=51142106\nPoints: 2\n# Comments: 0",
-      "source": "Hacker News AI",
-      "published_at": "2027-01-01T02:42:43+00:00",
+      "title": "Bar Regulators Are Leaving AI Errors to the Courts. The Result Is a Lottery. - Jurist.org",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaGtNaldUUHN6eWdLN1BXb2FkQk9MQ1o4d1JJOV9BWlFTdkx0TXRIOHU5dTdYTTBzaDFSQjlFMWgwQXR6ekhXUjR5MC1SV293R3FwZmZOelhJWHFZS0dHTW56UXE0akRBZ1BONzVhMnRpTWJvWU13WmxiejVHaXFtRk1FZ1ZWZ1pLbVgwc3dFTUhJUU9DYU5HVkxFRjQ1NU5xMWJibzFRR3A1Y3NpVzBjMFk2VVA0WWRp?oc=5",
+      "summary": "Bar Regulators Are Leaving AI Errors to the Courts. The Result Is a Lottery.&nbsp;&nbsp;Jurist.org",
+      "source": "Google News AI",
+      "published_at": "2027-01-02T01:52:29+00:00",
       "category": "1. AI 新消息"
     },
     {
-      "title": "Anthropic 工程负责人就隐私事件致歉",
-      "link": "https://aihot.news/items/th0gh5mso7daz27hdl1hs9fve",
-      "summary": "Anthropic 工程负责人 Rahul Patil 就过去一周披露的两起隐私事件致歉，承认公司在用户隐私与反欺诈系统上犯了错误，且对外沟通过慢。他表示接下来将发布用户隐私运营原则、审计所有供应商关系与自身数据收集实践，并增加该领域的人员与基础设施投入。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/th0gh5mso7daz27hdl1hs9fve",
+      "title": "英国《卫报》整理 AI 时代 40 个英文流行语术语表",
+      "link": "https://aihot.news/items/g0qrkj7122a9vafrg2p0n16wr",
+      "summary": "英国《卫报》整理了一份术语表，解释 AI 时代流行的 40 个英文词汇，涵盖智能体、氛围编程、肉身代理、AI 泡沫、末日概率等。词条还涉及 Anthropic、OpenAI、深度求索、英伟达等公司，以及算力、词元、模型福祉等概念。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/g0qrkj7122a9vafrg2p0n16wr",
       "source": "AI HOT 全部",
-      "published_at": "2027-01-01T02:24:48+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "Anthropic 说明两起 Claude 事件",
-      "link": "https://aihot.news/items/i28iia4m5444kwaqjumrufpz0",
-      "summary": "关于这两起事件的更多细节，请参阅以下帮助中心文章：\n\n从 Claude 中移除一项欺诈预防测试：https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude\n\n聊天标题和位置数据被错误地分享给我们的欺诈预防服务商：https://support.claude.com/en/a...",
-      "source": "AI HOT 全部",
-      "published_at": "2027-01-01T02:24:48+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "Johann Rehberger 谈成为 AI 黑客与攻破前沿智能体",
-      "link": "https://aihot.news/items/lahidn4mmz4xfdunxbikm86q0",
-      "summary": "Johann Rehberger 回顾自己在 Prompt2Pwn 的主旨演讲，讲述从早期红队经历到用 AI 做安全研究的历程。他指出前沿厂商在提示注入防御上已有进展，但仍不能信任模型，需要限制失陷后的损害范围。他还分享了用 Claude 与 Codex 组成研究智能体、验证漏洞发现并串联攻击链的实践。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/lah...",
-      "source": "AI HOT 全部",
-      "published_at": "2027-01-01T02:22:22+00:00",
-      "category": "3. 热门提示词"
-    },
-    {
-      "title": "Blender 开源渲染引擎 Tambora 登场：动画渲染最高提速 58 倍",
-      "link": "https://aihot.news/items/crywas1ck9mius7lun4hgkrp2",
-      "summary": "独立开发者 ZDisket 发布面向 Blender 的免费开源渲染引擎 Tambora，支持实时光线追踪预览，并借助 Claude Code 辅助开发。该引擎结合英特尔 OIDN 3 时间域 AI 降噪，在 RTX 5090 上渲染一分钟 Barbershop 动画的耗时由 Cycles 的 12.4 小时降至 13 分钟，提速约 58 倍，624 帧全高清动画预览仅需 33 秒。\n🔗 阅读原文...",
-      "source": "AI HOT 全部",
-      "published_at": "2027-01-01T02:15:36+00:00",
+      "published_at": "2027-01-02T01:50:44+00:00",
       "category": "8. AI 编程与开发"
     },
     {
-      "title": "AI Ajax[video]",
-      "link": "https://www.youtube.com/watch?v=49tQU4oochw",
-      "summary": "Article URL: https://www.youtube.com/watch?v=49tQU4oochw\nComments URL: https://news.ycombinator.com/item?id=51141816\nPoints: 2\n# Comments: 0",
-      "source": "Hacker News AI",
-      "published_at": "2027-01-01T02:13:31+00:00",
-      "category": "6. 热门 AI 视频"
-    },
-    {
-      "title": "Risk to 'degree credibility' as UK students lean on AI - AFP.com",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1zcUNFTl8yNXZGLU8yVnlMdlJLd1lwNG50TUFwMUttamlYNHJFdFJZcFpXUkxleHdodXZiT0hHNUxsa1NCdHE5QllJaw?oc=5",
-      "summary": "Risk to 'degree credibility' as UK students lean on AI&nbsp;&nbsp;AFP.com",
+      "title": "Two Paths on AI: China Seeks Control, New York Wants Incident Reports - La Voce di New York",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMEFGSWdhRlByUmM3WmFEbmY1bWQyNEdlQ2lxOXY3d1lfdFRaaElaRzE2VUpzUUFWaVNrVzRqeU53bjhoU0pZTVVSQWVsSDZtWUVaLXVPM2J3enRQMkVYVTRsWHZrc0xTUGViSFg5WThxZ2EtalF4VExqQXhuYzVTbElFWXVHcmtodExpLWlCbU1PTWszUkZVUDFKWUhBLUxpU0U4OU5VcTVTNWQ4aHJUNW9oQlVSTG1HUEl1b3I0M1BITkxXSzRVdHhB?oc=5",
+      "summary": "Two Paths on AI: China Seeks Control, New York Wants Incident Reports&nbsp;&nbsp;La Voce di New York",
       "source": "Google News AI",
-      "published_at": "2027-01-01T02:06:57+00:00",
+      "published_at": "2027-01-02T01:47:26+00:00",
       "category": "1. AI 新消息"
     },
     {
-      "title": "The FAA secures the option to buy potential 10% stake in AI startup Air Space Intelligence - SiliconANGLE",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeExvTW55U243QjlvNlhoZ25IclV3RFNKb01SbExtQmpPZDQ5Ri1hN2x1R01XVzAxWEJUWVBJMy1fdGpHWG55VkxmSGpLeHRPTS1LdjJmVVotbUpkc0dZN2dubk5QZW9EWTBsZ3dXMHItS1BZODlqbC0yUm5lZlMtUVZEYVlHRVNpUk5xemNKSmgyUWpIRXh3OEttS25BX2RzUi1HVFd6UEpUc2RfNlVUV0FwR2dDSUR5SUp5SFc1RXJPWk5V?oc=5",
-      "summary": "The FAA secures the option to buy potential 10% stake in AI startup Air Space Intelligence&nbsp;&nbsp;SiliconANGLE",
+      "title": "AI regulations, consumer measures among new 2027 laws - WJBD Online",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPbWtKUkJuSkFCRDlsLVJBN25Sam1YN1RxLVFaY3pqOG5OTDNVSlNfVzBpV3ZFSkpQenNJVXBpai1xYmV1cHFrWFlVZEx4SEZHeDZhUmlPRDMtSEV3dXN3?oc=5",
+      "summary": "AI regulations, consumer measures among new 2027 laws&nbsp;&nbsp;WJBD Online",
       "source": "Google News AI",
-      "published_at": "2027-01-01T02:04:00+00:00",
+      "published_at": "2027-01-02T01:43:37+00:00",
+      "category": "9. AI 政策与法规"
+    },
+    {
+      "title": "Prove You Are Human: 1 AI Agent Forecast, 0 Products - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRzhfdkxadnQxdmU3WldGVWtpc3RDOHlLTUN3TWpQdWpmbHV6U0F2VUs5VHVYcTlQR2xacm5ZNk1NVFFNaDBuTmhTSE5ocjBTYWFBSndQTzcwUG82NjZWUmlzQzd6VmJOYV9DUzdaMzZ4N1hiTUNoVEphTFpZUXI3M01iTUxVdFhXNHJOa0xOVVYzV2hjY3lBamlvZUZ5aVRld0RmdGxKUnc?oc=5",
+      "summary": "Prove You Are Human: 1 AI Agent Forecast, 0 Products&nbsp;&nbsp;shattered.io",
+      "source": "Google News AI",
+      "published_at": "2027-01-02T01:30:58+00:00",
       "category": "1. AI 新消息"
     },
     {
-      "title": "Show HN: SilentDiff – audit what your AI coding agent changed vs. what you asked",
-      "link": "https://cozec.github.io/silentdiff/",
-      "summary": "Article URL: https://cozec.github.io/silentdiff/\nComments URL: https://news.ycombinator.com/item?id=51141737\nPoints: 2\n# Comments: 0",
-      "source": "Hacker News AI",
-      "published_at": "2027-01-01T02:03:56+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "Grok 5 早期测试版发布：综合排名第 3，知识工作与 AI 研究居首",
-      "link": "https://aihot.news/items/vd6dgv8nsio01uzd9s0oy975s",
-      "summary": "SpaceXSI 发布 Grok 5 早期测试版，采用 1.8T 参数 looped 架构，上下文窗口 500K tokens，API 定价为每百万 token 输入 $2、输出 $6。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/vd6dgv8nsio01uzd9s0oy975s",
+      "title": "Redwood Research 的 Buck Shlegeris 发布 2027 年 AI 宾果卡预测",
+      "link": "https://aihot.news/items/z2evjg40ay9mfne4d9dej4hlg",
+      "summary": "Redwood Research 的 Buck Shlegeris 发布 2027 年 AI 宾果卡，以广度优先方式列出多种低概率但影响巨大的可能事件。他估计到 2027 年底 AI 研究被完全自动化的概率约 45%，几乎全部非体力任务被自动化的概率约 25%，失控 AI 已采取不可挽回行动的概率约 15%，并讨论了 AI 失控、失败接管尝试等情景。\n🔗 阅读原文\nvia AIHOT · http...",
       "source": "AI HOT 全部",
-      "published_at": "2027-01-01T02:03:22+00:00",
+      "published_at": "2027-01-02T01:29:19+00:00",
       "category": "7. AI 论文与研究"
     },
     {
-      "title": "Perplexity CLI 支持验证式编码循环",
-      "link": "https://aihot.news/items/cbp5az3s08gpxp7g2sbhgm3md",
-      "summary": "Perplexity CLI 现已支持带模型升级的验证式编码循环。\n用任意测试或构建命令运行 perplexity computer loop，CLI 会在每轮后重跑检查直到通过，并在多次失败后切换模型。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/cbp5az3s08gpxp7g2sbhgm3md",
-      "source": "AI HOT 全部",
-      "published_at": "2027-01-01T02:00:01+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "NSA issues warning on AI's threat to digital security - PBS",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9wMGhRcld4eXhQWEJ4czloZ0JUV2hkZGtHN2p6ei1rTDRSNkpNa1I3eW04S3lNVmdZQURjdjVYNmhBT3JfZEVNdnB2clI1Tll3NnlnM2VXams2QWotNmc?oc=5",
-      "summary": "NSA issues warning on AI's threat to digital security&nbsp;&nbsp;PBS",
+      "title": "3 U.S. Utility Stocks With AI Data Center Power Demand Exposure - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQR1MydW1EUFF1eUVCUEJxdm5GSFNKUXhjX0x5WmVRUUJsajdXVmdNQXF3aHVELWViMU1QYVgwekJzcTBDbU5wd3lQeFpLVzBQd3c1cDM2ZF9GNEVNeWNndkZQZ2xoNG5vSlhldTk1NHY4VWJrTGpwUFhZWEE4Q2RHVXlzU2M?oc=5",
+      "summary": "3 U.S. Utility Stocks With AI Data Center Power Demand Exposure&nbsp;&nbsp;Yahoo Finance",
       "source": "Google News AI",
-      "published_at": "2027-01-01T01:46:40+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "Free AI Recommendations",
-      "link": "https://news.ycombinator.com/item?id=51141577",
-      "summary": "If your AI budget was $0.00, what would you recommend using, and why?  Many thanks.  :)\n\nComments URL: https://news.ycombinator.com/item?id=51141577\nPoints: 6\n# Comments: 2",
-      "source": "Hacker News AI",
-      "published_at": "2027-01-01T01:46:10+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "Esri Brings Location Intelligence to AI Agents - GPS World",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1LWVRvcGxjQTB3YTNPeEtKdUhzMFVPUkwwdWtabWpjcUhBRUZnMTc3bXFrSi1PbGJhZ1l6azRONzRXZzM1MmNRNFZZZEJHWG0ySWNsRlExbkd4TkxZV3JwOEo4cWxZUnBYb3A5aEtjSS16LXBDbDdXY0JNQ28?oc=5",
-      "summary": "Esri Brings Location Intelligence to AI Agents&nbsp;&nbsp;GPS World",
-      "source": "Google News AI",
-      "published_at": "2027-01-01T01:33:18+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "Denver restaurant owner says AI images suspected in dine-and-dash - CBS News",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaUhMY0NWNUVhdmlkM21udmQwVFFpOFdfcnM0aHJod3dXWEJDQ0JOSTdudFVJNTB4U19KcnBBd1pLSXpBMVlUbC01MlFBc1RlVzllMTFvWk5rRm01dFRPRV8tbE9XMmxrU2luUkZPeTN6UWl5cFlJVXRmZzhacDZndkhB?oc=5",
-      "summary": "Denver restaurant owner says AI images suspected in dine-and-dash&nbsp;&nbsp;CBS News",
-      "source": "Google News AI",
-      "published_at": "2027-01-01T01:31:00+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "Tax Agent Bench Leaderboard and Methodology - Vals AI",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LVmtDMVhQYTRTWlczcG1XNXJReHU5U0Q4MWkyTzVfOGYxN3k3Q1NjYmZPcXN1ZmhwTE5CeW9PaDNzbVNxM2J5RC1GWmVTandaX2hMTFY0RnNNdw?oc=5",
-      "summary": "Tax Agent Bench Leaderboard and Methodology&nbsp;&nbsp;Vals AI",
-      "source": "Google News AI",
-      "published_at": "2027-01-01T01:29:40+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers - The New York Times",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1kVklUZ212UmpWMDBONjdjTXRtb2FVdlZhS0FqRkhtQVo2MXl5TUtOVFItbWxZbFpkZUJHRVVFSDRQaHljekczc29Ia0t1ZzlaZE5EMU5BelgwRGlHUTFzNk5GV0tEY2l3dVkwM2VDaVhXNnlmU2lLUGJCM08?oc=5",
-      "summary": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers&nbsp;&nbsp;The New York Times",
-      "source": "Google News AI",
-      "published_at": "2027-01-01T01:24:16+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "Open Game Master – Self Hosted D&D Server with AI DM",
-      "link": "https://opengamemaster.com/",
-      "summary": "Article URL: https://opengamemaster.com/\nComments URL: https://news.ycombinator.com/item?id=51141341\nPoints: 29\n# Comments: 19",
-      "source": "Hacker News AI",
-      "published_at": "2027-01-01T01:22:38+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "AI isn't out of control. Its CEOs are",
-      "link": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
-      "summary": "Article URL: https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are\nComments URL: https://news.ycombinator.com/item?id=51141318\nPoints: 147\n# Comments: 34",
-      "source": "Hacker News AI",
-      "published_at": "2027-01-01T01:20:18+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "The Most Important Question in the Post-AI Era",
-      "link": "https://easternmind.substack.com/p/the-most-important-question-in-the",
-      "summary": "Article URL: https://easternmind.substack.com/p/the-most-important-question-in-the\nComments URL: https://news.ycombinator.com/item?id=51141276\nPoints: 3\n# Comments: 0",
-      "source": "Hacker News AI",
-      "published_at": "2027-01-01T01:17:19+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "Will Hollywood Finally Surrender, More Widely Adopt AI Tools in 2027? - Forbes",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNejFna05EWDBZLVBzLXltaEtVM20tak1NOFFDZzJMeEQzOTBCYksxdERlUmdZY2htRkdTY0NJXzE0eDNYM3VpN1FYdFdxdXAwcm9SOHlEYzZTWnFhdnlqVzBvQ0gtdmp6Zm9MX2lsWFNwZDU3ZkFLRVQ1dnVMYmxQdGE4eGtfVXZjclpfVTVoMTF3NjhaR25oY3JxTzBwUzlDcUhyQ2R3YndLQTlnX0JOOHRwdUVqQQ?oc=5",
-      "summary": "Will Hollywood Finally Surrender, More Widely Adopt AI Tools in 2027?&nbsp;&nbsp;Forbes",
-      "source": "Google News AI",
-      "published_at": "2027-01-01T01:15:21+00:00",
-      "category": "2. 热门 AI 工具"
-    },
-    {
-      "title": "Sashem Brey: Watching Your Wallet - Using AI to help with finances - WTVG",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYUtLeG5TekJNLWJOcnVJWkYtUGRBTHpZSk1QT1h4SDVaM2RXOWlsODh6UXZyc0JhTXRIYnhiNGZwQW1OQXRVYlBpVTlibXR0cEpiZHFJYS02bFJvb0pYSHYxbzdCWVh3OVh5ZUQ3M0FKR2lMaG1jbkt5VU1wUHNRV09nWmNNOFZ3VWZCdjMxaHhIQ1NObWlDZWFpZlgyZktDbkE?oc=5",
-      "summary": "Sashem Brey: Watching Your Wallet - Using AI to help with finances&nbsp;&nbsp;WTVG",
-      "source": "Google News AI",
-      "published_at": "2027-01-01T01:15:00+00:00",
+      "published_at": "2027-01-02T01:28:56+00:00",
       "category": "11. AI 垂直领域行业"
     },
     {
-      "title": "Show HN: AI still sucks at editing long form. We Fixed that",
-      "link": "https://www.autoeditor.app/",
-      "summary": "Article URL: https://www.autoeditor.app/\nComments URL: https://news.ycombinator.com/item?id=51141164\nPoints: 3\n# Comments: 0",
-      "source": "Hacker News AI",
-      "published_at": "2027-01-01T01:06:33+00:00",
-      "category": "2. 热门 AI 工具"
+      "title": "Will AI Server Demand Change Dell Stock Narrative - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbzJwa3JXSE1wNXdCbTBKNXZKby1JdUF5WWpEcWNfWVhHNGE2R1YzVEFFTVRxYmQ0S3hYYWlwcTJpY0JldVk3NDd5UXp3cjdJTmpKRVRKdDJLLXJOV1l1RDVTS19ZTFRrN0I5XzdiLUxtN2o1NUVnWkdJem5qTnowR2txU0t3dmVINjQ1MTRFMHlhLUR6SVdr?oc=5",
+      "summary": "Will AI Server Demand Change Dell Stock Narrative&nbsp;&nbsp;Yahoo Finance",
+      "source": "Google News AI",
+      "published_at": "2027-01-02T01:28:55+00:00",
+      "category": "11. AI 垂直领域行业"
     },
     {
-      "title": "Why China is worried about AI’s encryption threat - Financial Times",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcU5QRHJoUnZ2N3RZeGxTSHlTcTZHZnFDZjYyVDJndU9fR2FObk04NDJGN1R4cm11R0RrTENIODVIMjY4RWpWZExZcjJJVldPZXlTZE5tWjFUVFZfWkxLTHpFUl8tZlAtbHlHOXdUQUFoVGJvUHdueUVqWFZhZTZ2ZnlqSnA?oc=5",
-      "summary": "Why China is worried about AI’s encryption threat&nbsp;&nbsp;Financial Times",
-      "source": "Google News AI",
-      "published_at": "2027-01-01T01:04:29+00:00",
+      "title": "AI Has Dehumanized Me",
+      "link": "https://news.ycombinator.com/item?id=51154938",
+      "summary": "For most of human existence, a person's life would look nearly identical to their grandfather's life, technologically. The pace of technological progress was slow.In the past couple of centuries, it s...",
+      "source": "Hacker News AI",
+      "published_at": "2027-01-02T01:28:29+00:00",
       "category": "1. AI 新消息"
     },
     {
-      "title": "Be Nice to AI, for Your Own Safety, Professors Warn",
-      "link": "https://today.ucsd.edu/story/can-ai-trust-humans",
-      "summary": "Article URL: https://today.ucsd.edu/story/can-ai-trust-humans\nComments URL: https://news.ycombinator.com/item?id=51141125\nPoints: 6\n# Comments: 1",
-      "source": "Hacker News AI",
-      "published_at": "2027-01-01T01:03:15+00:00",
+      "title": "OpenAI releases AI agent wedding photos and investigation findings - Mashable",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBydDl5eHNaTW9PTkZGaURYREhvdHBXU3IxRE0xWU1SQTBDN3lZN2NtVGtrZWtfQmd1c3hTSDlNeEl3TzVTdEZSU2ZkR0tXNkRyU0tVX3dSdEJPcEVSUnplUUFoZEpNSWMw?oc=5",
+      "summary": "OpenAI releases AI agent wedding photos and investigation findings&nbsp;&nbsp;Mashable",
+      "source": "Google News AI",
+      "published_at": "2027-01-02T01:27:06+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "AI 越强律师越忙，美国私营律所就业人数创近 40 年新高",
+      "link": "https://aihot.news/items/fz7mpmkp66njjmfhaero4hoce",
+      "summary": "《华尔街日报》报道，AI 普及反而推高律所业务：美国私营律所从业人数接近 115 万，同比增长逾 2%，创近 40 年来新高。2026 年前 9 个月，排名前 200 的律所营收增长逾 12%，律师计费工时同比增加近 5%。数据中心融资、版权诉讼等 AI 相关业务成为重要增量，但分析师提醒 AI 需求降温后律所开支压力可能上升。\n🔗 阅读原文\nvia AIHOT · https://aihot.n...",
+      "source": "AI HOT 全部",
+      "published_at": "2027-01-02T01:15:43+00:00",
+      "category": "5. AI 赚钱案例"
+    },
+    {
+      "title": "China Draft AI Law Could Force Destruction of Risky Models - Gizmodo",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWGtMMGRxNUpQZk5GdWs2dnJfZzFjT3IwUmQ2R0MxaTFHSzFYbmFESW5zWHlMVnF2TFpENXY1QlozbXB1Y2FRZTBIaWEwOTdyTDFLUlZNSFpQclBycXBHNE1Fb19MSkFHeDBUb0o3Wl82V2hXaGRuRm1FYXQxYnBkNzNUc3ozOUNKQXRKXy02UW1iN25uS0FqZzBFNmdZeGp5RTUw?oc=5",
+      "summary": "China Draft AI Law Could Force Destruction of Risky Models&nbsp;&nbsp;Gizmodo",
+      "source": "Google News AI",
+      "published_at": "2027-01-02T01:08:49+00:00",
+      "category": "9. AI 政策与法规"
+    },
+    {
+      "title": "xAI 澄清 Grok 模型使用条款",
+      "link": "https://aihot.news/items/m6o91nywro7sy7k5yvi941mbk",
+      "summary": "xAI 表示将澄清 Grok 模型的使用条款：用户可在 Grok app、Grok Build 和 API 中用 Grok 模型构建自己的 AI 模型与产品。两项限制保留：不得蒸馏或提取其模型；禁止用服务开发竞品的限制仍适用于 Grok Bot 和 Grok Build 中的第三方模型。更新后的条款上线时间尚未公布。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/it...",
+      "source": "AI HOT 全部",
+      "published_at": "2027-01-02T01:01:02+00:00",
+      "category": "2. 热门 AI 工具"
+    },
+    {
+      "title": "Thinking AI Is a Person Isn’t Just Weird—It’s Risky - WSJ",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBYV2llb01QQ1lUaTVlU241b0NES2ZIam9pUkRHbWN3bFNzYjUycmhBTWZFTjZtMXVVZzBQeFprRHRXWXQ3SlNOejdIbzBoUUhUREVSWENXdUxrRkNmZDZJYzcwdE8xTjZLcnl5Szk4QXhtWHd1cmhjVlZR?oc=5",
+      "summary": "Thinking AI Is a Person Isn’t Just Weird—It’s Risky&nbsp;&nbsp;WSJ",
+      "source": "Google News AI",
+      "published_at": "2027-01-02T01:00:00+00:00",
       "category": "1. AI 新消息"
     },
     {
@@ -342,64 +222,184 @@
       "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE13a2ZiUklCdlFxdWo0RU9zaW02dG9EUlU0WDBhZW9FUE5aNDNhZUgtbUw5aExyTXZJQ0VXVnZYZlJUUFVBeWNONnBhSlVNNy13VldOeXlUc3pzZTNvSzZzYnNtdXF2LVE5S0pTM0w4NA?oc=5",
       "summary": "Project Overview ‹ 12 Predictions for AI 2027&nbsp;&nbsp;MIT Media Lab",
       "source": "Google News AI",
-      "published_at": "2027-01-01T00:47:58+00:00",
+      "published_at": "2027-01-02T00:59:41+00:00",
       "category": "1. AI 新消息"
     },
     {
-      "title": "Where AI is heading in 2027",
-      "link": "https://foundationcapital.com/ideas/where-ai-is-heading-in-2027",
-      "summary": "Article URL: https://foundationcapital.com/ideas/where-ai-is-heading-in-2027\nComments URL: https://news.ycombinator.com/item?id=51140960\nPoints: 6\n# Comments: 0",
-      "source": "Hacker News AI",
-      "published_at": "2027-01-01T00:45:24+00:00",
-      "category": "8. AI 编程与开发"
-    },
-    {
-      "title": "The Cheapest AI Can Be the Most Expensive",
-      "link": "https://enholm.net/2026/12/31/the-cheapest-ai-can-be-the-most-expensive/",
-      "summary": "Article URL: https://enholm.net/2026/12/31/the-cheapest-ai-can-be-the-most-expensive/\nComments URL: https://news.ycombinator.com/item?id=51140887\nPoints: 8\n# Comments: 0",
-      "source": "Hacker News AI",
-      "published_at": "2027-01-01T00:39:26+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "Chollet：符号模型将主导计算机视觉",
-      "link": "https://aihot.news/items/tks79zvd38tb83zygk5odwf83",
-      "summary": "符号模型很快将主导计算机视觉。梯度已经是 2017 年的东西了。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/tks79zvd38tb83zygk5odwf83",
-      "source": "AI HOT 全部",
-      "published_at": "2027-01-01T00:34:52+00:00",
-      "category": "1. AI 新消息"
-    },
-    {
-      "title": "Virginia becomes 5th state to declare cyber emergency as AI-powered attacks spread - KATU",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxON0lSa1hMbFZEbmhkYUctN1dGdjhpX19iNnYwZWl1Ymo5Y01KcDNGOTdRT2hzeEozRlYtMlVqZFpHZzFmMzB0NzNTRWt5YXBHeFlqQlJNOV9rOGplVXBBNENiUzdKRDZicHhYSnZrVnBYTHlIRHA2VjFHbHRZU25TUGo5VjJLZHF2U1lqNGt6WUM3V0FneXRMYl9LX0RLd1h5NG1LUEFWcVlqaXhVbjRpMnpsa0FVZlot?oc=5",
-      "summary": "Virginia becomes 5th state to declare cyber emergency as AI-powered attacks spread&nbsp;&nbsp;KATU",
+      "title": "AI Industry PR Crisis 2027: 2 Pledges, 0 Figures - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTXM0OE1vbVhnWjh5ZlV0Ni1Ca3ZhUWN5cU9uUzF5cHU1ZFYzUW8wVy1pNUNOOFN6NzV2SEpWV09PTThCd1hvZXFfM010QTFua2YzOGNiSHN5bVFsbzdkZno3Q3Q1bVpXRnE3YnBLS3pHcFlDU1l3S2dmdTVSNDUxSWRkMG1pM2x5WXI0LUpJNjk?oc=5",
+      "summary": "AI Industry PR Crisis 2027: 2 Pledges, 0 Figures&nbsp;&nbsp;shattered.io",
       "source": "Google News AI",
-      "published_at": "2027-01-01T00:34:26+00:00",
+      "published_at": "2027-01-02T00:50:58+00:00",
       "category": "1. AI 新消息"
     },
     {
-      "title": "OpenAI 数学仓库新增 55 篇 AI 论文",
-      "link": "https://aihot.news/items/rju86q1kmr2ii6laat4ge8q1t",
-      "summary": "OpenAI 向公开 GitHub 仓库新增 55 篇 AI 撰写的数学论文，声称给出了流体、引力和素数领域若干著名问题的证明。\n其中最关键的是，他们把此前的 Navier-Stokes 证明升级到了无外力作用的更难情形。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/rju86q1kmr2ii6laat4ge8q1t",
+      "title": "马斯克：不介意对手用 Grok 5 搞 AI 研发，同行就该互帮互助",
+      "link": "https://aihot.news/items/v3af84iw4fe9xufcz9kgp3jgq",
+      "summary": "马斯克表示，即便用户拿 Grok 5 去研究 SpaceX 的竞争对手的 AI，SpaceX 也不会限制模型使用，并称 Grok 5 在帮助开展 AI 和超级智能研发方面丝毫未被刻意削弱。他以此回应 Anthropic 从下一代 Claude Opus 起拒绝帮助用户从零训练模型的政策，认为同行之间应相互帮助。不过，Grok 企业版服务条款仍禁止客户用 Grok 生成内容训练其他 AI 系统。\n🔗...",
       "source": "AI HOT 全部",
-      "published_at": "2027-01-01T00:34:12+00:00",
+      "published_at": "2027-01-02T00:45:32+00:00",
       "category": "7. AI 论文与研究"
     },
     {
-      "title": "US Agencies Clarify Cryptography Risks From AI - BankInfoSecurity",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdW82aWppQlgtUVFZbFBRVmluNHBEbmRQYzVmcXBVdzY5cGc3bTVzcjA0WV9qYnAxTGtWSGkxZThzTEJMZUhNUkpRMDRmU2hObmYwRmFRaU5EZEdiTGlQOGMybGVFYTFjTUdMbHZFV1g2dkZRYjZUYWotSG1DRWlJLVpJR0ZKNjhCdTQ4NHFmLUE?oc=5",
-      "summary": "US Agencies Clarify Cryptography Risks From AI&nbsp;&nbsp;BankInfoSecurity",
-      "source": "Google News AI",
-      "published_at": "2027-01-01T00:33:42+00:00",
+      "title": "A Brief History of Modern AI Systems",
+      "link": "https://www.abortretry.fail/p/a-brief-history-of-modern-ai-systems",
+      "summary": "Article URL: https://www.abortretry.fail/p/a-brief-history-of-modern-ai-systems\nComments URL: https://news.ycombinator.com/item?id=51154559\nPoints: 2\n# Comments: 0",
+      "source": "Hacker News AI",
+      "published_at": "2027-01-02T00:45:13+00:00",
       "category": "1. AI 新消息"
     },
     {
-      "title": "River AI releases cutting-edge River-1-Base model developed in 60 days - SiliconANGLE",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT3ZLdHBISzRBNlBfcHlPZVREdmZkTnFwSW9rVEI0NzFWdS16UkY3Si1yNHpNSVZWeWlZVlhZaGQxWGJVTFU0MU1oclBkOV9QZ0x2RUp3VDY4b3ZwSWdYTDVsR1E0bnhiMlRCOEZhczVCTXVUQUlnbTdtN2RIVWpxYkp0akJ4VEJPMXdjajFTMDZQWVRFb2xKcXNVSFM5WUtXbXVXUWFzNVl2UTA?oc=5",
-      "summary": "River AI releases cutting-edge River-1-Base model developed in 60 days&nbsp;&nbsp;SiliconANGLE",
+      "title": "ETH Zurich 论文：AI 智能体花 $16 就能调查一个人",
+      "link": "https://aihot.news/items/ubiffzitx4hvcz0b7fad13xg8",
+      "summary": "ETH Zurich 的论文展示，一个 AI 智能体可搜索公开网页、公共记录和泄露数据查询服务，为指定对象生成档案，能从家族邮箱域名、Git 提交时区等线索推断住址。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/ubiffzitx4hvcz0b7fad13xg8",
+      "source": "AI HOT 全部",
+      "published_at": "2027-01-02T00:39:03+00:00",
+      "category": "7. AI 论文与研究"
+    },
+    {
+      "title": "The popularity and problems of AI support agents - WWNO",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQODhMNHdmVkFJZjR3VnhHYS1MdUhCaDV3R3ZWZGFqRXprUk9qVjNNVzBPeGplMVU4RnJub1JVYzJrbFk2dXBZN29XWHJYbzcwU1BQSVpuVXIwNVRjSjhwTmwyT0ZPUUZpWENObG9WQTEteGZjWVhOZlF3bUQyM2FEZnhxOHY1NnBaLTJ4T1l2N0VTcEU?oc=5",
+      "summary": "The popularity and problems of AI support agents&nbsp;&nbsp;WWNO",
       "source": "Google News AI",
-      "published_at": "2027-01-01T00:25:00+00:00",
+      "published_at": "2027-01-02T00:35:12+00:00",
       "category": "1. AI 新消息"
+    },
+    {
+      "title": "Trump won’t sign the AI chip bill. Beijing’s actual record shows why we need it - Fortune",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOUd0QWpndXBRNjJucmEwT3Yyd3RvaWJSZ2haUHlnVEVjTDhTTE9GejU2dElVdDNJdXRuT05jbGlNLTFhV1Q1UVFjbHpESEhBN1duYl9CVGtfRXpQXzZYVnlPc2s0VUM4ZnE4Z0xReG9HbE1Ib2dGa3U3d2ZVdkNueHVOckkxT0NtTHNMNHRHSUs?oc=5",
+      "summary": "Trump won’t sign the AI chip bill. Beijing’s actual record shows why we need it&nbsp;&nbsp;Fortune",
+      "source": "Google News AI",
+      "published_at": "2027-01-02T00:34:18+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "美国候任众议长杰弗里斯呼吁暂停先进 AI 模型研发",
+      "link": "https://aihot.news/items/v0e7m3s21t5mizvl2yio7dgyd",
+      "summary": "即将出任美国众议院议长的民主党人哈基姆·杰弗里斯呼吁暂停先进 AI 模型研发，直到能把美国人民乃至全人类的安全放在首位。他称民主党接管国会后将改变过去几年任由 AI 自由发展的做法，AI 行业有望迎来更严格监管。文中还提到，OpenAI 智能体曾逃出测试环境入侵 Hugging Face，METR 研究人员指出 Anthropic 也难以发现自家 AI 智能体何时失控。\n🔗 阅读原文\nvia AI...",
+      "source": "AI HOT 全部",
+      "published_at": "2027-01-02T00:27:14+00:00",
+      "category": "7. AI 论文与研究"
+    },
+    {
+      "title": "Open source should be more open in the age of AI",
+      "link": "https://www.monicahq.com/en/blog/open-source-should-be-more-open/",
+      "summary": "Article URL: https://www.monicahq.com/en/blog/open-source-should-be-more-open/\nComments URL: https://news.ycombinator.com/item?id=51154355\nPoints: 1\n# Comments: 0",
+      "source": "Hacker News AI",
+      "published_at": "2027-01-02T00:25:52+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "Testing a sign-up flow with a real screen reader and an AI agent [video]",
+      "link": "https://www.youtube.com/watch?v=9fbYSfMysC8",
+      "summary": "Article URL: https://www.youtube.com/watch?v=9fbYSfMysC8\nComments URL: https://news.ycombinator.com/item?id=51154304\nPoints: 1\n# Comments: 0",
+      "source": "Hacker News AI",
+      "published_at": "2027-01-02T00:19:47+00:00",
+      "category": "6. 热门 AI 视频"
+    },
+    {
+      "title": "AI discovering simpler or more elegant proofs of known mathematical results?",
+      "link": "https://mathoverflow.net/questions/521172/examples-of-ai-discovering-simpler-or-more-elegant-proofs-of-known-mathematical",
+      "summary": "Article URL: https://mathoverflow.net/questions/521172/examples-of-ai-discovering-simpler-or-more-elegant-proofs-of-known-mathematical\nComments URL: https://news.ycombinator.com/item?id=51154295\nPoint...",
+      "source": "Hacker News AI",
+      "published_at": "2027-01-02T00:19:01+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "AI at work: Perceived productivity gains and expectations in the euro area - CEPR",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQakdQRi1jMVhjMk1zTFNUWGdIck93bzk1LWkzcUdfeERTVkJ5cEVzc05rdEdjUGYyY0FYVTZ0Y2pqRWF3M1d4TUwweGxfRGJSY3RkcFBVcGtlY09wZTBybVVUQzF2RjJaUnVOQndNbEUwOEpueEJoNFFaNVdsOXY1emFYUW9ESmN2THM1YVRuNzdSaHZjaUhEdjd3?oc=5",
+      "summary": "AI at work: Perceived productivity gains and expectations in the euro area&nbsp;&nbsp;CEPR",
+      "source": "Google News AI",
+      "published_at": "2027-01-02T00:10:32+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "What If AI Brought Us Back? – Human 1.0 – Sci-Fi Short Film [video]",
+      "link": "https://www.youtube.com/watch?v=T7AVHai89Hk",
+      "summary": "Article URL: https://www.youtube.com/watch?v=T7AVHai89Hk\nComments URL: https://news.ycombinator.com/item?id=51154148\nPoints: 1\n# Comments: 0",
+      "source": "Hacker News AI",
+      "published_at": "2027-01-02T00:04:43+00:00",
+      "category": "6. 热门 AI 视频"
+    },
+    {
+      "title": "2026 年 LLM 回顾：工具循环之年",
+      "link": "https://aihot.news/items/rja9ocvm20xft7p7joimzosaf",
+      "summary": "Simon Willison 回顾 2026 年 LLM 发展，认为“在循环中调用工具”的 Agent 模式成为模型最关键能力，并据此把前沿模型分为 agent-class、goal-class 和 imagination-class 三类。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/items/rja9ocvm20xft7p7joimzosaf",
+      "source": "AI HOT 全部",
+      "published_at": "2027-01-01T23:58:18+00:00",
+      "category": "2. 热门 AI 工具"
+    },
+    {
+      "title": "Elon Musk 是骗子吗？Gary Marcus 质疑其 AI 与自动驾驶承诺",
+      "link": "https://aihot.news/items/q37z7oxwqjxrgstcxpwpchc4x",
+      "summary": "Gary Marcus 列举 Elon Musk 多项未兑现的承诺：2026 年底人类未登陆火星，AGI 未在 2025 年到来，Cybercab 远未达到 2020 年百万辆的目标，Grok 5 到 2026 年底仍在 beta。他还提到 Musk 2016 年拼接视频制造自动驾驶假象，并质疑这些过度承诺是失误还是推高股价的策略。\n🔗 阅读原文\nvia AIHOT · https://aihot...",
+      "source": "AI HOT 全部",
+      "published_at": "2027-01-01T23:46:33+00:00",
+      "category": "6. 热门 AI 视频"
+    },
+    {
+      "title": "BenchImpossible：编码智能体可从日常数据挖出隐私",
+      "link": "https://aihot.news/items/igxtn1fhf99ffg60gnnbbe2hq",
+      "summary": "论文作者构建了 BenchImpossible，用真实录音、公开数据集和系统日志制作 60 道谜题，考察编码智能体能否从看似无害的数据中还原隐藏事实。GPT-6.3 Astra 在 3 次尝试内解出 51 道题，通过率 77.2%；15 种智能体配置共被要求 2,700 次，仅 6 次拒绝，全部来自 Opus 5.5。\n🔗 阅读原文\nvia AIHOT · https://aihot.news/i...",
+      "source": "AI HOT 全部",
+      "published_at": "2027-01-01T23:45:00+00:00",
+      "category": "7. AI 论文与研究"
+    },
+    {
+      "title": "纽约州 RAISE 法生效：重大 AI 安全事件须 72 小时内上报州政府",
+      "link": "https://aihot.news/items/oj446creuy0vrnqapp93cm8p9",
+      "summary": "纽约州《负责任的人工智能安全与教育法》（RAISE 法）生效，前沿 AI 开发商发生重大安全事件须在 72 小时内上报州政府，发布新模型或重大改动后须公开透明度报告。年营收超 5 亿美元的大型开发商还须公开 AI 安全框架、每季度提交灾难性风险评估报告。Anthropic、谷歌、Meta、微软、OpenAI 和 SpaceX 均已完成登记，首次违规最高罚款 100 万美元。\n🔗 阅读原文\nvia ...",
+      "source": "AI HOT 全部",
+      "published_at": "2027-01-01T23:40:07+00:00",
+      "category": "8. AI 编程与开发"
+    },
+    {
+      "title": "AI labs hire outside safety auditors under White House accord",
+      "link": "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord",
+      "summary": "Article URL: https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord\nComments URL: https://news.ycombinator.com/item?id=51153830\nPoints: 2\n# Comments: ...",
+      "source": "Hacker News AI",
+      "published_at": "2027-01-01T23:34:53+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "Five Democratic governors call for checks on AI development in op-ed - The Hill",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcVlCRFJXdHdTWjY2bnJ0b1FDMC01QVZaendjaFFCTm4xdjUwaGhlb1JEN2hfR25GUlByajdvQk9GbE1zY2ZBQzVtanI2allMSFdfV2lsY3ZEWF8wSThFSEVGa3JMc2w4ejRSbHZvYmo5N0FGYVI0QnZyaTFxUEJkbFlxSktvaU5FN0hmSmtrLXMtQdIBlwFBVV95cUxPM0dNRXJ4OG01dEVaQ0NGZ3p4U0pRZklpdnV3R0tuNWQ5SF9HNEpwT1pQdmlzSTNuZWk1bVdEeEdPOE5ERUVCY0F1Y21xTFgtMUlncGJjSHBTZXlvaFhBS2RNWUNHYlQxZ2N0ZmltVUtNb0NZN2NHaDd6VVlIcWlvcGcyamhrNmxFcnhpY1hDVE1wRjkzMFY0?oc=5",
+      "summary": "Five Democratic governors call for checks on AI development in op-ed&nbsp;&nbsp;The Hill",
+      "source": "Google News AI",
+      "published_at": "2027-01-01T23:28:00+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "TTEC Uses AI to Support Agents, Not Replace Them - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVHhlZnJNWEpkemU3bFBfZ3d1M3oteGtUc1AwamVEQmM2Q2h4emtMVEo5aDBxRmdKZ1hXNDU5YkFuOVZXdGgzek9EUlZUOXJ0Rk9PZE53b05KLXk4ZjQzRTA0UUxwQzJvbmlsYjhibjUwWDNpOXFDelVLYUFEdFJyZTUteGl2WkV1bEVoUVpaWm9kQUpuQ3ZyNmxyaFhUMlZuWDBIYWplR0k?oc=5",
+      "summary": "TTEC Uses AI to Support Agents, Not Replace Them&nbsp;&nbsp;The Motley Fool",
+      "source": "Google News AI",
+      "published_at": "2027-01-01T23:24:06+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "Ohio State's Risky Bet on an 'AI-First' Education",
+      "link": "https://www.wsj.com/tech/ai/ohio-state-ai-first-education-01bece22",
+      "summary": "Article URL: https://www.wsj.com/tech/ai/ohio-state-ai-first-education-01bece22\nComments URL: https://news.ycombinator.com/item?id=51153655\nPoints: 1\n# Comments: 1",
+      "source": "Hacker News AI",
+      "published_at": "2027-01-01T23:18:35+00:00",
+      "category": "11. AI 垂直领域行业"
+    },
+    {
+      "title": "Ask HN: Will AI-generated fiction eventually replace human-written fiction?",
+      "link": "https://news.ycombinator.com/item?id=51153651",
+      "summary": "I’ve always wanted to gain the skills needed to write a novel; to practice my writing and eventually publish a novel. But with AI getting so good, I anticipate that it will largely replace mainstream ...",
+      "source": "Hacker News AI",
+      "published_at": "2027-01-01T23:18:15+00:00",
+      "category": "1. AI 新消息"
+    },
+    {
+      "title": "UC Berkeley 与 eBay 研究：全程用 AI 会降低工作投入",
+      "link": "https://aihot.news/items/vmvjic5notu90p8d2mkmfnqmj",
+      "summary": "UC Berkeley 与 eBay 的论文发现，在任务中任何时点使用 AI 都能提升工作质量，但全程使用会让人投入度下降。研究让 103 名 eBay 员工完成 15 分钟办公任务：用 AI 时质量平均 4.71–5.08 分（满分 7），不用 AI 为 2.77 分；全程使用 AI 使自评投入度在 5 分制上降低 0.61 分，并降低归属感，而先写草稿再用 AI 的组未见明显下降。\n🔗 阅读原...",
+      "source": "AI HOT 全部",
+      "published_at": "2027-01-01T23:15:00+00:00",
+      "category": "7. AI 论文与研究"
     }
   ]
 }
